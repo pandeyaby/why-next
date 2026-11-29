@@ -11,7 +11,7 @@ kid text and labs on 28 Nov 2026 (no lesson mentions a car seat, booster seat or
   and you get out on the pavement side with your grown-up. GOV.UK 'Child car seats: the law' (a child car seat until
   12 years old or 135 cm; rear-facing to over 15 months); RoSPA 'Child car seats' (every journey, no matter how short;
   straps tight and not twisted; remove bulky coats); NHTSA car seat guidance (children under 13 in the back seat);
-  The Highway Code rule 100 (children in cars) and rule 239 (getting out on the pavement side)."""
+  The Highway Code rules 100 and 102 (child restraints; get in through the door nearest the kerb) and rule 239 (passengers, especially children, get out on the side next to the kerb)."""
 
 from dsl import T, U, P
 
