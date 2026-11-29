@@ -35,7 +35,7 @@ CLUSTERS6 = {
 ("Empathy & Social Awareness", 3): "Your child is learning to notice when someone is upset and to be gentle and kind with people, animals and plants.",
 ("Self-Awareness", 2): "Your child is learning to talk about themselves — their name, age and the people in their family.",
 ("Self-Awareness", 3): "Your child is talking about what they like and what they can now do by themselves, such as getting dressed in the right order.",
-("Responsible Decision-Making", 3): "Your child is learning simple rules that keep everyone safe and how to help with jobs like tidying up.",
+("Responsible Decision-Making", 3): "Your child is learning simple rules that keep everyone safe, how to help with jobs like tidying up, and how to ride safely in the car: their own car seat in the back on every trip, coat off before the straps, click, and stay buckled until a grown-up says.",
 ("Responsible Decision-Making", 4): "Your child is learning which trusted grown-ups to tell when they feel worried, hurt, lost or uncomfortable, to take medicines only from a trusted grown-up and leave tablets and cleaning bottles alone, what to do if the smoke alarm sounds (get out and stay out), that doctors, nurses and dentists are there to help them stay healthy, and how to be safe around dogs: ask the owner first, leave busy dogs alone and stand still like a tree if a dog runs up, and what to do if they get lost: stop, stay inside and ask a safe helper such as a person at the till.",
 ("Learning to Learn", 2): "Your child is building the first learning habits — focusing on one thing for a few minutes, learning by watching and copying, and replaying what they know in pretend play.",
 ("Learning to Learn", 3): "Your child is learning how to learn — following two-step instructions, listening carefully, asking questions, having a go, having their own ideas, choosing what they need, learning rhymes by heart, sticking with a task until it is finished, and remembering where things are by looking, saying the place out loud and checking.",
@@ -61,6 +61,7 @@ CLUSTERS6 = {
 ("Self-Awareness", 14): "Your child is identifying their personal values and using them to guide choices under pressure.",
 ("Self-Regulation & Resilience", 14): "Your child is learning to manage exam stress and protect sleep and wellbeing.",
 ("Self-Regulation & Resilience", 16): "Your child is preparing to cope with big transitions such as leaving school, starting work or moving away.",
+("Responsible Decision-Making", 12): "Your child is learning how gambling and paid loot boxes work: the house edge that means the more you play the more you lose, why a win is never due, and the warning signs of harm.",
 ("Responsible Decision-Making", 14): "Your child is learning to manage their digital footprint and the basics of budgeting and saving money.",
 ("Responsible Decision-Making", 16): "Your child is preparing for adult life — choosing next steps after school, knowing their rights at work, understanding credit and debt, and living independently.",
 # ---------------- wave 7: more ages 2-7 Science and ages 5-11 Learning to Learn
