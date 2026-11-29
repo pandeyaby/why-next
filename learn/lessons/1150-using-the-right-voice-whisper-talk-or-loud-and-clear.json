@@ -1,0 +1,275 @@
+{
+ "topicId": "mt_wpPmpB0bSD",
+ "title": "Using the right voice: whisper, talk or loud and clear",
+ "audience": "family",
+ "keyIdea": "Pick your voice for who is listening and where you are. A whisper is for one person close by, or where people need quiet, like a library or near a sleeping baby. A talking voice is for a friend next to you. A big, clear voice is for a group, like show and tell. An outdoor voice is only for outside, far away. If a friend is across the room, walk closer instead of shouting. Louder is not clearer: look at your listener and speak slowly.",
+ "familyTip": "Play 'which voice?' at home. Name a place or a person: the baby is asleep, Grandma is at the end of the garden, you are telling the family a story. Your child shows the voice. If they call you from another room, go to them and say, 'I came closer, so we can use our talking voices.'",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Quiet voice or big voice? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Whisper or quiet voice",
+    "Big, clear voice"
+   ],
+   "items": [
+    [
+     "In the library",
+     0
+    ],
+    [
+     "Show and tell",
+     1
+    ],
+    [
+     "The baby is asleep",
+     0
+    ],
+    [
+     "Telling the whole class",
+     1
+    ],
+    [
+     "A secret for a friend",
+     0
+    ],
+    [
+     "Reading a poem to the family",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagvolume",
+  "caption": "Flagship lab: see how far each voice goes, whisper in a library, walk closer instead of shouting, face the group at show and tell, and match places to voices.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "You have lots of voices. A whisper is very quiet. A talking voice is for a friend. A big, clear voice is for a group. An outdoor voice is loud, for outside.",
+   "Pick the voice that fits. Is your friend next to you? A whisper or a talking voice is enough. Is it a library, or is the baby asleep? Whisper.",
+   "Is your friend far away, inside? Do not shout. Walk to them. Then use your talking voice.",
+   "At show and tell, the whole group must hear you. Stand tall. Look at them, not at the floor. Use a big, clear voice. Go slowly. Loud is not the same as clear."
+  ],
+  "adult": [
+   "Ages 4 to 5. Speaking audibly is part of the spoken-language aims in the English National Curriculum and the Speaking goal in the EYFS (Development Matters, 2021). The Oracy Framework from Voice 21 and Oracy Cambridge lists voice projection, pace and clarity in its physical strand. Key words: voice, whisper, volume, audience, listener, project, clear.",
+   "A good rule for children: the right voice just reaches the listener. One person close by needs a whisper or a talking voice. A table needs a talking voice. A group or a class needs a big, clear voice, aimed at the people at the back. Outdoor voices are for outside, far away, or for calling for help. Indoors, the fix for distance is to move closer, not to get louder.",
+   "Common mistakes: shouting across a room or the house instead of walking over; thinking louder is always better; mumbling to a group while looking down at a toy or a page; talking fast when nervous; and using a playground voice inside. Be careful not to say 'speak up' alone. Say what helps: 'Look at the back row and say it slowly.' Some children are quiet because they are shy, so praise any try.",
+   "In the lab your child taps four voices and sees how far each one goes. They whisper to a friend in a library, walk closer to a friend instead of shouting, look up at the group at show and tell, and sort five places by the voice that fits. Each wrong choice gets its own reply."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Using the right voice: your friend is right next to you in the library. Which voice is right?",
+   "choices": [
+    "A whisper",
+    "An outdoor voice",
+    "A big, clear voice"
+   ],
+   "answer": 0,
+   "hint": "People in a library are reading. Your friend is very close.",
+   "explain": "A whisper. It reaches your friend next to you, and the people reading are not bothered."
+  },
+  {
+   "type": "mc",
+   "id": "p2",
+   "prompt": "Your friend is across the room, inside. What should you do?",
+   "choices": [
+    "Walk closer, then talk",
+    "Shout from where you are",
+    "Whisper from where you are"
+   ],
+   "answer": 0,
+   "hint": "Shouting inside bothers everyone. A whisper will not reach.",
+   "explain": "Walk closer. Then your talking voice is enough, and nobody else is bothered."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "There are {n} children at show and tell. {m} of them cannot hear you. How many can hear you?",
+   "answer": "n-m",
+   "params": {
+    "n": [
+     5,
+     8
+    ],
+    "m": [
+     1,
+     3
+    ]
+   },
+   "hint": "Take the children who cannot hear away from all the children.",
+   "explain": "{n} take away {m} is {=n-m}. A big, clear voice, looking at the group, helps the other {m} hear too."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "You whisper to {n} friends next to you, one at a time. Then you whisper to {m} more. How many friends did you whisper to?",
+   "answer": "n+m",
+   "params": {
+    "n": [
+     1,
+     4
+    ],
+    "m": [
+     1,
+     4
+    ]
+   },
+   "hint": "Add the first friends and the next friends.",
+   "explain": "{n} and {m} more make {=n+m} friends. A whisper works because each one is close."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "When is an outdoor voice OK?",
+   "choices": [
+    "Outside, to call a friend far away",
+    "In the classroom",
+    "When the baby is asleep"
+   ],
+   "answer": 0,
+   "hint": "Think of where a loud voice will not hurt ears or wake anyone.",
+   "explain": "Outside, when a friend is far away, an outdoor voice is OK. Inside, walk closer instead."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "The baby is asleep. You want to tell Mum something. Which voice?",
+    "choices": [
+     "A whisper",
+     "A big, clear voice",
+     "An outdoor voice"
+    ],
+    "answer": 0,
+    "hint": "Which voice will not wake the baby?",
+    "explain": "A whisper. It reaches Mum next to you and does not wake the baby."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "At show and tell, the back row cannot hear you. What helps most?",
+    "choices": [
+     "Look at the group and use a big, clear voice",
+     "Talk faster",
+     "Look down at your toy"
+    ],
+    "answer": 0,
+    "hint": "Where does your voice go when you look at the floor?",
+    "explain": "Look up at the group and use a big, clear voice, slowly. Then the back row can hear."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Your friend sits at your table. Which voice?",
+    "choices": [
+     "A talking voice",
+     "An outdoor voice",
+     "A big voice for the whole class"
+    ],
+    "answer": 0,
+    "hint": "Your friend is close. Who else needs to hear?",
+    "explain": "A talking voice is just right for a friend at your table. Others can keep working."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Is the loudest voice always the best?",
+    "choices": [
+     "No. Pick the voice that fits",
+     "Yes, loud is always clear",
+     "Yes, so everyone hears"
+    ],
+    "answer": 0,
+    "hint": "Think about the library and the sleeping baby.",
+    "explain": "No. Too loud hurts ears and stops others. Pick the voice that just reaches your listener."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Grandpa is in the kitchen. You are in your bedroom. What do you do?",
+    "choices": [
+     "Go to the kitchen and talk",
+     "Shout from your bedroom",
+     "Whisper from your bedroom"
+    ],
+    "answer": 0,
+    "hint": "Inside the house, what is better than shouting?",
+    "explain": "Go to Grandpa and use your talking voice. Shouting through the house is too loud, and a whisper will not reach."
+   },
+   {
+    "type": "numeric",
+    "id": "m6",
+    "prompt": "{n} children sit in the front row and {m} sit in the back row. How many children must hear your big, clear voice?",
+    "answer": "n+m",
+    "params": {
+     "n": [
+      2,
+      5
+     ],
+     "m": [
+      2,
+      4
+     ]
+    },
+    "hint": "Everyone in the group needs to hear. Add both rows.",
+    "explain": "{n} and {m} make {=n+m} children. Look at the back row too, so they all hear."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "You are in the park. Your friend is far away by the swings. Which voice?",
+    "choices": [
+     "An outdoor voice",
+     "A whisper",
+     "A talking voice"
+    ],
+    "answer": 0,
+    "hint": "You are outside and your friend is far away.",
+    "explain": "Outside and far away, an outdoor voice is OK. Or you can walk over."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Which helps people hear you best?",
+    "choices": [
+     "Look at them and speak slowly",
+     "Speak very fast",
+     "Cover your mouth"
+    ],
+    "answer": 0,
+    "hint": "Clear is not the same as loud.",
+    "explain": "Look at your listener and speak slowly. That makes your words clear."
+   },
+   {
+    "type": "numeric",
+    "id": "m9",
+    "prompt": "{n} friends are next to you and {m} friends are far away in the park. How many friends can hear a whisper?",
+    "answer": "n",
+    "params": {
+     "n": [
+      1,
+      4
+     ],
+     "m": [
+      2,
+      5
+     ]
+    },
+    "hint": "A whisper only reaches the people right next to you.",
+    "explain": "Only the {n} friends next to you hear a whisper. The {m} far away need you to walk over, or an outdoor voice outside."
+   }
+  ]
+ }
+}
