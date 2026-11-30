@@ -1,0 +1,254 @@
+{
+ "topicId": "mt_eqbzX1UG4J",
+ "title": "Does my answer make sense?",
+ "audience": "family",
+ "keyIdea": "Before you trust an answer, stop and ask: does it make sense? Quick checks need no new sum. Adding gives more and taking away gives fewer, so 9 grapes take away 4 cannot leave 13. Some can never be more than all, so 13 of 10 children cannot have hats. Ask: could that be true in real life? A dog does not have 40 legs. And some questions cannot be answered from the story: if a boat has 5 sheep and 3 goats, the story does not tell us how old the captain is. Using all the numbers does not make an answer right.",
+ "familyTip": "When your child answers a sum or a story question, ask: 'Does that make sense? Should it be more or fewer?' Now and then ask a silly one, like 'There are 5 ducks and 3 frogs. How old is the farmer?', and praise your child for saying the story does not tell us.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Makes sense or cannot be right? Drag each answer into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Makes sense",
+    "Cannot be right"
+   ],
+   "items": [
+    [
+     "9 grapes, eat 4, 5 left",
+     0
+    ],
+    [
+     "9 grapes, eat 4, 13 left",
+     1
+    ],
+    [
+     "6 birds, 5 more come, 11 birds",
+     0
+    ],
+    [
+     "13 of 10 children have hats",
+     1
+    ],
+    [
+     "A spider has 8 legs",
+     0
+    ],
+    [
+     "Gran is 6 years old",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagmakesense",
+  "caption": "Flagship lab: more or fewer on a number track, 13 hats for 10 children, what cannot be true, the captain trick, and Robo's homework.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "When you get an answer, do not stop yet. Ask: does my answer make sense? Adding makes more. Taking away makes fewer. Robo had 9 grapes and ate 4. He said 13 are left. But eating makes fewer, so 13 cannot be right. It should be 5.",
+   "Some can not be more than all. There are 10 children. Can 13 of them have a hat? No! After 10 hats, there is nobody left to wear the rest.",
+   "Ask: could that be true in real life? A gran cannot be 6. A cat is not taller than a house.",
+   "Some questions are tricks. A boat has 5 sheep and 3 goats. How old is the captain? The story does not tell us. Say so! Do not just add the numbers."
+  ],
+  "adult": [
+   "Ages 6 to 7. This is sense-making, a part of metacognition that the EEF (2021) guidance calls monitoring: checking whether an answer is reasonable before accepting it. It supports the National Curriculum aim that pupils reason mathematically and the Year 2 statement on checking calculations. Key words: make sense, more, fewer, all, some, could it be true, the story does not tell us.",
+   "The research behind it: in 1980 researchers at IREM Grenoble asked young pupils 'There are 26 sheep and 10 goats on a ship. How old is the captain?' and most gave a number made from 26 and 10. Later studies (Reusser 1988; Verschaffel, Greer and De Corte 2000) found the same pattern, called the suspension of sense-making: children learn that every story problem wants a sum with all its numbers, and stop asking whether the answer fits the world.",
+   "Common mistakes to watch for: trusting an answer because it came from a sum with all the numbers; not noticing that a take-away answer is bigger than the start; accepting a part bigger than the whole; and giving a number to a question the story cannot answer. Be careful: a sense check catches big slips, not every slip. 9 take away 4 is 6 makes sense but is still wrong, so check exact answers too.",
+   "In the lab your child sees whether each of Robo's answers should be more or fewer than the start, hands out 13 hats to 10 children and sees 3 left over, taps what cannot be true in real life, answers the captain question and a real one about the same boat, and sorts six of Robo's answers. Each wrong choice gets its own reply."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Does my answer make sense? Robo had 9 grapes. He ate 4. He says 13 are left.",
+   "choices": [
+    "No, eating makes fewer than 9",
+    "Yes, he used both numbers",
+    "Yes, 13 is a big number"
+   ],
+   "answer": 0,
+   "hint": "Did eating make more grapes or fewer grapes?",
+   "explain": "No. Eating takes grapes away, so there must be fewer than 9. 13 is more, so it cannot be right. The real answer is 5."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "{a} ducks are on a pond. {b} more ducks come. Robo says {=a-b}. That is fewer, so it cannot be right. How many ducks are there really?",
+   "answer": "a+b",
+   "params": {
+    "a": [
+     6,
+     9
+    ],
+    "b": [
+     2,
+     4
+    ]
+   },
+   "hint": "More ducks came, so the answer must be more than {a}. Count on {b} from {a}.",
+   "explain": "{a} and {b} more make {=a+b}. Robo took away when ducks came, so his answer went the wrong way."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "There are 10 children. Can 13 of them have a hat?",
+   "choices": [
+    "No, 13 is more than all 10",
+    "Yes, if there are 13 hats",
+    "Yes, 13 is close to 10"
+   ],
+   "answer": 0,
+   "hint": "After every child has a hat, is anyone left to wear one?",
+   "explain": "No. Some of the children can never be more than all of the children. At most 10 can have a hat."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "There are {n} eggs in a box. What is the most eggs that can be broken?",
+   "answer": "n",
+   "params": {
+    "n": [
+     6,
+     12
+    ]
+   },
+   "hint": "Can more eggs be broken than there are in the box?",
+   "explain": "At most {n}, all of them. Any answer bigger than {n} cannot be right."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "A boat has 5 sheep and 3 goats. How old is the captain?",
+   "choices": [
+    "The story does not tell us",
+    "8",
+    "2"
+   ],
+   "answer": 0,
+   "hint": "Does the story say anything about the captain's age?",
+   "explain": "The story does not tell us. 5 and 3 count animals. They cannot tell you how old a person is."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Mia has 12 stickers. She gives away 5. She says she has 17. Does that make sense?",
+    "choices": [
+     "No, giving away leaves fewer",
+     "Yes, she added them",
+     "Yes, 17 is bigger"
+    ],
+    "answer": 0,
+    "hint": "Does giving stickers away make more or fewer?",
+    "explain": "No. Giving away leaves fewer than 12, so 17 cannot be right. She should have 7."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Which one could be true in real life?",
+    "choices": [
+     "My class has 30 children",
+     "My cat is taller than our house",
+     "The bus has 2000 wheels"
+    ],
+    "answer": 0,
+    "hint": "Picture each one. Which could really happen?",
+    "explain": "A class of 30 children is real. A cat is far smaller than a house, and a bus has only a few wheels."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "There are 3 cats and 4 dogs at the vet. How old is the vet?",
+    "choices": [
+     "The story does not tell us",
+     "7",
+     "1"
+    ],
+    "answer": 0,
+    "hint": "Does the story say how old the vet is, or only how many animals there are?",
+    "explain": "The story does not tell us. Adding 3 and 4 gives 7 animals, not the vet's age."
+   },
+   {
+    "type": "numeric",
+    "id": "m4",
+    "prompt": "{a} bees are on a flower. {b} more come. Robo says {=a*10+b}. Fix it: how many bees are there?",
+    "answer": "a+b",
+    "params": {
+     "a": [
+      3,
+      7
+     ],
+     "b": [
+      1,
+      2
+     ]
+    },
+    "hint": "Only {b} more came. The answer is just a little more than {a}.",
+    "explain": "{a} and {b} more make {=a+b}. Robo wrote the two numbers side by side, which is far too many."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "There are 6 apples. Tom says 9 of them are red. Does that make sense?",
+    "choices": [
+     "No, 9 is more than all 6",
+     "Yes, 9 is close to 6",
+     "Yes, lots of apples are red"
+    ],
+    "answer": 0,
+    "hint": "Can some of the apples be more than all of the apples?",
+    "explain": "No. There are only 6 apples, so at most 6 can be red."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Robo did a sum with all the numbers in the story. Is his answer right?",
+    "choices": [
+     "Maybe. Check it makes sense",
+     "Yes, always",
+     "Yes, if it is a big number"
+    ],
+    "answer": 0,
+    "hint": "Can a sum with all the numbers still be the wrong sum?",
+    "explain": "Maybe. He might have added when he should take away, or the story might not tell us at all. Always check."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "{a} children are in a group. Robo says {=a+3} of them are wearing coats. What is the most that can wear coats?",
+    "answer": "a",
+    "params": {
+     "a": [
+      5,
+      9
+     ]
+    },
+    "hint": "Can more children wear coats than there are in the group?",
+    "explain": "At most {a}, the whole group. {=a+3} is more than all of them, so it cannot be right."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "15 cars are in a car park. 7 drive away. Which answer makes sense?",
+    "choices": [
+     "8 cars",
+     "22 cars",
+     "15 cars"
+    ],
+    "answer": 0,
+    "hint": "When cars drive away, are there more or fewer?",
+    "explain": "8 cars. Fewer are left when cars drive away, so 22 cannot be right, and 15 would mean none left."
+   }
+  ]
+ }
+}
