@@ -1,0 +1,172 @@
+{
+ "topicId": "mt_NGW9wKw9m1",
+ "title": "Helping safely in the kitchen",
+ "audience": "family",
+ "keyIdea": "You can help in the kitchen with kid jobs: washing fruit, stirring a cold mix, tearing lettuce and spreading with a blunt knife. The oven, the hob, the kettle and sharp knives are grown-up jobs, because they burn or cut. A hot drink can still burn after the steam has gone. Turn pan handles in, away from the edge, so nobody knocks the pan. Carry scissors closed with the points down, walk, and pass them handles first. If a glass breaks, stay back and tell a grown-up: do not pick it up.",
+ "familyTip": "Cook something simple together, like a fruit salad or sandwiches. Give your child the kid jobs (washing, tearing, spreading with a blunt knife) and ask them to point out the grown-up jobs as you do them. While a pan is on, ask: 'Which way should the handle point?'",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Safe or not safe? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Safe",
+    "Not safe"
+   ],
+   "items": [
+    ["Pan handle turned in", 0],
+    ["Pan handle over the edge", 1],
+    ["Scissors closed, points down", 0],
+    ["Running with open scissors", 1],
+    ["Telling a grown-up about broken glass", 0],
+    ["Picking up broken glass", 1]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagkitchen",
+  "caption": "Flagship lab: find the hot things, turn a pan handle in, carry and pass scissors, deal with broken glass, and sort kid jobs from grown-up jobs.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "You can help in the kitchen. Kid jobs are cold and safe: wash the fruit, stir a cold mix, tear the lettuce, and spread butter with a blunt knife.",
+   "Some jobs are for grown-ups. The oven, the hob and the kettle are very hot, and they can burn. A sharp knife can cut. A cup of tea can still burn you when the steam has gone.",
+   "A pan handle that sticks out over the edge can be knocked. Hot food could spill on someone. Turn the handle in, over the counter.",
+   "Carry scissors closed, with the points down, and walk. Pass them handles first. If a glass breaks, stay back. Do not pick it up. Tell a grown-up."
+  ],
+  "adult": [
+   "Ages 6 to 7. In England this is Health and Wellbeing in the PSHE Association Programme of Study for Key Stage 1, under Keeping safe ('how to keep safe at home'), and the statutory Health Education guidance (DfE 2019), Health and prevention. Key words: safe, hazard, hot, sharp, burn, scald, kid job, grown-up job, handle, blunt, trusted grown-up.",
+   "The facts behind it: RoSPA and the Child Accident Prevention Trust say to turn saucepan handles inwards so they cannot be pulled or knocked, and to keep hot drinks out of reach, because a hot drink can still scald a child long after it was made. Scissors are carried closed, points down, while walking, and passed with the handles towards the other person. Broken glass is cleared by an adult with a dustpan and brush, while children stay back, ideally with shoes on. Good kid jobs at this age are washing, stirring cold mixtures, tearing, mashing and spreading with a blunt knife, with a grown-up close by.",
+   "Common mistakes to watch for: thinking that no steam means a drink is cool; turning a pan handle outwards so it is easy to grab; carrying scissors open or running with them; trying to tidy up broken glass to help; and assuming that a job a grown-up does quickly is safe for a child. Be careful to praise the kid jobs your child does well, so safe helping feels like real helping.",
+   "In the lab your child predicts and then taps the things that could burn, turns a pan handle in before a little brother walks past, chooses how to carry scissors and turns them handles first, decides what to do about broken glass, and sorts eight jobs into kid jobs and grown-up jobs. Each wrong choice gets its own reply."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Helping safely in the kitchen: which one is a kid job?",
+   "choices": ["Washing the fruit", "Taking a tray out of the oven", "Cutting with a sharp knife"],
+   "answer": 0,
+   "hint": "Kid jobs are cold and use nothing sharp or hot.",
+   "explain": "Washing the fruit. The oven is hot and a sharp knife can cut, so those are grown-up jobs."
+  },
+  {
+   "type": "mc",
+   "id": "p2",
+   "prompt": "Which way should a pan handle point on the hob?",
+   "choices": ["In, away from the edge", "Out over the edge", "Towards the door"],
+   "answer": 0,
+   "hint": "A handle over the edge can be knocked by someone walking past.",
+   "explain": "In, away from the edge, so nobody can knock the pan and spill hot food."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "You wash {a} apples. Then you wash {b} more. How many apples did you wash?",
+   "answer": "a+b",
+   "params": {"a": [2, 5], "b": [1, 4]},
+   "hint": "Start at {a} and count on {b} more.",
+   "explain": "{a} apples and {b} more make {=a+b}. Washing fruit is a good kid job."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "There are {a} jobs to do. {b} of them are grown-up jobs. How many are kid jobs?",
+   "answer": "a-b",
+   "params": {"a": [6, 9], "b": [2, 4]},
+   "hint": "Take the grown-up jobs away from all the jobs.",
+   "explain": "{a} take away {b} leaves {=a-b} kid jobs."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "How should you carry scissors?",
+   "choices": ["Closed, with the points down", "Open, with the points up", "Running fast"],
+   "answer": 0,
+   "hint": "Think about what happens if you trip.",
+   "explain": "Closed, with the points down, and walking. Then the points cannot poke anyone."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "A glass breaks on the floor. What do you do first?",
+    "choices": ["Stay back and tell a grown-up", "Pick up the pieces", "Hide it under the table"],
+    "answer": 0,
+    "hint": "Broken glass is sharp. Who should clear it up?",
+    "explain": "Stay back and tell a grown-up. They sweep it up with a dustpan and brush."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "The tea has no steam now. Is it safe to grab?",
+    "choices": ["No, it can still burn", "Yes, no steam means cool", "Yes, if you are quick"],
+    "answer": 0,
+    "hint": "Does a hot drink cool down as soon as the steam stops?",
+    "explain": "No. A hot drink can still burn for a long time after the steam has gone."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "How do you pass scissors to a friend?",
+    "choices": ["Handles first", "Points first", "Throw them across"],
+    "answer": 0,
+    "hint": "Which end is safe for your friend to hold?",
+    "explain": "Handles first, so your friend takes hold of the safe end."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Which knife can you use to spread butter?",
+    "choices": ["A blunt knife", "A sharp knife", "A bread knife"],
+    "answer": 0,
+    "hint": "A kid job uses tools that cannot cut you.",
+    "explain": "A blunt knife. Sharp knives and bread knives are for grown-ups."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Your little brother is walking past the hob. A pan handle sticks out over the edge. What should happen?",
+    "choices": ["A grown-up turns the handle in", "Leave it, he will be careful", "He grabs the handle"],
+    "answer": 0,
+    "hint": "A handle over the edge can be knocked.",
+    "explain": "A grown-up turns the handle in, so nobody can knock hot food off the hob."
+   },
+   {
+    "type": "numeric",
+    "id": "m6",
+    "prompt": "You tear {a} lettuce leaves. Your friend tears {b} leaves. How many leaves in all?",
+    "answer": "a+b",
+    "params": {"a": [3, 6], "b": [2, 5]},
+    "hint": "Add your leaves and your friend's leaves.",
+    "explain": "{a} and {b} make {=a+b} leaves. Tearing lettuce is a safe kid job."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "A recipe has {a} steps. A grown-up does {b} hot steps. How many steps can you do?",
+    "answer": "a-b",
+    "params": {"a": [5, 8], "b": [1, 3]},
+    "hint": "Take away the hot steps the grown-up does.",
+    "explain": "{a} take away {b} leaves {=a-b} steps for you."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Which one is a grown-up job?",
+    "choices": ["Pouring from the kettle", "Stirring a cold cake mix", "Washing the apples"],
+    "answer": 0,
+    "hint": "Which one uses boiling water?",
+    "explain": "Pouring from the kettle. Boiling water can scald, so a grown-up does it."
+   }
+  ]
+ }
+}

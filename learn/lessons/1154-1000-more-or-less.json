@@ -1,0 +1,295 @@
+{
+ "topicId": "mt_9XVFje6Tyr",
+ "title": "1,000 more or less",
+ "audience": "family",
+ "keyIdea": "To find 1,000 more or less than a number, change the thousands digit by 1 and keep every other digit the same: 1,000 more than 4,562 is 5,562 and 1,000 less is 3,562. Zeros hold their places, so 1,000 more than 6,048 is 7,048. A digit only goes up to 9, so 9 thousands and 1 more make 10 thousands, which is 1 ten thousand: 9,350 + 1,000 = 10,350. With no thousands to take, break 1 ten thousand into 10 thousands first: 10,200 − 1,000 = 9,200. In a five-digit number such as 23,416 the first digit is ten thousands, so the thousands digit is the 3 and 1,000 more is 24,416.",
+ "familyTip": "Use a car's mileage, a house number or a price you see while out. Say, 'What is 1,000 more? 1,000 less?' and ask your child to point to the thousands digit first. Try a tricky one sometimes, like 9,500 or 10,300, and make the 1,350 slip on purpose for them to catch.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Does only the thousands digit change? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Only the thousands digit changes",
+    "Two digits change"
+   ],
+   "items": [
+    [
+     "4,562 + 1,000",
+     0
+    ],
+    [
+     "9,350 + 1,000",
+     1
+    ],
+    [
+     "7,208 − 1,000",
+     0
+    ],
+    [
+     "10,200 − 1,000",
+     1
+    ],
+    [
+     "23,416 + 1,000",
+     0
+    ],
+    [
+     "19,045 + 1,000",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagthou",
+  "caption": "Flagship lab: turn digit wheels for 1,000 more and less, keep zeros in place, roll past 9 thousands, break a ten thousand, and find the thousands in 23,416.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "1,000 is one thousand. In 4,562 the 4 is the thousands digit. It means 4 thousands. To find 1,000 more, add 1 to the thousands digit: 4,562 + 1,000 = 5,562. To find 1,000 less, take 1 away: 3,562. The hundreds, tens and ones stay the same.",
+   "A zero holds a place. 6,048 + 1,000 = 7,048. Keep the 0, or the number changes.",
+   "A digit only goes up to 9. 9 thousands and 1 more make 10 thousands. That is 1 ten thousand, so 9,350 + 1,000 = 10,350. Going back, 10,200 has no thousands. Break the ten thousand into 10 thousands, then take 1 away to leave 9: 9,200.",
+   "In a big number like 23,416, the first digit is ten thousands. The thousands digit is the 3. So 1,000 more is 24,416, not 33,416."
+  ],
+  "adult": [
+   "Ages 8 to 9. The National Curriculum in England (Year 4) asks children to find 1000 more or less than a given number and to recognise the place value of each digit in a four-digit number. It builds on finding 10 or 100 more or less in Year 3 and leads to counting in multiples of 1,000 and to numbers up to 100,000 in Year 5. Key words: thousands, ten thousands, digit, place value, regroup (exchange), more, less.",
+   "The idea underneath is that 1,000 is one unit in the thousands place, so adding or taking it changes only the thousands digit. There are two exceptions. If the thousands digit is 9, adding 1,000 makes 10 thousands, which regroup as 1 ten thousand. If it is 0, taking 1,000 needs a ten thousand broken into 10 thousands first. The NCETM describes this as ten of one place making one of the next. The digit wheels in the lab behave like a counter, so the regrouping is visible.",
+   "Common mistakes: changing the hundreds digit (4,562 + 1,000 = 4,662); changing the first digit of a five-digit number (23,416 + 1,000 = 33,416); rolling 9 to 0 without the new ten thousand (9,350 + 1,000 = 1,350); writing 10,100 or 200 for 10,200 − 1,000; going up when asked for less; and dropping a zero that holds a place (5,009 − 1,000 = 409). Be careful to ask your child to name the place of each digit before changing anything.",
+   "In the lab your child turns digit wheels, from ten thousands to ones, by dragging a wheel or tapping its arrows. They find 1,000 more and less than 4,562, keep the zeros in 6,048 and 1,307, roll 9,350 past 9 thousands, break a ten thousand in 10,200, and find the real thousands digit in 23,416. Turning the wrong wheel gets a reply that names it."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "1,000 more or less: what is 1,000 more than 4,562?",
+   "choices": [
+    "5,562",
+    "4,662",
+    "4,563"
+   ],
+   "answer": 0,
+   "hint": "Which digit counts the thousands in 4,562? Add 1 to that digit only.",
+   "explain": "The 4 is the thousands digit. 4 thousands + 1 thousand = 5 thousands, so the answer is 5,562."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "Find 1,000 more than {=1000*a+100*b+10*c+d}.",
+   "answer": "1000*a+100*b+10*c+d+1000",
+   "params": {
+    "a": [
+     1,
+     8
+    ],
+    "b": [
+     0,
+     9
+    ],
+    "c": [
+     0,
+     9
+    ],
+    "d": [
+     0,
+     9
+    ]
+   },
+   "hint": "The thousands digit is {a}. Add 1 to it and keep the other digits.",
+   "explain": "{a} thousands + 1 thousand = {=a+1} thousands. The other digits stay the same: {=1000*a+100*b+10*c+d+1000}."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "Find 1,000 less than {=1000*a+100*b+10*c+d}.",
+   "answer": "1000*a+100*b+10*c+d-1000",
+   "params": {
+    "a": [
+     2,
+     9
+    ],
+    "b": [
+     0,
+     9
+    ],
+    "c": [
+     0,
+     9
+    ],
+    "d": [
+     0,
+     9
+    ]
+   },
+   "hint": "The thousands digit is {a}. Take 1 from it and keep the other digits.",
+   "explain": "{a} thousands − 1 thousand = {=a-1} thousands. The hundreds, tens and ones stay: {=1000*a+100*b+10*c+d-1000}."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "Find 1,000 more than {=9000+100*b+10*c+d}.",
+   "answer": "10000+100*b+10*c+d",
+   "params": {
+    "b": [
+     0,
+     9
+    ],
+    "c": [
+     0,
+     9
+    ],
+    "d": [
+     0,
+     9
+    ]
+   },
+   "hint": "There are 9 thousands already. What do 10 thousands make?",
+   "explain": "9 thousands + 1 thousand = 10 thousands, which is 1 ten thousand and 0 thousands. The answer is {=10000+100*b+10*c+d}."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "What is 1,000 less than 10,200?",
+   "choices": [
+    "9,200",
+    "10,100",
+    "200"
+   ],
+   "answer": 0,
+   "hint": "10,200 has 0 thousands. Break the ten thousand into 10 thousands first.",
+   "explain": "1 ten thousand is 10 thousands. Take 1 away to leave 9 thousands: 10,200 − 1,000 = 9,200."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "What is 1,000 less than 7,086?",
+    "choices": [
+     "6,086",
+     "7,076",
+     "6,860"
+    ],
+    "answer": 0,
+    "hint": "Change only the thousands digit. Keep the zero in the hundreds place.",
+    "explain": "7 thousands − 1 thousand = 6 thousands. The 0, 8 and 6 stay in their places: 6,086."
+   },
+   {
+    "type": "numeric",
+    "id": "m2",
+    "prompt": "Find 1,000 more than {=10000*e+1000*a+100*b+45}.",
+    "answer": "10000*e+1000*a+100*b+1045",
+    "params": {
+     "e": [
+      1,
+      8
+     ],
+     "a": [
+      0,
+      8
+     ],
+     "b": [
+      0,
+      9
+     ]
+    },
+    "hint": "The first digit is ten thousands. The thousands digit is the next one, {a}.",
+    "explain": "The thousands digit {a} goes up to {=a+1}. The ten thousands digit stays {e}: {=10000*e+1000*a+100*b+1045}."
+   },
+   {
+    "type": "numeric",
+    "id": "m3",
+    "prompt": "Find 1,000 less than {=10000*e+100*b+10*c}.",
+    "answer": "10000*e-1000+100*b+10*c",
+    "params": {
+     "e": [
+      1,
+      9
+     ],
+     "b": [
+      0,
+      9
+     ],
+     "c": [
+      0,
+      9
+     ]
+    },
+    "hint": "There are 0 thousands. Break 1 ten thousand into 10 thousands first.",
+    "explain": "Break 1 ten thousand into 10 thousands and take 1 away to leave 9 thousands. The answer is {=10000*e-1000+100*b+10*c}."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "In 36,415, which digit changes when you find 1,000 more?",
+    "choices": [
+     "The 6",
+     "The 3",
+     "The 4"
+    ],
+    "answer": 0,
+    "hint": "Name each place from the left: ten thousands, thousands, hundreds …",
+    "explain": "The 3 is ten thousands and the 6 is thousands. The 6 becomes 7, so 1,000 more is 37,415."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "What is 1,000 more than 9,604?",
+    "choices": [
+     "10,604",
+     "1,604",
+     "9,704"
+    ],
+    "answer": 0,
+    "hint": "9 thousands and 1 more thousand make how many thousands?",
+    "explain": "10 thousands make 1 ten thousand and 0 thousands, so 9,604 + 1,000 = 10,604."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Which number is 1,000 less than 5,009?",
+    "choices": [
+     "4,009",
+     "409",
+     "5,008"
+    ],
+    "answer": 0,
+    "hint": "Take 1 from the thousands digit. Keep both zeros.",
+    "explain": "5 thousands − 1 thousand = 4 thousands. The zeros still hold the hundreds and tens: 4,009."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "8,250 is 1,000 more than which number?",
+    "choices": [
+     "7,250",
+     "9,250",
+     "8,150"
+    ],
+    "answer": 0,
+    "hint": "Go back 1,000 from 8,250.",
+    "explain": "Going back 1,000 takes the thousands digit from 8 to 7: 7,250 + 1,000 = 8,250."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Count on in thousands: 2,315, 3,315, 4,315 … What comes next?",
+    "choices": [
+     "5,315",
+     "4,415",
+     "4,316"
+    ],
+    "answer": 0,
+    "hint": "Each step is 1,000 more. Which digit goes up each time?",
+    "explain": "Each step adds 1 to the thousands digit, so after 4,315 comes 5,315."
+   }
+  ]
+ }
+}

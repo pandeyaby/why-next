@@ -37,8 +37,15 @@ function byBody(I,q){return I.docs.map(d=>{let s=0;for(const w of q){const f=d.b
 function search(q,L,o={}){const I=index(L),k=o.k||2,qt=[...new Set(tokens(q))];if(!qt.some(w=>idf(I,w)>=1.5))return[];
  const fused=new Map();for(const list of [byBody(I,qt)])list.slice(0,20).forEach((x,r)=>{if(x.d.id===o.skip)return;const e=fused.get(x.d.id)||{d:x.d,s:0};e.s+=1/(60+r+1);fused.set(x.d.id,e)});
  return [...fused.values()].sort((a,b)=>b.s-a.s).slice(0,k).map(e=>({id:e.d.id,title:e.d.title,keyIdea:e.d.keyIdea.slice(0,300)}))}
-/* What to send with a question: nothing when the open lesson already fits (it is in the top 3), else the top 2 others.
-   The first eval run showed the Guide plugging another lesson in most answers when it was always sent. */
-function related(q,L,openId,k=2){const top=search(q,L,{k:3});if(openId&&top.some(t=>t.id===openId))return[];return top.filter(t=>t.id!==openId).slice(0,k)}
-return{search,related,tokens}})();
+/* What to send with a question: nothing when the open lesson already fits, else the top 2 others.
+   The first eval run showed the Guide plugging another lesson in most answers when it was always sent.
+   "Fits" matches api/_kb.js gate(): in the top 3, or in the top 8 with at least two shared question tokens
+   in the title or key idea, so a lesson that already answers is not crowded out by a better-titled sibling. */
+const GATE_TOP=3,GATE_WINDOW=8,GATE_MIN=2;
+function covers(q,title,keyIdea){const qt=tokens(q),lt=new Set(tokens((title||'')+' '+(keyIdea||'')));return qt.filter(w=>lt.has(w)).length>=GATE_MIN}
+function related(q,L,openId,k=2){const top=search(q,L,{k:GATE_WINDOW});
+ if(openId&&top.slice(0,GATE_TOP).some(t=>t.id===openId))return[];
+ const open=openId&&L&&L[openId];if(open&&top.some(t=>t.id===openId)&&covers(q,open.title,open.keyIdea))return[];
+ return top.filter(t=>t.id!==openId).slice(0,k)}
+return{search,related,tokens,covers}})();
 if(typeof module!=='undefined'&&module.exports)module.exports=GUIDE_KB;
