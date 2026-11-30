@@ -23,3 +23,4 @@ import src_young28  # noqa: F401  (wave 28: young Learning to Learn remembering 
 import src_young29  # noqa: F401  (wave 29: young English two-word combinations, young PSD sun safety)
 import src_young30  # noqa: F401  (wave 30: young PSD car seats)
 import src_young31  # noqa: F401  (wave 31: young English voice levels, Learning to Learn pretesting)
+import src_young32  # noqa: F401  (wave 32: young Science bubbles, PSD kitchen safety)
