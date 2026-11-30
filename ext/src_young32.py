@@ -10,8 +10,8 @@ next', 'Making a simple plan for play', 'Responding to Writing Feedback', 'Payin
   skin or makes lots of tiny bubbles), that a bubble from any wand, square or star, comes out round, and that a bubble
   pops when it touches something dry but sits on a hand wet with bubble mixture. DfE Development Matters (2021),
   Understanding the World 3-4 ('explore how things work', 'talk about the differences between materials and changes
-  they notice'); Isenberg and Boys, The Science of Soap Films and Soap Bubbles (1992); Royal Institution and Exploratorium
-  bubble activities.
+  they notice'); Isenberg and Boys, The Science of Soap Films and Soap Bubbles (1992); C. V. Boys, Soap-Bubbles and the
+  Forces Which Mould Them (1890).
 - Helping safely in the kitchen (Personal & Social, Responsible Decision-Making 6-7): 'Rules that keep us safe' (3-4)
   says keep away from cookers and kettles; 'Hot, warm and cold' (3-4) says hot things can burn even when they do not
   look hot; 'Fire safety' is getting out. No lesson teaches how a young child can help in a kitchen safely: kid jobs
