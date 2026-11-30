@@ -62,6 +62,7 @@ tok.update({
   'stepName': e(st['n']), 'stepAges': f"{st['ages'][0]}–{st['ages'][1]}", 'stepDesc': e(st['desc']), 'stepUnlocks': fmt(st['unlocks']),
   'stepFrom': ''.join(f'<li><b>{e(f["n"])}</b><span>{soften(f["why"])}</span></li>' for f in st['from']),
   'kitchenCard': kitchen_card(demo['kitchen'][k0]),
+  'kitchenArt': open(os.path.join(SITE, 'src/partials/kt-art.svg'), encoding='utf-8').read().rstrip(),
   'newStandards': fmt(new_std),
   'credit': e(S['credit']),
   'reelCount': sum(len(v) for v in json.load(open(os.path.join(SITE, '..', 'learn/reels/manifest.json'))).values()),

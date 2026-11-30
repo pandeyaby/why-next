@@ -34,7 +34,14 @@ const server = http.createServer((q, s) => { const f = path.join(ROOT, decodeURI
       await p.evaluate(() => select(Object.keys(LEARN.L)[0])); await p.evaluate(id => select(id), id); await p.waitForTimeout(200); assert.strictEqual(await p.$('.ux-pred'), null) });
     await test(`${vp}: a lab lesson has a jump-to-lab button that moves focus into the lab`, async () => {
       const id = await p.evaluate(() => Object.keys(LEARN.L).find(i => LEARN.L[i].lab));
-      await p.evaluate(id => select(id), id); await p.waitForSelector('.ux-lab', { timeout: 15000 }); await p.click('.ux-lab'); await p.waitForTimeout(300);
+      await p.evaluate(id => select(id), id); await p.waitForSelector('.ux-lab', { timeout: 15000 }); await p.waitForTimeout(400);
+      if (vp === 'iPhone 13') {
+        const vis = await p.evaluate(() => { const lab = document.querySelector('.ux-lab'), side = document.getElementById('side');
+          const a = lab.getBoundingClientRect(), cut = side && getComputedStyle(side).position === 'fixed' ? side.getBoundingClientRect().top : innerHeight;
+          return { bottom: a.bottom, cut, ok: a.bottom <= cut + 1 && a.top >= 0 }; });
+        assert.ok(vis.ok, 'Jump to the lab is under the topic bar: ' + JSON.stringify(vis));
+      }
+      await p.click('.ux-lab'); await p.waitForTimeout(300);
       assert.ok(await p.evaluate(() => document.getElementById('lbox').contains(document.activeElement))) });
     await test(`${vp}: continue and the progress map appear, and Continue opens the last lesson; axe in both themes`, async () => {
       const lastId = await p.evaluate(() => UX.last().id); await p.evaluate(() => LEARN.home()); await p.waitForSelector('.ux-resume');
@@ -59,7 +66,11 @@ const server = http.createServer((q, s) => { const f = path.join(ROOT, decodeURI
       assert.deepStrictEqual(chips.slice(0, 4), ['2–4', '5–6', '7–9', '10–12']); assert.ok(!chips.includes('Under 10'));
       const over = await p.$$eval('[data-band]', (b, w) => b.filter(x => { const r = x.getBoundingClientRect(); return r.right > w + 0.5 || r.height < 44 }).map(x => x.textContent), await p.evaluate(() => document.documentElement.clientWidth));
       assert.deepStrictEqual(over, []); assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth));
-      await p.click('[data-band="2-4"]'); await p.click('[data-goal="explore"]'); await p.click('[data-ux="start"]');
+      await p.click('[data-band="2-4"]');
+      const goals = await p.$$eval('[data-goal]', b => b.map(x => x.dataset.goal));
+      assert.ok(goals.includes('explore') && goals.includes('counting') && goals.includes('songs'), 'young goals: ' + goals);
+      assert.ok(!goals.includes('calculus') && !goals.includes('integration') && !goals.includes('chemistry') && !goals.includes('algebra'), 'teen goals shown to 2–4: ' + goals);
+      await p.click('[data-goal="explore"]'); await p.click('[data-ux="start"]');
       assert.strictEqual(await p.$eval('#pAge', x => x.value), '2-4'); assert.strictEqual(await p.evaluate(() => LEARN.level()), 'kid');
       const ages = await p.$$eval('#learnHome ol.nextl li .age', a => a.map(x => x.textContent.match(/(\d+)–(\d+)/).slice(1).map(Number)));
       assert.ok(ages.length >= 3, 'learn next list: ' + JSON.stringify(ages)); assert.ok(ages.every(([a]) => a <= 4), 'ages: ' + JSON.stringify(ages)) });

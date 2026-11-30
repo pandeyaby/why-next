@@ -25,3 +25,10 @@ html[data-theme="2052"] .ux-chips .lbtn[aria-pressed="true"]{outline-color:var(-
 html[data-theme="2052"] .ux-pred .ux-right{background:#166534}html[data-theme="2052"] .ux-pred .ux-wrong{background:#991b1b}
 @media (max-width:760px){#side{height:auto}#list{max-height:30vh;min-height:200px}#side header small{display:block}}
 .ux-ph{font-size:15px;margin:8px 0 4px}
+
+/* Keep lesson controls (Jump to the lab, Kid/Grown-up) out from under the fixed topic bar on a phone. */
+@media (max-width:760px){
+ #main{padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}
+ #learn,.lhead,.ux-lab,#lbox{scroll-margin-bottom:calc(80px + env(safe-area-inset-bottom,0px));scroll-margin-top:8px}
+ .lhead .ux-lab{margin-left:0;width:100%;flex:1 0 100%}
+}

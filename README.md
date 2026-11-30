@@ -2,7 +2,7 @@
 
 **A family-friendly learning map for ages 2–18: what to learn next, and why.**
 
-Why Next? breaks school maths, science, English, Learning to Learn and personal and social skills into 947 small, concrete topics. Each one is linked to the topics it builds on, and every link carries a one-sentence reason saying what is reused. Pick something your child is learning and you can see what comes before it, what it unlocks, and why.
+Why Next? is a free learning map for ages 2–18, with short interactive lessons. It breaks school maths, science, English, Learning to Learn and personal and social skills into 947 small, concrete topics. Each one is linked to the topics it builds on, and every link carries a one-sentence reason saying what is reused. Pick something your child is learning and you can see what comes before it, what it unlocks, and why.
 
 > **Credit:** Builds on the Marble Skill Taxonomy v1 © Generative Spark, Inc. (github.com/withmarbleapp/os-taxonomy), used under ODbL 1.0 (database) and CC BY-SA 4.0 (content); this derived dataset is released under the same terms and is not affiliated with or endorsed by Generative Spark, Inc.
 

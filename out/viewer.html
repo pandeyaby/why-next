@@ -447,6 +447,13 @@ html[data-theme="2052"] .ux-chips .lbtn[aria-pressed="true"]{outline-color:var(-
 html[data-theme="2052"] .ux-pred .ux-right{background:#166534}html[data-theme="2052"] .ux-pred .ux-wrong{background:#991b1b}
 @media (max-width:760px){#side{height:auto}#list{max-height:30vh;min-height:200px}#side header small{display:block}}
 .ux-ph{font-size:15px;margin:8px 0 4px}
+
+/* Keep lesson controls (Jump to the lab, Kid/Grown-up) out from under the fixed topic bar on a phone. */
+@media (max-width:760px){
+ #main{padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}
+ #learn,.lhead,.ux-lab,#lbox{scroll-margin-bottom:calc(80px + env(safe-area-inset-bottom,0px));scroll-margin-top:8px}
+ .lhead .ux-lab{margin-left:0;width:100%;flex:1 0 100%}
+}
 /* Why Next? "paper" design: the default look. Warm paper, ink, one accent per subject, flat fills, no glows.
    Shared tokens live here so the home page, the lesson shell and the Mac app use the same values.
    html[data-theme=classic] is the paper look (the default); html[data-theme=2052] is a plain night mode. */
@@ -588,7 +595,7 @@ html[data-theme="classic"] .fl-snd{white-space:nowrap;font:600 13px var(--wn-san
 
 </style></head><body>
 <aside id="side" aria-label="Topics"><header><h1>Why Next?</h1>
-<small>A family-friendly learning map for ages 2–18: what to learn next, and why. <span id="cnt">1048 topics.</span></small>
+<small>A family-friendly learning map for ages 2–18: what to learn next, and why. <span id="cnt">1,149 lessons · 1,048 topics.</span></small>
 <button type="button" class="themebtn" id="themeBtn" aria-pressed="false">Night mode</button>
 <label class="sr" for="q">Search topics</label><input id="q" type="search" placeholder="Search topics, e.g. fractions…" aria-describedby="qcount" autocomplete="off"><span id="qcount" class="sr" role="status" aria-live="polite"></span>
 <div id="filters"><label><input type="checkbox" id="showOld"> also show earlier topics</label><label><input type="checkbox" id="onlyLes"> only topics with lessons</label></div></header>
@@ -597,4 +604,4 @@ html[data-theme="classic"] .fl-snd{white-space:nowrap;font:600 13px var(--wn-san
 <details class="howmap"><summary>How to read the map</summary><span class="legend"><span><span class="st h">hard</span> required</span><span><span class="st s">soft</span> helpful</span><span><span class="st b">bridge</span> link from a Why Next? topic into the upstream v1 map</span>
 <span style="color:var(--new)">■ Why Next? topic</span> <span style="color:var(--old)">■ upstream v1 topic</span></span>
 <p class="muted" id="stats">1048 Why Next? topics · 2409 Why Next? edges (549 bridge edges into upstream v1) · 1370 upstream v1 ancestor topics shown for context.</p></details><p style="margin:6px 0 0"><b>New: learn here too.</b> Topics marked <span class="dia" style="color:#7c3aed">◆</span> have a short interactive lesson. Set up a profile below to get “learn next” picks.</p><p class="muted" style="font-size:12px;margin-bottom:0">Builds on the Marble Skill Taxonomy v1 © Generative Spark, Inc. (github.com/withmarbleapp/os-taxonomy), used under ODbL 1.0 (database) and CC BY-SA 4.0 (content); this derived dataset is released under the same terms and is not affiliated with or endorsed by Generative Spark, Inc.</p></div><div id="learnHome"></div><div id="detail"></div></main>
-<script defer src="wn/core.js?v=21b2b5a3e6"></script><script defer src="wn/learn.js?v=ab0a6a81d9"></script><script defer src="wn/app.js?v=984db3c6d8"></script></body></html>
+<script defer src="wn/core.js?v=21b2b5a3e6"></script><script defer src="wn/learn.js?v=0cf76ed7c4"></script><script defer src="wn/app.js?v=6644e54e29"></script></body></html>
