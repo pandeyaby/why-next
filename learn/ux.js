@@ -15,12 +15,15 @@ function practiceDone(id){const pr=LEARN.prog(id)||{},les=LEARN.L[id];return{n:O
 function open(id){select(id,true);requestAnimationFrame(()=>{const l=document.getElementById('learn')||document.getElementById('detail');if(l){l.scrollIntoView({block:'start'});if(l.focus)l.focus({preventScroll:true})}})}
 
 // ---------- welcome: two questions that set the age band and goal (and the Guide's "About me") ----------
+function goalsFor(band){const G=LEARN_DATA.goals;return G.goals.filter(g=>!g.for||(band&&g.for.includes(band)))}
+function goalChips(){if(!pick.band)return `<p class="muted small ux-ph">Pick an age first and we’ll show ideas that fit.</p>`;
+ return `<div class="ux-chips">${goalsFor(pick.band).map(g=>`<button type="button" class="lbtn sm" data-goal="${esc(g.id)}" aria-pressed="${pick.goal===g.id?'true':'false'}">${esc(g.label)}</button>`).join('')}</div>`}
 function welcome(){const G=LEARN_DATA.goals;
  return `<section class="card ux-welcome" aria-labelledby="uxwH"><h2 id="uxwH" class="lh">Hello! Who’s learning today?</h2>
  <p class="muted small">Two taps and we’ll suggest a good place to start. It stays on this device, and you can change it any time.</p>
- <fieldset class="ux-q"><legend>How old are you?</legend><div class="ux-chips">${G.bands.map(b=>`<button type="button" class="lbtn sm" data-band="${esc(b.id)}" aria-pressed="false">${esc(b.label)}</button>`).join('')}</div></fieldset>
- <fieldset class="ux-q"><legend>What would you like to work on?</legend><div class="ux-chips">${G.goals.map(g=>`<button type="button" class="lbtn sm" data-goal="${esc(g.id)}" aria-pressed="false">${esc(g.label)}</button>`).join('')}</div></fieldset>
- <p><button type="button" class="lbtn" data-ux="start" disabled>Show me where to start</button> <button type="button" class="linkish" data-ux="skip">Skip for now</button></p></section>`}
+ <fieldset class="ux-q"><legend>How old are you?</legend><div class="ux-chips">${G.bands.map(b=>`<button type="button" class="lbtn sm" data-band="${esc(b.id)}" aria-pressed="${pick.band===b.id?'true':'false'}">${esc(b.label)}</button>`).join('')}</div></fieldset>
+ <fieldset class="ux-q"><legend>What would you like to work on?</legend><div id="uxGoals">${goalChips()}</div></fieldset>
+ <p><button type="button" class="lbtn" data-ux="start"${pick.band&&pick.goal?'':' disabled'}>Show me where to start</button> <button type="button" class="linkish" data-ux="skip">Skip for now</button></p></section>`}
 const pick={band:'',goal:''};
 function setSel(id,v){const s=document.getElementById(id);if(s&&v){s.value=v;s.dispatchEvent(new Event('change'))}}
 function finish(){const G=LEARN_DATA.goals,g=G.goals.find(x=>x.id===pick.goal);put(ONB,'done');
@@ -49,15 +52,22 @@ function render(){const m=document.getElementById('main');if(!m||busy)return;bus
 function onClick(e){const b=e.target.closest('button');if(!b||!b.closest('#uxTop'))return;
  if(b.dataset.uxGo){open(b.dataset.uxGo);return}
  if(b.dataset.band||b.dataset.goal){const k=b.dataset.band?'band':'goal';pick[k]=b.dataset[k];
-  b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));
+  if(k==='band'){const ok=new Set(goalsFor(pick.band).map(g=>g.id));if(pick.goal&&!ok.has(pick.goal))pick.goal='';
+   const box=document.getElementById('uxGoals');if(box)box.innerHTML=goalChips()}
+  b.closest('fieldset').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b||(x.dataset.goal&&x.dataset.goal===pick.goal)?'true':'false'));
   const s=document.querySelector('#uxTop [data-ux="start"]');if(s)s.disabled=!(pick.band&&pick.goal);return}
  if(b.dataset.ux==='start'){finish();return}
  if(b.dataset.ux==='skip'){put(ONB,'skip');render()}}
 
 // ---------- in a lesson: jump to the lab, and predict-then-reveal when there is no lab ----------
+function revealHead(){if(document.documentElement.classList.contains('wn-sheet'))return;
+ const lab=document.querySelector('#learn .ux-lab')||document.querySelector('#learn .lhead'),side=document.getElementById('side');
+ if(!lab)return;const r=lab.getBoundingClientRect(),cut=side&&getComputedStyle(side).position==='fixed'?side.getBoundingClientRect().top:innerHeight;
+ if(r.bottom>cut-8)scrollBy(0,Math.ceil(r.bottom-(cut-8)));else if(r.top<8)scrollBy(0,Math.ceil(r.top-8))}
 function labJump(root){const lb=document.getElementById('lbox'),hd=root.querySelector('.lhead');if(!lb||!hd||hd.querySelector('.ux-lab'))return;
  const b=document.createElement('button');b.type='button';b.className='lbtn sm ux-lab';b.textContent='Jump to the lab';
- b.onclick=()=>{lb.scrollIntoView({block:'start'});const f=lb.querySelector('button,input,select,[tabindex]');(f||lb).focus({preventScroll:true})};hd.appendChild(b)}
+ b.onclick=()=>{lb.scrollIntoView({block:'start'});const f=lb.querySelector('button,input,select,[tabindex]');(f||lb).focus({preventScroll:true})};hd.appendChild(b);
+ requestAnimationFrame(revealHead)}
 function predict(root,id){const les=LEARN.L[id];if(!les||les.lab||!Array.isArray(les.practice)||root.querySelector('.ux-pred'))return;
  if(predicted().includes(id))return;const src=les.practice.find(x=>x&&x.type==='mc');if(!src)return;
  const key=root.querySelector('p.key');if(!key)return;let it;try{it=LEARN_GEN.make(src)}catch(x){return}if(!it||!Array.isArray(it.choices))return;
@@ -84,4 +94,4 @@ function start(){const h=document.getElementById('learnHome');document.addEventL
 /* the viewer's select() and N arrive in a later script, so wait for them */
 let tries=0;function boot(){if(typeof select!=='function'||typeof N==='undefined'){if(++tries<400)setTimeout(boot,25);return}start()}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
-return{last,onboarded,subjects,render,_reset:()=>[LAST,ONB,PRED].forEach(k=>{try{localStorage.removeItem(k)}catch(x){}})}})();
+return{last,onboarded,subjects,render,revealHead,_reset:()=>[LAST,ONB,PRED].forEach(k=>{try{localStorage.removeItem(k)}catch(x){}})}})();

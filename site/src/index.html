@@ -56,7 +56,7 @@
   <div class="wrap hero2-grid">
     <div>
       <h1 id="hero-h">One small step,<br>then the next one.</h1>
-      <p class="hero2-lede">Short lessons for ages 2 to 18 that build on each other. Your child learns the idea; you get a note on how to help at home.</p>
+      <p class="hero2-lede">{{lessons}} short lessons for ages 2 to 18 that build on each other. Your child learns the idea; you get a note on how to help at home.</p>
       <div class="hero2-cta"><a class="btn" href="%%VIEWER%%">Pick up where you left off</a><a class="btn btn-ghost" href="%%VIEWER%%">See all the lessons</a></div>
       <nav class="ages" aria-label="Start at an age">
         <a href="%%VIEWER%%#t=mt_WcfaSfVT33">2–4</a><a href="%%VIEWER%%#t=mt_N8CpN1EJrP">5–7</a><a href="%%VIEWER%%#t=mt_Kr3IyA6m-O">8–11</a><a href="%%VIEWER%%#t=mt_hCVPYlF-7Y">11–14</a><a href="%%VIEWER%%#t=mt_1VmTUxBrNd">14–18</a>
@@ -172,22 +172,10 @@
     <div class="reveal">
       <p class="eyebrow">Tonight at the kitchen table</p>
       <h2 id="kitchen-h">Five minutes. One good question.</h2>
-      <svg class="kt-art" viewBox="0 0 420 220" role="img" aria-labelledby="kt-t"><title id="kt-t">A kitchen table with two mugs and an open notebook</title>
-        <rect x="10" y="40" width="400" height="170" rx="26" fill="#EBC28C"/><rect x="10" y="40" width="400" height="170" rx="26" fill="none" stroke="#D9A86A" stroke-width="2"/>
-        <path d="M40 80h340M40 125h340M40 170h340" stroke="#E0B47A" stroke-width="2" opacity=".6"/>
-        <g transform="rotate(-6 210 125)"><rect x="140" y="70" width="140" height="104" rx="8" fill="#fff"/><path d="M210 72v100" stroke="#EADCC8" stroke-width="2"/>
-          <path d="M152 92h46M152 106h40M152 120h46" stroke="#C9CFDA" stroke-width="3" stroke-linecap="round"/>
-          <path d="M222 150c12 0 14-40 28-40s14 26 20 26" fill="none" stroke="#D9542B" stroke-width="3" stroke-linecap="round"/><path d="M220 156h52M222 100v56" stroke="#1B2130" stroke-width="2" stroke-linecap="round"/>
-          <text x="153" y="152" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#2C4CA8">x²</text></g>
-        <path d="M300 168l70-36" stroke="#F2B33D" stroke-width="8" stroke-linecap="round"/><path d="M370 132l8-4" stroke="#1B2130" stroke-width="8" stroke-linecap="round"/>
-        <circle cx="78" cy="150" r="30" fill="#C2461C"/><circle cx="78" cy="150" r="21" fill="#7A3B1E"/><path d="M106 140a12 12 0 0 1 0 22" fill="none" stroke="#C2461C" stroke-width="7"/>
-        <circle cx="352" cy="78" r="26" fill="#0C7563"/><circle cx="352" cy="78" r="18" fill="#F6E3C8"/><path d="M376 70a10 10 0 0 1 0 18" fill="none" stroke="#0C7563" stroke-width="6"/>
-        <path d="M70 108c0-8 8-8 8-16M86 108c0-8 8-8 8-16" fill="none" stroke="#9AA3B5" stroke-width="2.5" stroke-linecap="round"/>
-        <g><rect x="250" y="2" width="96" height="34" rx="17" fill="#1B2130"/><path d="M268 34l-4 10 14-10z" fill="#1B2130"/><text x="298" y="25" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#fff">why?</text></g>
-      </svg>
+      {{{kitchenArt}}}
       <p class="lede-lg">Every age band in every subject has a short summary written for parents. Pair it with a quick check from the map and you have a conversation starter that isn’t “how was school?”.</p>
       <p class="kt-tip"><strong>Our tip:</strong> ask them to teach it back to you. If they can explain it to someone who has forgotten it, they’ve got it. If they get stuck, the map shows which earlier step to look at together.</p>
-      <p class="kt-count">{{kitchenCount}} summaries cover ages 11–18 in maths and science.</p>
+      <p class="kt-count">{{clusters}} short summaries for parents, across ages 2–18. {{kitchenCount}} of them cover ages 11–18 in maths and science.</p>
     </div>
     <article class="kt-card reveal d1" id="kt-card" aria-live="polite">
       {{{kitchenCard}}}
@@ -203,14 +191,15 @@
       <p class="lede-lg">From first counting to calculus, every topic is linked to what comes before it and what it unlocks.</p>
     </div>
     <dl class="stats reveal">
+      <div><dt>short lessons</dt><dd>{{lessons}}</dd></div>
       <div><dt>topics</dt><dd>{{topics}}</dd></div>
       <div><dt>links, each with a reason</dt><dd>{{links}}</dd></div>
-      <div><dt>topics written for ages 2–18</dt><dd>{{newTopics}}</dd></div>
+      <div><dt>Why Next? topics we added to the map</dt><dd>{{newTopics}}</dd></div>
       <div><dt>summaries for parents</dt><dd>{{clusters}}</dd></div>
       <div><dt>ages covered</dt><dd>{{minAge}}–{{maxAge}}</dd></div>
       <div><dt>curriculum standards referenced</dt><dd>{{standards}}</dd></div>
     </dl>
-    <p class="stats-note">All figures are counted from the published dataset ({{version}}). The curriculum standards come from {{curricula}} curricula. Most are inherited from the upstream data; {{newStandards}} US high-school science (NGSS) codes were added for this map.</p>
+    <p class="stats-note">Lesson counts come from the published Learn layer. The other figures are counted from the published dataset ({{version}}). The curriculum standards come from {{curricula}} curricula. Most are inherited from the upstream data; {{newStandards}} US high-school science (NGSS) codes were added for this map.</p>
   </div>
 </section>
 
@@ -271,8 +260,8 @@
   <div class="wrap narrow">
     <p class="eyebrow">FAQ</p>
     <h2 id="faq-h">Questions parents ask</h2>
-    <details><summary>Is this a course or an app?</summary><p>Neither. It’s a map: topics, the links between them, and a reason for each link. Use it alongside any school, textbook, tutor or app.</p></details>
-    <details><summary>Does it collect anything about my child?</summary><p>No. There are no accounts, cookies or analytics, and the demo on this page runs entirely in your browser. Close the tab and it’s gone.</p></details>
+    <details><summary>Is this a course or an app?</summary><p>It’s a free learning map with short interactive lessons. It isn’t a full course and you don’t need an account. Use it alongside any school, textbook, tutor or app.</p></details>
+    <details><summary>Does it collect anything about my child?</summary><p>The site sets no cookies and uses no trackers, and the demo on this page runs entirely in your browser. In the map, you can optionally save a first name, age and goal on this device only — nothing is sent to us. The Guide can answer from the lesson text on its own. If you turn on Live AI (it’s off unless you choose it), your question is sent to Google to write a reply; you can turn that off at any time.</p></details>
     <details><summary>How accurate is the demo?</summary><p>It’s a friendly estimate, not a test. Three answers can’t tell us everything, so we show what follows directly from your answers separately from what we’ve estimated by age, and we always say which is which. The topics and reasons themselves come straight from the dataset.</p></details>
     <details><summary>Who made it, and has it been checked?</summary><p>It builds on the open Marble Skill Taxonomy, which covers the primary years, and extends it to age 18. Every new topic and link was reviewed by its author and the dataset passes automated checks, but it has not yet been reviewed by teachers. If you spot something wrong, please say so on GitHub.</p></details>
     <details><summary>Which country’s curriculum does it follow?</summary><p>It’s organised by age rather than by one country’s school years, so families anywhere can use it. Where the underlying data mentions English Key Stages, this page shows the matching ages instead (hover for the Key Stage and the approximate US grades). Some science topics carry US high-school (NGSS) codes, and standards are only attached where a real code exists.</p></details>

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build site/data/demo.json and site/data/stats.json from out/merged/data (the real merged graph).
 Nothing here is invented: every topic, reason, prompt, summary and number is read from the data."""
-import json, collections, os, re
+import json, collections, os, re, glob
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 D = os.path.join(ROOT, 'out/merged/data/')
 OUT = os.path.join(ROOT, 'site/data/')
@@ -139,6 +139,7 @@ stats = {
  'crossDomainTeenLinks': sum(1 for e in E if T[e['topicId']]['domain'] != T[e['prerequisiteId']]['domain'] and T[e['topicId']]['ageRangeEnd'] >= 11),
  'demoTopics': sum(a['count'] for a in areas_out),
  'credit': CREDIT, 'version': MAN['taxonomyVersion'],
+ 'lessons': len(glob.glob(os.path.join(ROOT, 'learn/lessons/*.json'))),
 }
 assert stats['linksWithReason'] == stats['links']
 # hero: a real three-step chain with its two real reasons
