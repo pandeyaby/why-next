@@ -44,8 +44,23 @@ export function titlePromote(ids, query, titleOf, depth = 4, minTok = 2) {
   cand.sort((a, b) => tok(b) - tok(a));
   const w = cand[0];
   return [ids[0], w, ...ids.filter(x => x !== w && x !== ids[0])] }
-/* Same gate as the browser: nothing when the open lesson is already in the top 3, else the top 2 others. */
-export function gate(ids, openId, k = 2) { const top = ids.slice(0, 3); if (openId && top.includes(openId)) return []; return ids.filter(id => id !== openId).slice(0, k) }
+/* Same gate as the browser (learn/guide_kb.js related()): nothing when the open lesson already fits,
+   else the top 2 others. "Fits" means it is in the top 3, or it is in the top 8 and its title plus
+   key idea share at least two question tokens — so a general lesson that already answers the question
+   is not crowded out by a better-titled sibling (e.g. Wave properties vs Tides, Waves & Currents). */
+export const GATE = { top: 3, window: 8, minOverlap: 2 };
+export function covers(query, title, keyIdea, minTok = GATE.minOverlap) {
+  const qtok = tokens(query);
+  const lt = new Set(tokens((title || '') + ' ' + (keyIdea || '')));
+  return qtok.filter(w => lt.has(w)).length >= minTok }
+export function openFits(ids, openId, q, textOf) {
+  if (!openId) return false;
+  if (ids.slice(0, GATE.top).includes(openId)) return true;
+  const r = ids.indexOf(openId);
+  if (r < 0 || r >= GATE.window || !q || !textOf) return false;
+  const t = textOf(openId) || {}, title = typeof t === 'string' ? t : (t.title || ''), keyIdea = typeof t === 'string' ? '' : (t.keyIdea || '');
+  return covers(q, title, keyIdea) }
+export function gate(ids, openId, k = 2, q, textOf) { if (openFits(ids, openId, q, textOf)) return []; return ids.filter(id => id !== openId).slice(0, k) }
 export async function embedQuery(q, key, fetchFn = fetch, ms = 2500) { const ac = new AbortController(), t = setTimeout(() => ac.abort(), ms);
   try { const r = await fetchFn(`https://generativelanguage.googleapis.com/v1beta/models/${EMBED_MODEL}:embedContent`, { method: 'POST', signal: ac.signal,
       headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify({ content: { parts: [{ text: q }] }, taskType: 'RETRIEVAL_QUERY', outputDimensionality: EMBED_DIM }) });
@@ -55,5 +70,5 @@ export async function embedQuery(q, key, fetchFn = fetch, ms = 2500) { const ac 
 export async function hybridRelated(q, kb, key, fetchFn = fetch) { const s = loadVectors(); if (!s || !key || !kb) return null;
   const qv = await embedQuery(q, key, fetchFn); if (!qv) return null;
   const by = new Map(s.items.map(it => [it.id, it]));
-  const ids = gate(titlePromote(fuse(rankByVector(qv, s), kb.kw), q, id => (by.get(id) || {}).title), kb.open);
+  const ids = gate(titlePromote(fuse(rankByVector(qv, s), kb.kw), q, id => (by.get(id) || {}).title), kb.open, 2, q, id => by.get(id) || {});
   return ids.map(id => by.get(id)).filter(Boolean).map(it => ({ title: it.title, keyIdea: it.keyIdea })) }
