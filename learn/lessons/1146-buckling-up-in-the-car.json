@@ -1,0 +1,254 @@
+{
+ "topicId": "mt_czk2p0Wdyy",
+ "title": "Buckling up in the car",
+ "audience": "family",
+ "keyIdea": "Ride in your own car seat, in the back, on every trip, even a short one. Never sit on a grown-up's lap. Take a big puffy coat off before the straps go on, then put it on top, because a puffy coat squashes and leaves the straps loose. Click the buckle and let a grown-up check the straps are flat, not twisted, and snug. Stay buckled until the car is parked and a grown-up says, and tell them if a strap comes off. Get out on the pavement side, away from the cars.",
+ "familyTip": "Before the next car trip, play 'car seat check' together: coat off, bottom right back, straps on shoulders, click, click. Let your child tell you one thing to check on your seat belt too. When you park, ask: which side do we get out?",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Safe in the car, or not? Drag each card, or tap it and then tap a box.",
+  "opts": {
+   "bins": [
+    "Safe in the car",
+    "Not safe"
+   ],
+   "items": [
+    [
+     "My car seat in the back",
+     0
+    ],
+    [
+     "On a grown-up's lap",
+     1
+    ],
+    [
+     "Coat off, then straps on",
+     0
+    ],
+    [
+     "Puffy coat under the straps",
+     1
+    ],
+    [
+     "Stay buckled at a red light",
+     0
+    ],
+    [
+     "Get out on the road side",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagbuckle",
+  "caption": "Flagship lab: pick the safe seat, test straps with a puffy coat, click the buckle, spot faults, stay buckled and get out safely.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "In the car, you sit in your own car seat. It goes in the back. You use it every time, on a long trip and on a short trip. A lap is not a safe seat.",
+   "Is it cold? Take your big puffy coat off first. A puffy coat squashes and makes the straps loose. Put the coat on top of you after you click in.",
+   "Click, click! The straps go on your shoulders. They must be flat, not twisted. A grown-up pulls them snug.",
+   "Stay in your straps until the car is parked and a grown-up says. If a strap comes off, tell the grown-up. Get out on the pavement side, away from the cars."
+  ],
+  "adult": [
+   "Ages 3 to 4. In the UK the driver must make sure a child uses a suitable child car seat until they are 12 or 135 cm tall (GOV.UK; The Highway Code rule 100). In the US, NHTSA advises that all children under 13 ride in the back. The EYFS (2024) asks children to explain the reasons for rules and to manage their own safety with support. Key words: car seat, back seat, straps, buckle, click, snug, twisted, parked, pavement side.",
+   "Why the steps matter: a car seat only protects a child if it is used on every trip, however short (RoSPA), and fitted and adjusted correctly. A puffy coat feels snug, but in a crash it squashes and leaves slack in the straps, so RoSPA advises taking bulky coats off, tightening the straps, then adding a blanket or the coat on backwards. Straps should lie flat and untwisted. The Highway Code (rules 102 and 239) says children get in through the door nearest the kerb and get out on the side next to the kerb.",
+   "Common mistakes: skipping the car seat for a short trip; holding a child on a lap (in a crash, an adult's arms cannot hold them); a puffy coat under the straps; a twisted strap, or a strap slipped off a shoulder; a child unbuckling at a red light or to reach a dropped toy; and getting out on the road side. Be careful to praise a child who tells you about a loose strap: you want them to speak up, not to fix it themselves while the car moves.",
+   "In the lab your child drags a child into the right seat (the front seat, a grown-up's lap and the driver's seat each get a reason), pulls a child in a puffy coat forward and sees the squashed coat leave a red gap, then tests again without the coat. They drag both strap ends into the buckle, tap three faults to tell the grown-up, choose what to do on the drive and get out on the pavement side."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "It is a short trip in the car to the shop. Where do you sit and buckle up?",
+   "choices": [
+    "In my car seat in the back",
+    "On a grown-up's lap",
+    "In the front seat"
+   ],
+   "answer": 0,
+   "hint": "Do you use your car seat on short trips too?",
+   "explain": "Your own car seat, in the back, on every trip, even a short one. A lap is never a safe seat in a car."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "{n} children are going in the car. Each child needs their own car seat. How many car seats do they need?",
+   "answer": "n",
+   "params": {
+    "n": [
+     1,
+     4
+    ]
+   },
+   "hint": "One car seat for each child. Count the children.",
+   "explain": "{n} children need {n} car seats: one each, so every child is buckled in safely."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "It is cold. You have a big puffy coat on. What do you do before the straps go on?",
+   "choices": [
+    "Take the coat off, then put it on top",
+    "Keep the coat on under the straps",
+    "Leave the straps off"
+   ],
+   "answer": 0,
+   "hint": "What happens to a puffy coat when it gets squashed?",
+   "explain": "A puffy coat squashes and leaves the straps loose. Coat off, straps on and snug, then the coat goes on top."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "{n} children are buckled in. {m} more get in and click their buckles. How many children are buckled in now?",
+   "answer": "n+m",
+   "params": {
+    "n": [
+     1,
+     2
+    ],
+    "m": [
+     1,
+     2
+    ]
+   },
+   "hint": "Start at {n} and count on {m} more.",
+   "explain": "{n} and {m} more is {=n+m}. Now a grown-up checks all {=n+m} children's straps."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "The car stops at a red light. What do you do with your buckle?",
+   "choices": [
+    "Stay buckled until we park",
+    "Undo it, the car has stopped",
+    "Undo it and climb in the front"
+   ],
+   "answer": 0,
+   "hint": "Is the car parked, or will it go again soon?",
+   "explain": "A red light is a short stop and the car will go again. Stay buckled until the car is parked and a grown-up says."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Your strap comes off your shoulder on the drive. What do you do?",
+    "choices": [
+     "Tell the grown-up",
+     "Keep quiet",
+     "Climb out of the seat"
+    ],
+    "answer": 0,
+    "hint": "Who can stop the car safely and fix the strap?",
+    "explain": "Tell your grown-up straight away. They can stop somewhere safe and fix the strap."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "The car is parked. Which side do you get out?",
+    "choices": [
+     "The pavement side",
+     "The road side",
+     "Either side, quickly"
+    ],
+    "answer": 0,
+    "hint": "Which side has cars going past?",
+    "explain": "Cars go past on the road side, so get out on the pavement side with your grown-up."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "One of your straps is twisted. What should happen?",
+    "choices": [
+     "Tell a grown-up so they can make it flat",
+     "Nothing, twisted is fine",
+     "Take the strap off"
+    ],
+    "answer": 0,
+    "hint": "Straps work best when they lie flat.",
+    "explain": "Straps should lie flat, not twisted. Tell your grown-up and they will fix it."
+   },
+   {
+    "type": "numeric",
+    "id": "m4",
+    "prompt": "There are {n} seats in the back of a car. {m} of them have a car seat. How many back seats have no car seat?",
+    "answer": "n-m",
+    "params": {
+     "n": [
+      3,
+      4
+     ],
+     "m": [
+      1,
+      2
+     ]
+    },
+    "hint": "Take the seats with car seats away from all the seats.",
+    "explain": "{n} take away {m} is {=n-m}. A small child can only sit where there is a car seat for them."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Why is a grown-up's lap not a safe seat in the car?",
+    "choices": [
+     "In a crash, arms cannot hold you",
+     "Laps are too soft",
+     "It is only for long trips"
+    ],
+    "answer": 0,
+    "hint": "Think about a sudden stop. Can arms hold on?",
+    "explain": "In a crash or a sudden stop, a grown-up's arms cannot hold a child. Only a car seat with straps can."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "When can you undo your buckle?",
+    "choices": [
+     "When the car is parked and a grown-up says",
+     "When the car slows down",
+     "When you drop a toy"
+    ],
+    "answer": 0,
+    "hint": "Two things: the car has stopped for good, and someone says yes.",
+    "explain": "Wait until the car is parked and your grown-up says it is time. Then get out on the pavement side."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "You go in the car {n} times this week. You use your car seat on every trip. How many times do you use your car seat?",
+    "answer": "n",
+    "params": {
+     "n": [
+      2,
+      5
+     ]
+    },
+    "hint": "Every trip means each time you go in the car.",
+    "explain": "Every trip, so {n} times. Short trips need the car seat too."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Who checks that your car seat straps are snug?",
+    "choices": [
+     "A grown-up",
+     "Nobody",
+     "My teddy"
+    ],
+    "answer": 0,
+    "hint": "Who pulls the straps tight?",
+    "explain": "A grown-up pulls the straps snug and checks they are flat and on your shoulders."
+   }
+  ]
+ }
+}

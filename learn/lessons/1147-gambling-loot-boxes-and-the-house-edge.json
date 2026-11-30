@@ -1,0 +1,254 @@
+{
+ "topicId": "mt_s6LipmFUy9",
+ "title": "Gambling, loot boxes and the house edge",
+ "audience": "learner",
+ "keyIdea": "Gambling means risking money on a result decided by chance. Every casino game is built with a house edge, so over many bets players lose a fixed share of what they stake: on a European roulette wheel, red wins in 18 of 37 pockets, so each 1 pound bet on red loses about 2.7p on average. Each spin is independent, so a win is never due after a losing streak. Near misses, chasing losses and betting systems are hooks, not strategies. Loot boxes that you pay for with real money work on the same chance, and in the UK most gambling is for adults aged 18 and over.",
+ "familyTip": "Ask your child to explain the green 0 to you and why the casino always wins in the end. Talk about loot boxes in the games they play: do they cost real money, and is there a spending limit or parental control switched on? Agree who to talk to if gambling ever stops being fun for anyone they know.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Fact or myth about gambling? Drag each card, or tap it and then tap a box.",
+  "opts": {
+   "bins": [
+    "Fact",
+    "Myth"
+   ],
+   "items": [
+    [
+     "The house edge means the casino wins over time",
+     0
+    ],
+    [
+     "After 5 blacks, red is due",
+     1
+    ],
+    [
+     "A near miss pays nothing",
+     0
+    ],
+    [
+     "A system can beat roulette",
+     1
+    ],
+    [
+     "Paid loot boxes are a game of chance",
+     0
+    ],
+    [
+     "Chasing losses wins the money back",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flaghouse",
+  "caption": "Flagship lab: spin a roulette wheel, watch 20 players over 10,000 bets, test a streak, spot gambling hooks and price a loot box.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Gambling means risking money on something decided by chance, like a roulette spin, a scratch card or a slot machine. You might win, but the game is designed so that, over time, the people running it make money.",
+   "A European roulette wheel has 37 pockets: 18 red, 18 black and one green 0. A bet on red pays 1 pound if it wins, but red only comes up 18 times in 37, not half the time. That small gap is the house edge, and it costs about 2.7p for every 1 pound bet.",
+   "One spin can go either way, so some players win for a while. Over thousands of bets the luck evens out and the edge does not, so almost everyone ends up down. The wheel has no memory either: after five blacks in a row, red is still 18 in 37.",
+   "Watch out for hooks. A near miss is still a loss. Spending more to win back what you lost (chasing losses) makes things worse. Paid loot boxes in games are chance for real money too. If gambling ever stops being fun, talk to a trusted adult or call GamCare free on 0808 8020 133."
+  ],
+  "adult": [
+   "Ages 12 to 13. The DfE RSHE statutory guidance (2019) expects pupils to learn about the risks of online gambling, including the accumulation of debt, and how advertising and in-game spending can draw people in. The probability links to KS3 maths: outcomes, relative frequency and expected value. Key words: gambling, chance, odds, house edge, expected loss, independent events, gambler's fallacy, near miss, chasing losses, loot box. In Great Britain the legal age for most gambling is 18; the main exceptions are the National Lottery (16+) and low-stake category D machines such as coin pushers and crane grabs.",
+   "The maths: with 18 winning pockets out of 37, a 1 pound bet on red has an expected value of 18/37 minus 19/37, which is minus 1/37, or about minus 2.7p. That loss is small per bet but it scales with how much is staked, so in the long run a player loses about 2.7% of everything they bet, whatever their pattern of bets. Each spin is independent, so a streak changes nothing about the next result. For loot boxes, a 1 in 100 item is not guaranteed after 100 boxes: the chance of at least one is 1 minus 0.99 to the power 100, about 63%, and it takes 69 boxes just for an even chance.",
+   "Common mistakes: thinking red is a fair 50:50 (it forgets the green 0); believing a result is due after a streak (the gambler's fallacy); thinking a hot streak will continue; reading a near miss as nearly winning, when it pays nothing; chasing losses or borrowing to win money back; trusting a betting system such as doubling after each loss (it only raises the stakes against the same edge); and assuming that 100 boxes at 1 in 100 guarantees the item.",
+   "In the lab, learners spin the wheel and find the green 0, drag a slider to watch 20 players drift down over 10,000 bets, run a test of what comes after streaks of different lengths, choose responses to a near miss, a spent limit and a friend's system, and find the fewest loot boxes for an even chance. Industry principles from Ukie (2023) say that under-18s should not be able to buy paid loot boxes without a parent or guardian enabling it."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "In gambling, what does the house edge mean?",
+   "choices": [
+    "The built-in advantage that means the casino wins over many bets",
+    "The luckiest seat at the table",
+    "A bonus for players who keep playing"
+   ],
+   "answer": 0,
+   "hint": "Think about the green 0 on a roulette wheel.",
+   "explain": "The house edge is the advantage built into the game. On a European roulette wheel it is 1/37, so the casino keeps about 2.7p of every 1 pound bet on average."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "A game has a house edge of {e}%, so for every 100 pounds bet the player loses {e} pounds on average. A player bets 100 pounds a week for {n} weeks. How many pounds do they expect to lose?",
+   "answer": "e*n",
+   "params": {
+    "e": [
+     2,
+     5
+    ],
+    "n": [
+     2,
+     6
+    ]
+   },
+   "hint": "They lose {e} pounds on average each week. Multiply by {n} weeks.",
+   "explain": "{e} pounds a week for {n} weeks is {=e*n} pounds. The more you bet, the more the edge takes."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "Black has come up 5 times in a row on a roulette wheel. What is the chance the next spin is red?",
+   "choices": [
+    "Still 18 in 37",
+    "Much higher, red is due",
+    "Much lower, black is hot"
+   ],
+   "answer": 0,
+   "hint": "Does the wheel remember the last spins?",
+   "explain": "Each spin is independent. The wheel has no memory, so red is still 18 in 37. Believing a win is due is called the gambler's fallacy."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "A loot box costs {c} pounds. The rare item comes out 1 time in {n} on average. On average, how many pounds does it cost to get the rare item?",
+   "answer": "c*n",
+   "params": {
+    "c": [
+     1,
+     3
+    ],
+    "n": [
+     10,
+     20
+    ]
+   },
+   "hint": "On average it takes {n} boxes. Each box costs {c} pounds.",
+   "explain": "{n} boxes at {c} pounds each is {=c*n} pounds on average, and some players will pay much more than that."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "A slot machine stops with two cherries and the third just above the line. What does this mean?",
+   "choices": [
+    "It is a loss, near misses pay nothing",
+    "You nearly won, so play again",
+    "The machine is about to pay out"
+   ],
+   "answer": 0,
+   "hint": "How much money does a near miss pay?",
+   "explain": "A near miss is a loss. Machines show them because they feel like nearly winning and make people play on."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "In Great Britain, what is the legal age for most gambling, such as betting shops and casinos?",
+    "choices": [
+     "18",
+     "16",
+     "13"
+    ],
+    "answer": 0,
+    "hint": "It is the age you become an adult.",
+    "explain": "Most gambling is for adults aged 18 and over. The National Lottery is 16+, and low-stake category D machines like coin pushers are the main exception."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Someone has lost 20 pounds and spends 20 more to try to win it back. What is this called?",
+    "choices": [
+     "Chasing losses",
+     "A winning system",
+     "Good budgeting"
+    ],
+    "answer": 0,
+    "hint": "They are trying to get back money already lost.",
+    "explain": "Chasing losses usually means losing more, because the edge applies to every new bet. It is a warning sign of a gambling problem."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "A friend says doubling your bet after every loss always wins at roulette. Is he right?",
+    "choices": [
+     "No, no system beats the house edge",
+     "Yes, you must win eventually",
+     "Yes, if you start with a small bet"
+    ],
+    "answer": 0,
+    "hint": "Does any betting pattern change the 18 in 37?",
+    "explain": "Every bet still has the same edge. Doubling only makes the stakes grow fast, and a losing run can wipe out your money."
+   },
+   {
+    "type": "numeric",
+    "id": "m4",
+    "prompt": "A roulette wheel has {r} red pockets, {r} black pockets and 1 green pocket. How many pockets are there in total?",
+    "answer": "2*r+1",
+    "params": {
+     "r": [
+      9,
+      18
+     ]
+    },
+    "hint": "Add the red, the black and the green.",
+    "explain": "{r} + {r} + 1 = {=2*r+1} pockets. Red wins in {r} of them, which is less than half."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "A rare item in a loot box is 1 in 100. You buy 100 boxes. Are you sure to get it?",
+    "choices": [
+     "No, the chance is only about 63%",
+     "Yes, 100 boxes guarantees it",
+     "Yes, if you buy them all at once"
+    ],
+    "answer": 0,
+    "hint": "Each box is a new chance. Could all 100 miss?",
+    "explain": "Each box is independent, so all 100 can miss. The chance of at least one is about 63%, and you need 69 boxes just for an even chance."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Why do nearly all players end up down after thousands of roulette bets?",
+    "choices": [
+     "The house edge takes a share of every bet, and luck evens out",
+     "They were unlucky",
+     "They used the wrong system"
+    ],
+    "answer": 0,
+    "hint": "What stays the same on every single bet?",
+    "explain": "Short runs of luck go both ways, but the edge is on every bet. Over thousands of bets the luck evens out and the edge adds up."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Gambling has stopped being fun for someone you know. What is a good first step?",
+    "choices": [
+     "Talk to a trusted adult or call GamCare on 0808 8020 133",
+     "Lend them money to win it back",
+     "Keep it secret"
+    ],
+    "answer": 0,
+    "hint": "Who can help without making it worse?",
+    "explain": "Talking to a trusted adult or a free helpline such as GamCare is a good first step. Lending money feeds the chasing."
+   },
+   {
+    "type": "numeric",
+    "id": "m8",
+    "prompt": "Each 1 pound bet on red loses about 2.7p on average, which is about 27 pounds per 1,000 bets. A player makes {n} thousand bets of 1 pound. About how many pounds do they expect to lose?",
+    "answer": "27*n",
+    "params": {
+     "n": [
+      1,
+      4
+     ]
+    },
+    "hint": "27 pounds for each 1,000 bets. Multiply by {n}.",
+    "explain": "27 pounds times {n} is about {=27*n} pounds. Luck evens out; the edge does not."
+   }
+  ]
+ }
+}

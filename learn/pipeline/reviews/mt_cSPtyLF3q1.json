@@ -1,0 +1,54 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Checked on 29 Nov 2026 against Gregory (2008) 'Understanding evolutionary trees' (Evolution: Education and Outreach 1:121-137) and UC Berkeley's Understanding Evolution 'Reading trees' pages: tips are groups, branch points are common ancestors, relatedness is read from the most recent common ancestor, and rotating a node changes nothing. Tree used is (lizard, (crocodile, (Triceratops, (T. rex, (Velociraptor, pigeon))))): crocodiles and birds are archosaurs; Triceratops is an ornithischian dinosaur; T. rex, Velociraptor and birds are theropods, and dromaeosaurs such as Velociraptor sit closer to birds than tyrannosaurs do. Feature marks checked: backbone (all), a perforated hip socket (dinosaurs; closed in crocodiles and lizards), a wishbone (furcula, known in tyrannosaurids, absent in ornithischians), and big arm feathers (quill knobs on a Velociraptor ulna, Turner, Makovicky and Norell 2007, Science 317:1721). Numeric items use n tips -> n-1 branch points for a fully two-way splitting tree, which holds for every value in their ranges."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Targets the tree-reading errors documented by Meir et al. (2007) and Baum, Smith and Donovan (2005): reading across the tips so that neighbours look closest (spin step, challenge 'order', mastery m1), judging kinship by looks (crocodile vs lizard prediction, challenge 'look'), the ladder or 'most evolved on the right' reading (challenge 'ladder' and 'feature', m4), one tip as the ancestor of another ('birds came from T. rex', challenge 'ancestor', m2), and misreading marks as belonging only to the nearest tip ('tiponly') or to everything ('allabove'). Counting nodes is avoided: m9 counts tips above a mark, not nodes."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "The lab is built on a live cladogram data structure: tapping lettered branch points finds a most recent common ancestor computed from the tree, tracing lights both lines down to their meeting point, spinning reverses a node's children and re-lays the tips while a readout of the pigeon's closest relative stays fixed, feature tags are dropped on branch stems and judged by the set of tips above them, and a Velociraptor card is joined by splitting the pigeon's branch into a new point E. None of that could be reused for another topic by relabelling; flag_clado.js passes the 30% shingle check against every flagship lab, including flag_hips.js."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "Each step makes the learner do the reading before the text confirms it: they find point D themselves, see the crocodile's lines meet the pigeon at B but the lizard only at A, watch the pigeon move next to Triceratops while its closest relative stays T. rex, discover through the 'too many' or 'too few' replies that a mark must sit just below exactly the tips that have the feature, and use those marks to place Velociraptor. Done messages state the rule only after the action."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Three locked predictions with tempting wrong options the lab then disproves: crocodile closer to a lizard ('they look alike') is disproved by the trace; 'Triceratops, its new neighbour' after spinning is disproved by the unchanged readout; and 'next to T. rex, both meat-eaters' or 'next to the lizard, both have scales' for Velociraptor is disproved by the feature marks, and choosing below point D gets a reply about the wing feathers."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Seven challenge questions rotate; every wrong option carries its own slip tag with a specific reply: 'tip' (living groups sit at tips), 'size' (size is not on a cladogram), 'order' (spin and the tips swap), 'look' (crocodile meets birds higher), 'none', 'ladder', 'feature', 'ancestor' (tips are never ancestors), 'notdino', 'tiponly', 'allabove', 'wish' and 'hip'. In the lab itself, wrong marks name exactly which tips would wrongly gain or lose the feature, and wrong Velociraptor joins name the missing or extra feature."
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Kid text uses short sentences and everyday words (family tree, tip, lines meet, close family), with cladogram and common ancestor each explained the first time; it passes validate_lessons' learner readability limit, as does the adult text. Tip names wrap into two short lines on phones (Croco-/dile, Tricera-/tops) so labels stay at 12 px or more without overlapping."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "The gate's filler patterns all pass and explanation overlap with every other lesson is under 12%. Each kid paragraph teaches one reading rule (tips and branch points, trace to where lines meet, looks mislead, marks apply to every tip above); the adult paragraphs give curriculum links and key words, the shared-derived-feature idea with the tree's real features, named common mistakes with sources, and what the lab does."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked on iPhone 13 screenshots in light and dark themes for every step before and after Show me: the strip, lettered points (13 px radius, 30 px hit radius), tip labels and feature tags are readable and unclipped at 390 px; tags sit in a two-column row under the tree, every action also has a full-width button, and the canvas grows taller on narrow screens so the five or six tips never overlap. The root stem was lengthened after the first screenshots so the backbone mark sits on a visible branch."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every drag has a button route (Point A-D, Trace crocodile and ..., Spin point ..., '<feature>: below point ...', 'Join Velociraptor to ...') and tap-to-pick then tap-a-branch. The canvas has role img with an aria-label that describes the whole tree structure on entry and is updated with each reply; replies are also spoken through the live region. walk.cjs found no axe WCAG 2.1 AA violations in light or dark theme on desktop and iPhone 13, and no console errors."
+  }
+ },
+ "sources": [
+  "Gregory T. R. (2008) Understanding evolutionary trees. Evolution: Education and Outreach 1:121-137",
+  "Baum D. A., Smith S. D. and Donovan S. S. (2005) The tree-thinking challenge. Science 310:979-980",
+  "Meir E., Perry J., Herron J. C. and Kingsolver J. (2007) College students' misconceptions about evolutionary trees. American Biology Teacher 69:71-76",
+  "UC Berkeley Museum of Paleontology, Understanding Evolution: Reading trees; Misconceptions about trees",
+  "Turner A. H., Makovicky P. J. and Norell M. A. (2007) Feather quill knobs in the dinosaur Velociraptor. Science 317:1721",
+  "Natural History Museum, London: How dinosaurs evolved into birds (wishbone, hollow bones in theropods)",
+  "Brusatte S. L. (2012) Dinosaur Paleobiology. Wiley-Blackwell (perforate acetabulum of Dinosauria; Archosauria)",
+  "NGSS MS-LS4-2; National Curriculum in England, Science Year 6: Evolution and inheritance"
+ ]
+}

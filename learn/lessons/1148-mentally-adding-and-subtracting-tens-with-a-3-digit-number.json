@@ -1,0 +1,294 @@
+{
+ "topicId": "mt_aHQ9kNt3is",
+ "title": "Mentally adding and subtracting tens with a 3-digit number",
+ "audience": "family",
+ "keyIdea": "When you add or take away tens in your head, look at the tens digit. 40 is 4 tens, so 354 + 40 = 394: only the tens digit moves, and the hundreds and ones stay put. If the tens add up to 10 or more, 10 tens make a new hundred: 382 + 50 is 13 tens, so the answer is 432. If there are not enough tens to take away, break 1 hundred into 10 tens: 415 − 30 = 385.",
+ "familyTip": "Use spoons as tens and cups as hundreds. Lay out 354 as 3 cups, 5 spoons and 4 pegs, then add 4 spoons and read the new number. Try 382 + 50 next: when you reach 10 spoons, swap them for a cup. Then ask your child to set you one, and make the 3132 slip on purpose for them to catch.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Does the hundreds digit change? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Only the tens digit changes",
+    "The hundreds digit changes too"
+   ],
+   "items": [
+    [
+     "523 + 40",
+     0
+    ],
+    [
+     "572 + 60",
+     1
+    ],
+    [
+     "368 − 20",
+     0
+    ],
+    [
+     "714 − 30",
+     1
+    ],
+    [
+     "845 + 50",
+     0
+    ],
+    [
+     "906 − 10",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagtens3",
+  "caption": "Flagship lab: move ten rods on a place value chart, swap 10 tens for a hundred, break a hundred into tens, and find the missing tens.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Look at 354. It has 3 hundreds, 5 tens and 4 ones. To add 40, add 4 tens. 5 tens and 4 tens make 9 tens. So 354 + 40 = 394. Only the tens digit changes.",
+   "Taking away tens works the same way. 462 − 30: 6 tens take away 3 tens is 3 tens. So the answer is 432. The 4 hundreds and the 2 ones stay the same.",
+   "Sometimes the tens make 10 or more. 382 + 50 is 8 tens and 5 tens, which is 13 tens. 10 tens make 1 hundred. So you get 4 hundreds and 3 tens: 432.",
+   "Sometimes there are not enough tens. 415 has only 1 ten, so you cannot take 3 tens away. Break 1 hundred into 10 tens. Now you have 11 tens. Take away 3 to leave 8 tens: 385."
+  ],
+  "adult": [
+   "Ages 7 to 8. The National Curriculum in England (Year 3) asks children to add and subtract numbers mentally, including a three-digit number and tens. Common Core 2.NBT.B.8 asks for mentally adding 10 or 100 to a number, and 3.NBT.A.2 for adding and subtracting within 1000 using place value. Key words: hundreds, tens, ones, digit, place value, exchange (regroup), ten tens make one hundred.",
+   "The idea underneath is that a number like 40 is a count of tens, so it changes the tens place and nothing else, unless the tens total reaches 10 or more, or there are too few tens to take away. Then a hundred is exchanged: 10 tens become 1 hundred when adding, and 1 hundred becomes 10 tens when taking away. The NCETM calls this regrouping. Children who see it with base-ten rods can later do it in their heads.",
+   "Common mistakes: putting the tens into the ones digit (354 + 40 = 358) or the hundreds (754); writing 13 tens as 13 in the middle (382 + 50 = 3132) or dropping the new hundred (332); taking the smaller digit from the bigger one in the tens (415 − 30 = 425); breaking a hundred but not taking it away (485); and reading 5 tens as 5, so 247 + 5 = 297.",
+   "In the lab your child drags ten rods onto a place value chart. They add 4 tens to 354 and take 3 tens from 462. With 382 + 50 the tens column fills up, so they swap 10 tens for a hundred. With 415 − 30 the tens run out, so they break a hundred into tens. Last, they find how many tens turn 247 into 297."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Mentally adding tens to a 3-digit number: 354 + 40 = ?",
+   "choices": [
+    "394",
+    "358",
+    "754"
+   ],
+   "answer": 0,
+   "hint": "40 is 4 tens. Which digit counts the tens in 354?",
+   "explain": "354 has 5 tens. 5 tens + 4 tens = 9 tens, so 354 + 40 = 394. The hundreds and ones stay the same."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "Add the tens in your head: {=100*h+10*t+o} + {=10*d}",
+   "answer": "100*h+10*t+o+10*d",
+   "params": {
+    "h": [
+     1,
+     8
+    ],
+    "t": [
+     0,
+     4
+    ],
+    "o": [
+     0,
+     9
+    ],
+    "d": [
+     1,
+     5
+    ]
+   },
+   "hint": "{=10*d} is {d} tens. Add {d} to the tens digit, {t}.",
+   "explain": "{t} tens + {d} tens = {=t+d} tens. The tens stay under 10, so only the tens digit changes: {=100*h+10*t+o+10*d}."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "Take away the tens in your head: {=100*h+10*t+o} − {=10*d}",
+   "answer": "100*h+10*t+o-10*d",
+   "params": {
+    "h": [
+     1,
+     9
+    ],
+    "t": [
+     5,
+     9
+    ],
+    "o": [
+     0,
+     9
+    ],
+    "d": [
+     1,
+     5
+    ]
+   },
+   "hint": "{=10*d} is {d} tens. Take {d} from the tens digit, {t}.",
+   "explain": "{t} tens − {d} tens = {=t-d} tens. The hundreds and ones stay the same: {=100*h+10*t+o-10*d}."
+  },
+  {
+   "type": "mc",
+   "id": "p4",
+   "prompt": "382 + 50 = ?",
+   "choices": [
+    "432",
+    "332",
+    "3132"
+   ],
+   "answer": 0,
+   "hint": "8 tens and 5 tens is 13 tens. What do 10 of those tens make?",
+   "explain": "13 tens is 1 hundred and 3 tens. So 3 hundreds become 4 hundreds, and the answer is 432."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "415 − 30 = ?",
+   "choices": [
+    "385",
+    "425",
+    "485"
+   ],
+   "answer": 0,
+   "hint": "415 has only 1 ten. Break 1 hundred into 10 tens first.",
+   "explain": "Break a hundred: 3 hundreds and 11 tens. 11 tens − 3 tens = 8 tens, so 415 − 30 = 385."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Which digit changes in 627 + 20?",
+    "choices": [
+     "Only the tens digit",
+     "Only the ones digit",
+     "The hundreds digit too"
+    ],
+    "answer": 0,
+    "hint": "20 is 2 tens. Do 2 tens and 2 tens pass 9 tens?",
+    "explain": "627 + 20 = 647. 2 tens + 2 tens = 4 tens, so only the tens digit changes."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Sam says 263 + 50 = 2113. What went wrong?",
+    "choices": [
+     "He wrote 11 tens in one place",
+     "He added to the ones",
+     "Nothing, he is right"
+    ],
+    "answer": 0,
+    "hint": "Can one place hold the number 11?",
+    "explain": "6 tens + 5 tens = 11 tens, which is 1 hundred and 1 ten. So 263 + 50 = 313."
+   },
+   {
+    "type": "numeric",
+    "id": "m3",
+    "prompt": "Work it out in your head: {=100*h+10*t+o} + {=10*d}",
+    "answer": "100*h+10*t+o+10*d",
+    "params": {
+     "h": [
+      1,
+      8
+     ],
+     "t": [
+      6,
+      9
+     ],
+     "o": [
+      0,
+      9
+     ],
+     "d": [
+      4,
+      9
+     ]
+    },
+    "hint": "{t} tens + {d} tens = {=t+d} tens. Do 10 of them make a new hundred?",
+    "explain": "{=t+d} tens is 1 hundred and {=t+d-10} tens. So the answer is {=100*h+10*t+o+10*d}."
+   },
+   {
+    "type": "numeric",
+    "id": "m4",
+    "prompt": "What is {=100*h+10*t+o} − {=10*d}?",
+    "answer": "100*h+10*t+o-10*d",
+    "params": {
+     "h": [
+      2,
+      9
+     ],
+     "t": [
+      0,
+      3
+     ],
+     "o": [
+      0,
+      9
+     ],
+     "d": [
+      4,
+      9
+     ]
+    },
+    "hint": "There are only {t} tens. Break 1 hundred into 10 tens first.",
+    "explain": "Break a hundred: {=h-1} hundreds and {=t+10} tens. Take away {d} tens to leave {=t+10-d} tens: {=100*h+10*t+o-10*d}."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "247 + ? = 297",
+    "choices": [
+     "50",
+     "5",
+     "500"
+    ],
+    "answer": 0,
+    "hint": "Only the tens digit changed, from 4 to 9. How many tens is that?",
+    "explain": "9 tens − 4 tens = 5 tens, and 5 tens is 50. So 247 + 50 = 297."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "605 − 20 = ?",
+    "choices": [
+     "585",
+     "625",
+     "405"
+    ],
+    "answer": 0,
+    "hint": "605 has 0 tens. What do you need to break first?",
+    "explain": "Break 1 hundred into 10 tens: 5 hundreds and 10 tens. 10 tens − 2 tens = 8 tens, so the answer is 585."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Which number fact helps with 352 + 40?",
+    "choices": [
+     "5 + 4 = 9",
+     "2 + 4 = 6",
+     "3 + 4 = 7"
+    ],
+    "answer": 0,
+    "hint": "Which digit of 352 counts the tens?",
+    "explain": "352 has 5 tens, and 40 is 4 tens. 5 + 4 = 9, so 5 tens + 4 tens = 9 tens: 352 + 40 = 392."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Mia works out 736 − 40 and gets 336. What is right?",
+    "choices": [
+     "696",
+     "336",
+     "776"
+    ],
+    "answer": 0,
+    "hint": "40 is tens, not hundreds. 736 has only 3 tens.",
+    "explain": "Mia took 4 from the hundreds. Break a hundred: 6 hundreds and 13 tens. 13 tens − 4 tens = 9 tens, so 736 − 40 = 696."
+   }
+  ]
+ }
+}
