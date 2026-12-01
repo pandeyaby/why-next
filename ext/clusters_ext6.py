@@ -76,7 +76,7 @@ CLUSTERS6 = {
 ("Learning to Learn", 10): "Your child is learning what the evidence says about how people learn, including why 'learning styles' is a myth, why mixing up practice helps, and how to spend the next practice on the part they find hard.",
 # ---------------- wave 8: new young English, Maths, Personal & Social and Learning to Learn (17 Nov 2026)
 ("Phonics & Word Reading", 2): "Your child is learning to listen closely and tell everyday sounds apart, to feel the beat in songs, and to hear when words in a rhyme sound the same at the end.",
-("Phonics & Word Reading", 3): "Your child is hearing when words start with the same sound, like 'big brown bear', playing with long and short voice sounds, and blending spoken sounds into a word with no letters to look at.",
+("Phonics & Word Reading", 3): "Your child is hearing when words start with the same sound, like 'big brown bear', playing with long and short voice sounds, blending spoken sounds into a word with no letters to look at, and noticing that signs, packets and shop fronts say something: using the picture and colour as clues, then looking at the letters, such as the first letter of their name.",
 ("Reading Comprehension", 2): "Your child is sharing picture books the right way up, talking about the pictures, and joining in with the repeated lines of favourite stories and rhymes.",
 ("Reading Comprehension", 3): "Your child is putting picture cards in order and telling a familiar story in their own words — who was in it and what happened.",
 ("Writing Composition", 3): "Your child is making marks and scribbles and telling you what they mean.",

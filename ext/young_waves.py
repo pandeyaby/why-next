@@ -26,3 +26,4 @@ import src_young31  # noqa: F401  (wave 31: young English voice levels, Learning
 import src_young32  # noqa: F401  (wave 32: young Science bubbles, PSD kitchen safety)
 import src_young33  # noqa: F401  (wave 33: young Learning to Learn, does my answer make sense?)
 import src_young34  # noqa: F401  (wave 34: young PSD wearing a helmet that fits)
+import src_young35  # noqa: F401  (wave 35: young English environmental print, signs and logos)
