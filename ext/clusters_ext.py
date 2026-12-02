@@ -81,3 +81,5 @@ CLUSTERS = {
 
 from clusters_ext6 import CLUSTERS6  # noqa: E402
 CLUSTERS.update(CLUSTERS6)
+# wave 38 (clusters_ext6.py is at the 20 KB limit, so later extensions to its summaries go here)
+CLUSTERS[("Ecosystems & Habitats", 5)] = CLUSTERS[("Ecosystems & Habitats", 5)][:-1] + ", and that some animals, like hedgehogs, hibernate: they store fat in autumn, sleep all winter in a nest of dry leaves, and must be left alone."
