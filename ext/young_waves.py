@@ -30,3 +30,4 @@ import src_young35  # noqa: F401  (wave 35: young English environmental print, s
 import src_young36  # noqa: F401  (wave 36: young Maths routes and landmarks, Learning to Learn remembering to do something later)
 import src_young37  # noqa: F401  (wave 37: young English words with two meanings, PSD looking after a pet)
 import src_young38  # noqa: F401  (wave 38: young Science hibernation, a long winter sleep)
+import src_young39  # noqa: F401  (wave 39: young English writing a list, one thing on each line)
