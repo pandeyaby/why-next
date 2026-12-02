@@ -85,3 +85,6 @@ CLUSTERS.update(CLUSTERS6)
 CLUSTERS[("Ecosystems & Habitats", 5)] = CLUSTERS[("Ecosystems & Habitats", 5)][:-1] + ", and that some animals, like hedgehogs, hibernate: they store fat in autumn, sleep all winter in a nest of dry leaves, and must be left alone."
 # wave 39
 CLUSTERS[("Writing Composition", 4)] = CLUSTERS[("Writing Composition", 4)][:-1] + ", and to write a list for a job, with a heading at the top and one thing on each line, ticking things off as they are found."
+# wave 40
+CLUSTERS[("Scientific Inquiry", 6)] = "Your child is learning that people solve problems by copying nature: finding the tiny hooks on a burr that gave us hook-and-loop straps, matching a problem to the plant or animal part that already solves it, copying the part that does the job, and testing the copy."
+CLUSTERS[("Learning to Learn", 7)] = CLUSTERS[("Learning to Learn", 7)][:-1] + ", and to say key words out loud to remember them, because a word you say stands out more than one you only read."
