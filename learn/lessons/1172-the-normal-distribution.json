@@ -1,0 +1,262 @@
+{
+ "topicId": "mt_oOYWGYmlqH",
+ "title": "The normal distribution",
+ "audience": "learner",
+ "keyIdea": "A normal distribution is a symmetric bell-shaped curve, written X ~ N(μ, σ²). The mean μ sets the centre and the standard deviation σ sets the spread; the points of inflection are at μ ± σ. The total area is 1, and area is probability, so P(X = a) = 0 for a single value. About 68% of values lie within 1σ of the mean, 95% within 2σ and 99.7% within 3σ, so for heights N(170, 8²) about 68% are between 162 and 178 cm and about 2.5% are above 186 cm. Doubling σ halves the peak. Only use the model for one symmetric group with thin tails.",
+ "familyTip": "Ask your teenager what N(170, 8²) means and to sketch it with 162, 178 and 186 marked. Then ask: about what percentage of people are taller than 186 cm, and why is it 2.5% and not 5%?",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Is a normal model a good fit for each data set? Drag each card into a box, or tap it and then tap a box.",
+  "opts": {
+   "bins": [
+    "Normal model fits",
+    "Not a good fit"
+   ],
+   "items": [
+    [
+     "Heights of adult women",
+     0
+    ],
+    [
+     "Repeated measurement errors",
+     0
+    ],
+    [
+     "Masses of apples from one orchard",
+     0
+    ],
+    [
+     "Household incomes",
+     1
+    ],
+    [
+     "Scores on one fair dice",
+     1
+    ],
+    [
+     "Heights of children and parents together",
+     1
+    ],
+    [
+     "Waiting times for a late bus",
+     1
+    ],
+    [
+     "Diameters of machine-made bolts",
+     0
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagnormal",
+  "caption": "Flagship lab: a peg-board bell, μ and σ handles, 68–95–99.7 bands, heights as N(170, 8²), and normal or not.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Many sets of data pile up in the middle and thin out both ways. Heights, masses of apples and small measuring errors do this. The shape is a bell. We call it the normal distribution. We write X ~ N(μ, σ²). Here μ is the mean and σ² is the variance. So N(170, 8²) has mean 170 and standard deviation 8.",
+   "The mean μ is the centre. Change it and the curve slides along. The shape stays the same. The standard deviation σ is the spread. Make it bigger and the curve gets wider and lower. The area under the curve is always 1, so twice as wide means half as tall. The curve changes how it bends at μ − σ and μ + σ.",
+   "Area is probability. About 68% of values are within 1σ of the mean. About 95% are within 2σ. About 99.7% are within 3σ. For heights N(170, 8²), about 68% are from 162 to 178 cm. 5% are outside 154 to 186 cm, but that is two tails. So only 2.5% are above 186 cm. Split the 5% in half.",
+   "A single value has no width, so P(X = 170) is 0. Ask about a range. Only use the model for one group that is symmetric with thin tails. Incomes are skewed. Two groups mixed give two peaks. A dice gives flat bars. None of these is normal."
+  ],
+  "adult": [
+   "Ages 16 to 18. US Common Core (HSS-ID.A.4) asks students to use the mean and standard deviation to fit data to a normal distribution, to estimate population percentages, and to recognise data sets for which that is not appropriate. AQA (7357) and Edexcel (9MA0) A-level Mathematics teach the normal distribution N(μ, σ²) and its points of inflection at μ ± σ, and later standardise with Z = (X − μ) ÷ σ. Key terms: normal distribution, bell curve, mean, standard deviation, variance, point of inflection, area, probability, empirical rule.",
+   "The 68–95–99.7 rule (the empirical rule) gives the area within 1, 2 and 3 standard deviations: more exactly 68.27%, 95.45% and 99.73%. It splits into symmetric pieces: 34% from μ to μ + σ, 13.5% from μ + σ to μ + 2σ, 2.35% from μ + 2σ to μ + 3σ and 0.15% beyond. The peak height is 1 ÷ (σ√(2π)), so doubling σ halves the peak while the total area stays 1.",
+   "Common mistakes: using 5% for one tail beyond 2σ instead of 2.5%; reading N(20, 9) as σ = 9 when 9 is the variance, so σ = 3; thinking a bigger σ makes the curve taller; giving a single value a probability, such as the height of the peak, when P(X = a) = 0; using 34% for a band that covers both sides of the mean; and putting the points of inflection at μ ± 2σ. Be careful not to force a normal model onto skewed, bimodal or bounded data, such as incomes with mean £35,000 and SD £25,000, where it would predict many negative incomes.",
+   "In the lab the student drops balls through a peg board and sees chance build a bell. They drag a curve onto apple data, then refit it after every apple gains 10 g. They drag the inflection handle to fit σ = 10 and σ = 20 and watch the peak halve. They shade 1σ, 2σ and 3σ bands, shade height ranges for N(170, 8²), and sort six data sets into normal or not."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "The normal distribution: about what percentage of values lie within one standard deviation of the mean?",
+   "choices": [
+    "68%",
+    "95%",
+    "50%"
+   ],
+   "answer": 0,
+   "hint": "The 68–95–99.7 rule: the first number is for 1σ either side of the mean.",
+   "explain": "About 68% lie between μ − σ and μ + σ: 34% on each side of the mean."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "X ~ N({m}, {s}²). What value is two standard deviations above the mean?",
+   "answer": "m+2*s",
+   "params": {
+    "m": [
+     40,
+     80
+    ],
+    "s": [
+     2,
+     9
+    ]
+   },
+   "hint": "Start at the mean {m} and add 2 lots of σ = {s}.",
+   "explain": "μ + 2σ = {m} + 2 × {s} = {=m+2*s}."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "X ~ N({m}, {s}²). Using the 68–95–99.7 rule, about what percentage of values are above {=m+s}? Give a number.",
+   "answer": "16",
+   "params": {
+    "m": [
+     30,
+     90
+    ],
+    "s": [
+     3,
+     12
+    ]
+   },
+   "hint": "{=m+s} is μ + σ. Half the values are above μ, and 34% are between μ and μ + σ.",
+   "explain": "{=m+s} is μ + σ. Above it: 50% − 34% = 16%."
+  },
+  {
+   "type": "mc",
+   "id": "p4",
+   "prompt": "X ~ N(20, 9). What is the standard deviation σ?",
+   "choices": [
+    "3",
+    "9",
+    "81"
+   ],
+   "answer": 0,
+   "hint": "In N(μ, σ²) the second number is the variance, σ².",
+   "explain": "In N(μ, σ²) the 9 is the variance σ², so σ = √9 = 3, not 9."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Heights are modelled as N(170, 8²) in cm. About what percentage are taller than 186 cm?",
+   "choices": [
+    "2.5%",
+    "5%",
+    "95%"
+   ],
+   "answer": 0,
+   "hint": "186 is μ + 2σ. 95% is inside ±2σ, and the 5% outside is split between two tails.",
+   "explain": "5% lie outside 154 to 186 cm, split equally, so about 2.5% are above 186 cm."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "numeric",
+    "id": "m1",
+    "prompt": "The masses of {=100*n} apples are modelled as N(150, 10²) in grams. About how many apples are between 130 g and 170 g?",
+    "answer": "95*n",
+    "params": {
+     "n": [
+      2,
+      9
+     ]
+    },
+    "hint": "130 and 170 are μ ± 2σ. What percentage lies within 2σ?",
+    "explain": "About 95% lie within 2σ, and 95% of {=100*n} is {=95*n} apples."
+   },
+   {
+    "type": "numeric",
+    "id": "m2",
+    "prompt": "X ~ N(50, {=s*s}). What is the standard deviation σ?",
+    "answer": "s",
+    "params": {
+     "s": [
+      2,
+      9
+     ]
+    },
+    "hint": "The second number in N(μ, σ²) is the variance. Take its square root.",
+    "explain": "σ² = {=s*s}, so σ = √{=s*s} = {s}."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Keep μ the same and double σ. What happens to the peak of the normal curve?",
+    "choices": [
+     "It halves in height",
+     "It doubles in height",
+     "It stays the same height"
+    ],
+    "answer": 0,
+    "hint": "The total area under the curve must stay 1.",
+    "explain": "The peak is 1 ÷ (σ√(2π)). Twice as wide means half as tall, so the area stays 1."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Where are the points of inflection of the curve for N(μ, σ²)?",
+    "choices": [
+     "At μ − σ and μ + σ",
+     "At μ − 2σ and μ + 2σ",
+     "At the peak, x = μ"
+    ],
+    "answer": 0,
+    "hint": "Find where the curve changes from bending down to bending up.",
+    "explain": "The curve changes from concave to convex exactly one standard deviation either side of the mean: μ ± σ."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Which data set is least suited to a normal model?",
+    "choices": [
+     "Household incomes in a town",
+     "Repeated measurements of one length",
+     "Masses of apples from one orchard"
+    ],
+    "answer": 0,
+    "hint": "Look for skew, two peaks or a hard limit at 0.",
+    "explain": "Incomes are skewed right with a long tail of high earners and none below 0, so a symmetric bell fits badly."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Scores are modelled as N(100, 15²). About what percentage lie between 85 and 115?",
+    "choices": [
+     "68%",
+     "95%",
+     "34%"
+    ],
+    "answer": 0,
+    "hint": "How many standard deviations is 15 points?",
+    "explain": "85 to 115 is μ ± 1σ, so about 68%. 34% is only one side, 100 to 115."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Heights are modelled as N(170, 8²) in cm. What is P(X = 170) exactly?",
+    "choices": [
+     "0",
+     "The height of the peak",
+     "0.5"
+    ],
+    "answer": 0,
+    "hint": "Probability is area under the curve. How wide is a single value?",
+    "explain": "A single value has zero width, so its area is 0. Ask about a range, such as 169.5 to 170.5 cm."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Heights are modelled as N(170, 8²) in cm. About what percentage are between 154 and 178 cm?",
+    "choices": [
+     "81.5%",
+     "68%",
+     "95%"
+    ],
+    "answer": 0,
+    "hint": "154 is μ − 2σ and 178 is μ + σ. Add the pieces 13.5, 34 and 34.",
+    "explain": "13.5% + 34% + 34% = 81.5% of heights lie between 154 and 178 cm."
+   }
+  ]
+ }
+}
