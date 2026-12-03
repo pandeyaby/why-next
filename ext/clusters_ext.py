@@ -93,3 +93,5 @@ CLUSTERS[("Responsible Decision-Making", 6)] = CLUSTERS[("Responsible Decision-M
 # wave 42
 CLUSTERS[("Counting & Cardinality", 4)] = CLUSTERS[("Counting & Cardinality", 4)][:-1] + ", and seeing 4 and 5 at a glance in dice and five-frame patterns, such as 'two and two'."
 CLUSTERS[("Phonics & Word Reading", 4)] = "Your child is learning to hear the separate sounds in spoken words: picking out the last sound in a short word, such as /t/ at the end of cat, by listening to the sound, not looking at the last letter."
+# wave 43
+CLUSTERS[("Responsible Decision-Making", 4)] = CLUSTERS[("Responsible Decision-Making", 4)][:-1] + ", and never to eat berries, leaves or mushrooms they find outside unless a trusted grown-up says they are safe food."
