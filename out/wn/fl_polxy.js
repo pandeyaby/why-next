@@ -66,7 +66,7 @@ function drawR(y0,free){const g=A.ctx,dk=A.col.dark,n=layout(y0,free?8:62);X.gri
  X.dot(g,p,SEL);S.hand=p;X.tag(g,`(${fmt(S.x)}, ${fmt(S.y)})`,p.x,p.y+(S.y>=0?-24:24),dk?'#0f172a':'#ffffff',dk?'#93c5fd':SEL,13)}
 function drawTrap(y0){const g=A.ctx,dk=A.col.dark,n=layout(y0,8);X.grid(g,G,n,dk);const p=X.px(G,-2,2);X.tri(g,G,-2,2,dk);
  X.ray(g,G,S.ang,n,S.fixed?(dk?'#86efac':OK):(dk?'#fca5a5':NO),!S.fixed);X.arc(g,G,S.ang,G.u*.8,dk?'#f472b6':'#be185d');X.dot(g,p,SEL);
- const k=M.round(S.ang/P*12),e=X.px(G,M.cos(S.ang)*n*.92,M.sin(S.ang)*n*.92);S.rayEnd=e;X.tag(g,`\u03b8 = ${th(k)}`,e.x,e.y+(M.sin(S.ang)>0?14:-14),'#ffffff',S.fixed?OK:'#9f1239',13);
+ const k=M.round(S.ang/P*12),e=X.px(G,M.cos(S.ang/2)*1.7,M.sin(S.ang/2)*1.7);S.rayEnd=e;X.tag(g,`\u03b8 = ${th(k)}`,e.x+30,e.y,'#ffffff',S.fixed?OK:'#9f1239',13);
  X.tag(g,'(\u22122, 2)',p.x,p.y-24,dk?'#0f172a':'#ffffff',dk?'#93c5fd':SEL,13)}
 function drawRound(y0){const g=A.ctx,dk=A.col.dark,n=layout(y0,8);X.grid(g,G,n,dk);const R=ROUND[M.min(S.i,3)],p=X.px(G,R.x,R.y),ok=S.ok[S.i];
  X.ray(g,G,R.calc*P/12+(S.spin||0),n,dk?'#fca5a5':NO,1);if(ok){X.ray(g,G,R.k*P/12,n*.95,dk?'#86efac':OK,0);X.arc(g,G,R.k*P/12,G.u*.7,dk?'#86efac':OK)}X.dot(g,p,SEL);
