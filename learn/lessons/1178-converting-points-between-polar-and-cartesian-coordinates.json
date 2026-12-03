@@ -1,0 +1,254 @@
+{
+ "topicId": "mt_3a5gfbq0JH",
+ "title": "Converting points between polar and Cartesian coordinates",
+ "audience": "family",
+ "keyIdea": "To go from polar to Cartesian, use x = r cos θ and y = r sin θ, keeping the signs that cos and sin have in that quadrant. To go from Cartesian to polar, r = √(x² + y²), and tan θ = y/x. But tan⁻¹ on a calculator only gives angles between −π/2 and π/2, so sketch the point first. If x < 0, add π (point above the x-axis) or take away π (point below it) to get −π < θ ≤ π. Points on the y-axis have no y/x: θ is π/2 or −π/2 by eye.",
+ "familyTip": "Ask your teenager to mark four points on squared paper, one in each quadrant, such as (2, 2), (−2, 2), (−2, −2) and (2, −2). Before they touch a calculator, they say which way each one points from the origin. Then they compare that with what tan⁻¹(y/x) gives and say which ones need ±π.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Does tan⁻¹(y/x) give θ straight away, or does it need ±π? Drag each point into a box.",
+  "opts": {
+   "bins": [
+    "Keep tan⁻¹(y/x)",
+    "Needs ±π"
+   ],
+   "items": [
+    [
+     "(3, 4)",
+     0
+    ],
+    [
+     "(−3, 4)",
+     1
+    ],
+    [
+     "(2, −5)",
+     0
+    ],
+    [
+     "(−1, −1)",
+     1
+    ],
+    [
+     "(5, −12)",
+     0
+    ],
+    [
+     "(−6, 1)",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagpolxy",
+  "caption": "Flagship lab: drag a polar point and read x and y off a triangle, find r, turn the tan⁻¹ ray by π, and fix one point in each quadrant.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "A point can be named two ways. Cartesian (x, y) says how far across and how far up. Polar (r, θ) says how far out from the origin, and at what angle from the positive x-axis.",
+   "Polar to Cartesian: draw the right-angled triangle. The slanted side is r. Across is x = r cos θ. Up is y = r sin θ. So (4, 2π/3) is (−2, 2√3). The point is up and to the left, so x is negative.",
+   "Cartesian to polar: r is the slanted side, so r = √(x² + y²). For (−2, 2), r = √8 = 2√2. Do not add x and y. Squares are never negative.",
+   "The angle needs care. tan θ = y/x, but tan⁻¹ only gives angles from −π/2 to π/2. For (−2, 2) it says −π/4, which points down and to the right. That is the wrong way. Add π to get 3π/4. Below the x-axis with x < 0, take away π instead. Always sketch the point first."
+  ],
+  "adult": [
+   "This sits in A-level Further Mathematics, polar coordinates (ages 16 to 18). It is also used when finding the modulus and argument of a complex number. The conversion formulae are x = r cos θ, y = r sin θ, r² = x² + y² and tan θ = y/x. The angle is measured anticlockwise from the initial line, the positive x-axis. The usual principal range is −π < θ ≤ π. Some questions ask for 0 ≤ θ < 2π instead.",
+   "Polar to Cartesian is direct, since cos and sin carry the signs. The reverse needs a quadrant check. The inverse tangent returns values in (−π/2, π/2) only, so it is right when x > 0. When x < 0 the true angle differs by π: add π if y ≥ 0, take away π if y < 0. Points with x = 0 lie on the y-axis, where y/x is undefined, so θ = ±π/2. This is the same case analysis as the two-argument function atan2(y, x) used in programming.",
+   "Common mistakes: trusting tan⁻¹(y/x) for a point with x < 0; writing r = x + y or |x| + |y| instead of √(x² + y²); swapping sin and cos; losing the sign of cos in the second or third quadrant; and giving 4π/3 when the range asked for is −π < θ ≤ π. Encourage a quick sketch before any calculation, and a check that the answer points into the same quadrant.",
+   "In the lab, learners predict first. They drag a point in polar steps while a live triangle shows x = r cos θ and y = r sin θ, then drag to (−2, 2) and choose r. They turn a dashed calculator ray through π until it passes through the point, fix one point in each quadrant, and explore freely. Each wrong challenge answer names the slip."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Converting polar and Cartesian coordinates: what are the Cartesian coordinates of the polar point (4, 2π/3)?",
+   "choices": [
+    "(−2, 2√3)",
+    "(2, 2√3)",
+    "(2√3, −2)"
+   ],
+   "answer": 0,
+   "hint": "Use x = r cos θ and y = r sin θ. Which quadrant is 2π/3 in?",
+   "explain": "x = 4 cos(2π/3) = 4 × (−1/2) = −2 and y = 4 sin(2π/3) = 4 × √3/2 = 2√3. The point is in the second quadrant, so x is negative."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "The polar point ({a}, π/3) has which Cartesian x-coordinate?",
+   "answer": "a/2",
+   "params": {
+    "a": [
+     2,
+     8
+    ]
+   },
+   "hint": "x = r cos θ, and cos(π/3) = 1/2.",
+   "explain": "x = {a} × cos(π/3) = {a} × 1/2 = {=a/2}."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "Find r² for the Cartesian point (−{a}, {b}).",
+   "answer": "a*a+b*b",
+   "params": {
+    "a": [
+     1,
+     6
+    ],
+    "b": [
+     1,
+     6
+    ]
+   },
+   "hint": "r² = x² + y². A negative x still gives a positive square.",
+   "explain": "r² = (−{a})² + {b}² = {=a*a} + {=b*b} = {=a*a+b*b}, so r is the square root of {=a*a+b*b}."
+  },
+  {
+   "type": "mc",
+   "id": "p4",
+   "prompt": "For the point (−3, −3), a calculator gives tan⁻¹(y/x) = π/4. What is θ, with −π < θ ≤ π?",
+   "choices": [
+    "−3π/4",
+    "π/4",
+    "5π/4"
+   ],
+   "answer": 0,
+   "hint": "Sketch it. Which quadrant is (−3, −3) in? Is it above or below the x-axis?",
+   "explain": "(−3, −3) is in the third quadrant, below the x-axis with x < 0, so take away π: π/4 − π = −3π/4. π/4 points the opposite way, and 5π/4 is outside the range."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Write the Cartesian point (0, −5) in polar form, with r ≥ 0 and −π < θ ≤ π.",
+   "choices": [
+    "(5, −π/2)",
+    "(5, π/2)",
+    "(5, π)"
+   ],
+   "answer": 0,
+   "hint": "y/x is undefined here. Where is the point: up, down, left or right of the origin?",
+   "explain": "The point is 5 units straight down, so r = 5 and θ = −π/2. π/2 points up and π points left."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Convert the polar point (3, π/6) to Cartesian coordinates.",
+    "choices": [
+     "(3√3/2, 3/2)",
+     "(3/2, 3√3/2)",
+     "(3√3, 3)"
+    ],
+    "answer": 0,
+    "hint": "cos(π/6) = √3/2 and sin(π/6) = 1/2.",
+    "explain": "x = 3 × √3/2 = 3√3/2 and y = 3 × 1/2 = 3/2. Swapping them uses sin for x, and dropping the halves forgets the exact values."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Convert the Cartesian point (−1, √3) to polar form, with −π < θ ≤ π.",
+    "choices": [
+     "(2, 2π/3)",
+     "(2, −π/3)",
+     "(4, 2π/3)"
+    ],
+    "answer": 0,
+    "hint": "r = √(1 + 3). The calculator gives tan⁻¹(−√3) = −π/3. Is x negative?",
+    "explain": "r = √(1 + 3) = 2. x < 0 and y > 0, so add π: −π/3 + π = 2π/3. (2, −π/3) points into the fourth quadrant, and 4 is r², not r."
+   },
+   {
+    "type": "numeric",
+    "id": "m3",
+    "prompt": "The polar point ({a}, −π/2) has which Cartesian y-coordinate?",
+    "answer": "-a",
+    "params": {
+     "a": [
+      2,
+      9
+     ]
+    },
+    "hint": "y = r sin θ, and sin(−π/2) = −1.",
+    "explain": "y = {a} × sin(−π/2) = {a} × (−1) = −{a}. The point is straight down from the origin."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Why can tan⁻¹(y/x) on its own give the wrong polar angle?",
+    "choices": [
+     "It only returns angles between −π/2 and π/2",
+     "Calculators round the answer",
+     "tan has no inverse"
+    ],
+    "answer": 0,
+    "hint": "Which quadrants do angles between −π/2 and π/2 point into?",
+    "explain": "tan⁻¹ only returns angles between −π/2 and π/2, which point to the right. For points with x < 0 you must add or take away π."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Convert (−2, −2√3) to polar form, with −π < θ ≤ π.",
+    "choices": [
+     "(4, −2π/3)",
+     "(4, π/3)",
+     "(4, 4π/3)"
+    ],
+    "answer": 0,
+    "hint": "r = √(4 + 12). The calculator gives π/3. The point is below the x-axis with x < 0.",
+    "explain": "r = √16 = 4. Below the x-axis with x < 0, so take away π: π/3 − π = −2π/3. 4π/3 is the same direction but outside the range."
+   },
+   {
+    "type": "numeric",
+    "id": "m6",
+    "prompt": "A point has Cartesian coordinates ({a}, −{b}). What is r² in its polar form?",
+    "answer": "a*a+b*b",
+    "params": {
+     "a": [
+      2,
+      7
+     ],
+     "b": [
+      1,
+      5
+     ]
+    },
+    "hint": "Square both coordinates and add them.",
+    "explain": "r² = {a}² + (−{b})² = {=a*a} + {=b*b} = {=a*a+b*b}."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Which pair of equations turns a polar point (r, θ) into Cartesian (x, y)?",
+    "choices": [
+     "x = r cos θ, y = r sin θ",
+     "x = r sin θ, y = r cos θ",
+     "x = r tan θ, y = r"
+    ],
+    "answer": 0,
+    "hint": "x runs along the initial line, next to the angle θ.",
+    "explain": "x = r cos θ and y = r sin θ: x is the side next to θ, y is the side opposite it, and r is the hypotenuse."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Write the Cartesian point (−4, 0) in polar form, with r ≥ 0 and −π < θ ≤ π.",
+    "choices": [
+     "(4, π)",
+     "(4, 0)",
+     "(−4, 0)"
+    ],
+    "answer": 0,
+    "hint": "Which way does the point lie from the origin?",
+    "explain": "It is 4 units to the left, so r = 4 and θ = π. θ = 0 points right, and the principal form keeps r ≥ 0."
+   }
+  ]
+ }
+}
