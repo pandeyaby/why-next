@@ -1,0 +1,247 @@
+{
+  "topicId": "mt_3436MG69lZ",
+  "title": "Spotting misleading graphs and statistics",
+  "audience": "family",
+  "keyIdea": "A graph can show true numbers and still mislead. Check five things. Where does the vertical axis start? A truncated axis makes a small gap look huge. Are the intervals on each axis equal? A picture scaled by k in both directions has k² times the area, so doubling its height makes it look 4 times as big. Is any data left out? Picking a convenient time window is cherry-picking. Which average is it? One extreme value pulls the mean, while the median shows the typical value. To make it fair, redraw it: axis from 0, equal intervals, equal widths, all the data and the right average.",
+  "familyTip": "Next time an advert or news story shows a chart, play 'spot the trick': where does the axis start, are the gaps between labels equal, and what is left out? Then sketch a fair version together on scrap paper.",
+  "status": "self-checked",
+  "visual": {
+    "type": "sorter",
+    "caption": "Drag each graph into a box, or tap it and then a box.",
+    "opts": {
+      "bins": [
+        "Misleading",
+        "Fair"
+      ],
+      "items": [
+        [
+          "Bar chart whose vertical axis starts at 90",
+          0
+        ],
+        [
+          "Bar chart with the axis from 0 and equal bar widths",
+          1
+        ],
+        [
+          "Time axis labelled 2000, 2010, 2020, 2021 at equal spacing",
+          0
+        ],
+        [
+          "Pictogram that repeats one same-size icon per 10 sales",
+          1
+        ],
+        [
+          "Price graph showing only the 4 months that fell",
+          0
+        ],
+        [
+          "Pay summary using the median when one pay is huge",
+          1
+        ]
+      ]
+    }
+  },
+  "lab": {
+    "type": "flagmislead",
+    "caption": "Flagship lab: undo five tricks by hand: truncated axis, unequal intervals, area-scaled pictures, cherry-picking and a skewed mean.",
+    "opts": {
+      "step": 0
+    }
+  },
+  "explain": {
+    "kid": [
+      "Start with the axes. If the vertical axis starts at 90 instead of 0, bars of 92 and 96 look like 2 and 6: B seems 3 times as big when it is only about 4% bigger. Also check that the gaps between labels are equal: 10 years drawn the same width as 1 year bends a straight line.",
+      "Pictures trick the eye through area. Scale a picture by a factor k in both directions and its area grows by k². Doubling the height of a bike picture makes it look 4 times as big, not 2. A fair pictogram repeats the same icon, or scales it by √2 ≈ 1.41 for double.",
+      "Ask what was left out. Showing only the 4 months when prices fell 30% hides that they rose 20% over 2 years. That is cherry-picking: choosing the data that suits the claim.",
+      "Ask which average it is. If nine people earn about £23k and one earns £250k, the mean is £45 900 but the median is £23 500. One extreme value pulls the mean; the median shows the typical value."
+    ],
+    "adult": [
+      "Ages 13 to 15. GCSE Maths (DfE 2013) asks students to read and draw charts 'and know their appropriate use' (S2). It also asks them to compare data sets using 'appropriate measures of central tendency' (S4). GCSE Statistics names the tricks: students must 'recognise where errors in construction lead to graphical misrepresentation including but not limited to incorrect scales, truncated axis, distorted sizing' (AQA 8382, C3b). In the US, Common Core S-IC.6 asks students to 'evaluate reports based on data'. Key terms: truncated axis, scale, interval, pictogram, area scale factor, cherry-picking, mean, median.",
+      "The area trick comes from similar shapes. If lengths grow by k, areas grow by k² and volumes by k³. So a 3-D picture of a doubled value can look 8 times as big. Tufte's 'lie factor' puts a number on it: the size of the effect shown, divided by the size of the effect in the data. For the cut-off chart here it is (6 ÷ 2 − 1) ÷ (96 ÷ 92 − 1), about 46.",
+      "Common mistakes: comparing bar heights without checking where the axis starts; assuming the labels on an axis are evenly spaced; judging a picture by its height when the eye reads its area; trusting a short window of data without asking about the rest; and treating 'average' as always the mean. A cut-off axis is not always wrong. A temperature line graph need not start at 0. But on a bar chart the bar's length stands for the value, so bars should start at 0.",
+      "In the lab your teenager drags a cut-off axis down to 0. They re-space hidden 10-year gaps until a 'slowing' curve turns into a straight line. They size a picture until its area doubles (k = √2). They slide a window over 24 months to find a picked-out fall inside a rise. Then they drag one high pay and watch the mean move while the median stays put. Each wrong answer in the challenge names the trick that was missed."
+    ]
+  },
+  "practice": [
+    {
+      "type": "mc",
+      "id": "p1",
+      "prompt": "A bar chart's vertical axis starts at 90, not 0. Why is this graph misleading?",
+      "choices": [
+        "Small differences look much bigger than they are",
+        "The bars are the wrong colour",
+        "It is not misleading: the numbers are true"
+      ],
+      "answer": 0,
+      "hint": "Measure the bars from the bottom of the chart. What value does the bottom stand for?",
+      "explain": "Cutting off the bottom of the bars, a truncated axis, makes a small gap look huge: 92 and 96 look like 2 and 6."
+    },
+    {
+      "type": "numeric",
+      "id": "p2",
+      "prompt": "The vertical axis starts at 90. Bar A shows 92 and bar B shows {b}. How many times as tall does bar B look?",
+      "answer": "(b-90)/2",
+      "hint": "Each bar is drawn from 90, so its height is its value minus 90.",
+      "explain": "Bar B is drawn {b} − 90 = {=b-90} tall and bar A is 92 − 90 = 2 tall, so B looks {=(b-90)/2} times as tall, though {b} is only a little more than 92.",
+      "params": {
+        "b": [
+          94,
+          98
+        ]
+      }
+    },
+    {
+      "type": "numeric",
+      "id": "p3",
+      "prompt": "A picture is enlarged by a scale factor of {k} in both height and width. How many times as big is its area?",
+      "answer": "k*k",
+      "hint": "Area scales by the square of the length scale factor.",
+      "explain": "Area is multiplied by {k}² = {=k*k}, so the picture looks {=k*k} times as big even if the value only went up {k} times.",
+      "params": {
+        "k": [
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "type": "numeric",
+      "id": "p4",
+      "prompt": "Nine people each earn £20k a year and the boss earns £{x}k. What is the mean pay, in £k?",
+      "answer": "(180+x)/10",
+      "hint": "Add all ten pays and divide by 10.",
+      "explain": "The total is 9 × 20 + {x} = {=180+x}, so the mean is {=(180+x)/10}k, while the median is still £20k.",
+      "params": {
+        "x": [
+          100,
+          300
+        ]
+      }
+    },
+    {
+      "type": "mc",
+      "id": "p5",
+      "prompt": "A time axis is labelled 2000, 2010, 2020, 2021, 2022 at equal spacing. What is the problem?",
+      "choices": [
+        "The intervals are not equal",
+        "It should start at year 0",
+        "There is no problem"
+      ],
+      "answer": 0,
+      "hint": "Work out the number of years in each gap.",
+      "explain": "The first two gaps are 10 years and the rest are 1 year, but all are drawn the same width, which bends the line and changes the story."
+    }
+  ],
+  "mastery": {
+    "passMark": 4,
+    "draw": 5,
+    "pool": [
+      {
+        "type": "mc",
+        "id": "m1",
+        "prompt": "Sales went up {k} times, and an advert drew its picture {k} times as tall and {k} times as wide. What does it look like?",
+        "choices": [
+          "{=k*k} times as big",
+          "{k} times as big",
+          "The same size"
+        ],
+        "answer": 0,
+        "hint": "What happens to area when both lengths are multiplied by {k}?",
+        "explain": "Area grows by {k} × {k} = {=k*k}, so a {k}-fold rise looks like a {=k*k}-fold rise.",
+        "params": {
+          "k": [
+            2,
+            5
+          ]
+        }
+      },
+      {
+        "type": "mc",
+        "id": "m2",
+        "prompt": "An advert shows only the 4 months when prices fell, from 2 years of data. What is this called?",
+        "choices": [
+          "Cherry-picking",
+          "A truncated axis",
+          "A fair sample"
+        ],
+        "answer": 0,
+        "hint": "Was the time window chosen to suit the claim?",
+        "explain": "Cherry-picking: choosing the part of the data that supports a claim and leaving out the rest."
+      },
+      {
+        "type": "mc",
+        "id": "m3",
+        "prompt": "Nine people earn about £23k and one earns £250k. Which average best describes typical pay?",
+        "choices": [
+          "The median",
+          "The mean",
+          "The range"
+        ],
+        "answer": 0,
+        "hint": "Which average is pulled by one extreme value?",
+        "explain": "The median. The one very high pay pulls the mean up to about £46k, above what 9 of the 10 earn."
+      },
+      {
+        "type": "numeric",
+        "id": "m4",
+        "prompt": "To show a value that doubled, by what scale factor should a picture's height and width both grow? Give your answer to 2 decimal places.",
+        "answer": 1.41,
+        "hint": "You need k × k = 2, so k is the square root of 2.",
+        "explain": "k = √2 ≈ 1.41, because 1.41² ≈ 2, so the area doubles."
+      },
+      {
+        "type": "mc",
+        "id": "m5",
+        "prompt": "Which change makes a misleading bar chart fair?",
+        "choices": [
+          "Start the vertical axis at 0 and keep the bars the same width",
+          "Draw the bars in 3-D",
+          "Show only the best year"
+        ],
+        "answer": 0,
+        "hint": "In a bar chart, the bar's length should stand for its value.",
+        "explain": "Starting at 0 makes each bar's length match its value, and equal widths stop area from exaggerating."
+      },
+      {
+        "type": "numeric",
+        "id": "m6",
+        "prompt": "Over 2 years a price rose, but an advert shows only the months when it fell from 200 to {p}. What percentage fall does the advert show?",
+        "answer": "(200-p)/2",
+        "hint": "Percentage change = change ÷ starting value × 100.",
+        "explain": "(200 − {p}) ÷ 200 × 100 = {=(200-p)/2}% fall. The advert picked the falling months and left out the rise over the whole 2 years.",
+        "params": {
+          "p": [
+            140,
+            180
+          ]
+        }
+      },
+      {
+        "type": "mc",
+        "id": "m7",
+        "prompt": "A line graph of temperature has a vertical axis from 10 °C to 20 °C. Is that misleading?",
+        "choices": [
+          "Not necessarily: a line graph's axis need not start at 0, but the scale must be clear",
+          "Yes, every axis must start at 0",
+          "Yes, temperatures cannot be graphed"
+        ],
+        "answer": 0,
+        "hint": "Do bar lengths matter on a line graph?",
+        "explain": "Bars must start at 0 because their length stands for the value. A line graph shows change, so a labelled axis from 10 °C can be fair."
+      },
+      {
+        "type": "mc",
+        "id": "m8",
+        "prompt": "A company says average pay is £45 900, but most staff earn under £27k. How can both be true?",
+        "choices": [
+          "It used the mean, pulled up by one very high pay",
+          "It used the median",
+          "It used a truncated axis"
+        ],
+        "answer": 0,
+        "hint": "Which average adds every value, however extreme?",
+        "explain": "The mean adds every pay, so one very high pay drags it far above what most people earn."
+      }
+    ]
+  }
+}
