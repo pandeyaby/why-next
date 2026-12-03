@@ -90,3 +90,6 @@ CLUSTERS[("Scientific Inquiry", 6)] = "Your child is learning that people solve 
 CLUSTERS[("Learning to Learn", 7)] = CLUSTERS[("Learning to Learn", 7)][:-1] + ", and to say key words out loud to remember them, because a word you say stands out more than one you only read."
 # wave 41
 CLUSTERS[("Responsible Decision-Making", 6)] = CLUSTERS[("Responsible Decision-Making", 6)][:-1] + ", and how to be seen near roads: bright colours by day and reflective strips in the dark."
+# wave 42
+CLUSTERS[("Counting & Cardinality", 4)] = CLUSTERS[("Counting & Cardinality", 4)][:-1] + ", and seeing 4 and 5 at a glance in dice and five-frame patterns, such as 'two and two'."
+CLUSTERS[("Phonics & Word Reading", 4)] = "Your child is learning to hear the separate sounds in spoken words: picking out the last sound in a short word, such as /t/ at the end of cat, by listening to the sound, not looking at the last letter."
