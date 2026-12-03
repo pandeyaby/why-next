@@ -1,0 +1,282 @@
+{
+ "topicId": "mt_vk8X2_ONkk",
+ "title": "Hearing the last sound in a word",
+ "audience": "family",
+ "keyIdea": "Every word ends with a sound. To find it, say the word slowly and listen right to the end: c-a-t ends with /t/, and s-u-n ends with /n/. Listen, do not look: cake ends with the letter e, but the last sound you hear is /k/. Two letters can make one sound, so fish ends with /sh/ and bell ends with one /l/. Words that end with the same sound do not always rhyme: cat and boat both end with /t/, but only cat and hat rhyme.",
+ "familyTip": "Play I spy with end sounds: 'I spy something that ends with /t/.' Stretch the word as you say it, like c-a-t, and let your child find a hat, a coat or a cat. Then swap and let them choose the sound.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Listen to the end. Drag each word into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Ends with /t/",
+    "Ends with /n/"
+   ],
+   "items": [
+    [
+     "hat",
+     0
+    ],
+    [
+     "sun",
+     1
+    ],
+    [
+     "net",
+     0
+    ],
+    [
+     "ten",
+     1
+    ],
+    [
+     "boat",
+     0
+    ],
+    [
+     "pen",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flaglastsnd",
+  "caption": "Flagship lab: roll words on a sound train, sort by last sound, pick the sound not the letter, tell rhymes from shared ends, and I spy /g/.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Say a word slowly. Listen right to the end. That is the last sound. C-a-t ends with /t/. S-u-n ends with /n/.",
+   "The first sound can trick you. Net starts with /n/, but it ends with /t/. Ten starts with /t/, but it ends with /n/.",
+   "Listen, do not look. Cake ends with the letter e, but you hear /k/ at the end. Fish ends with /sh/. Bell ends with one /l/.",
+   "Cat and boat both end with /t/. They do not rhyme. Cat and hat rhyme, because the a-t part is the same."
+  ],
+  "adult": [
+   "Ages 4 to 5. Picking out one sound in a spoken word is called phoneme isolation. The US Common Core asks kindergarten children to 'isolate and pronounce the initial, medial vowel, and final sounds (phonemes) in three-phoneme (CVC) words' (RF.K.2d). In England this oral work runs through Phase 1 of Letters and Sounds (Aspect 7, oral blending and segmenting) and into Phase 2 phonics in Reception. Key words: sound, phoneme, first sound, last sound, rhyme.",
+   "The first sound is usually heard most easily, the last sound next, and the middle vowel last. This is all done by ear: say the word slowly, stretch it (sss-u-nnn), and listen to the very end. Say sounds short and pure (t, not tuh).",
+   "Common mistakes: giving the first sound instead of the last (net is /n/); naming the last letter instead of the last sound (cake is /e/, fish is /h/); hearing two sounds for a double letter (bell); and mixing up rhyme with a shared last sound. Rhymes match from the vowel to the end (c-at, h-at); cat and boat share only /t/.",
+   "In the lab your child rolls words past as a sound train and picks the last carriage, sorts pictures by last sound when the first sound is a trap, chooses the sound and not the letter for cake, bell and fish, judges pairs as rhyme or same last sound, and plays I spy with /g/. Each wrong choice gets its own reply."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "What is the last sound in sun?",
+   "choices": [
+    "/n/",
+    "/s/",
+    "/u/"
+   ],
+   "answer": 0,
+   "hint": "Say it slowly: s-u-n. What do you hear at the end?",
+   "explain": "/n/. S-u-n ends with /n/. /s/ is the first sound."
+  },
+  {
+   "type": "mc",
+   "id": "p2",
+   "prompt": "{n} hats sit on a shelf. Which word ends with the same sound as hat?",
+   "choices": [
+    "boat",
+    "hen",
+    "horse"
+   ],
+   "answer": 0,
+   "hint": "Say hat slowly: h-a-t. Now listen to the end of each word.",
+   "explain": "Boat. B-oa-t ends with /t/, just like h-a-t, so it goes with the {n} hats. Hen starts like hat, but ends with /n/.",
+   "params": {
+    "n": [
+     2,
+     6
+    ]
+   }
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "Cake ends with the letter e. What is the last sound you hear?",
+   "choices": [
+    "/k/",
+    "/e/",
+    "/c/ and /e/"
+   ],
+   "answer": 0,
+   "hint": "Say cake out loud. Does the e make a sound?",
+   "explain": "/k/. The e at the end of cake makes no sound of its own."
+  },
+  {
+   "type": "numeric",
+   "id": "p6",
+   "prompt": "In I spy, you find {n} things that end with /t/. Then you find a coat. How many things that end with /t/ now?",
+   "answer": "n+1",
+   "params": {
+    "n": [
+     2,
+     6
+    ]
+   },
+   "hint": "Coat is c-oa-t, so it ends with /t/ too. Count on 1.",
+   "explain": "C-oa-t ends with /t/, so {n} and 1 more is {=n+1} things."
+  },
+  {
+   "type": "mc",
+   "id": "p4",
+   "prompt": "Cat and boat both end with /t/. Do they rhyme?",
+   "choices": [
+    "No: they only share the last sound",
+    "Yes, they rhyme",
+    "Yes, they start the same"
+   ],
+   "answer": 0,
+   "hint": "Rhymes match from the vowel to the end: c-at, h-at.",
+   "explain": "No. Cat and boat both end with /t/, but -at and -oat sound different, so they do not rhyme."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "{n} dogs run in the park. What is the last sound in dog?",
+    "choices": [
+     "/g/",
+     "/d/",
+     "/o/"
+    ],
+    "answer": 0,
+    "hint": "Say it slowly: d-o-g. Listen right to the end.",
+    "explain": "/g/. D-o-g ends with /g/, so the {n} dogs end with /g/ too. /d/ is the first sound and /o/ is in the middle.",
+    "params": {
+     "n": [
+      2,
+      6
+     ]
+    }
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "What is the last sound in fish?",
+    "choices": [
+     "/sh/",
+     "/h/",
+     "/f/"
+    ],
+    "answer": 0,
+    "hint": "Two letters at the end make one sound here.",
+    "explain": "/sh/. S and h make one sound, so f-i-sh ends with /sh/."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Bell has two l letters. How many /l/ sounds do you hear at the end?",
+    "choices": [
+     "One",
+     "Two",
+     "None"
+    ],
+    "answer": 0,
+    "hint": "Say bell slowly: b-e-ll. Count the sounds at the end.",
+    "explain": "One. Two l letters make one /l/ sound, so bell ends with /l/."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Net starts with /n/. What sound does it end with?",
+    "choices": [
+     "/t/",
+     "/n/",
+     "/e/"
+    ],
+    "answer": 0,
+    "hint": "Say it slowly: n-e-t. Listen past the start.",
+    "explain": "/t/. N-e-t starts with /n/ and ends with /t/."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Which word ends with /n/?",
+    "choices": [
+     "sun",
+     "nut",
+     "net"
+    ],
+    "answer": 0,
+    "hint": "Nut and net start with /n/. Which one ends with it?",
+    "explain": "Sun. S-u-n ends with /n/. Nut and net only start with /n/."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Which two words rhyme?",
+    "choices": [
+     "pen and ten",
+     "pen and sun",
+     "pen and pig"
+    ],
+    "answer": 0,
+    "hint": "Rhymes sound the same from the vowel to the end.",
+    "explain": "Pen and ten. P-en and t-en match from the vowel on. Pen and sun only share the last sound /n/."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Which word does NOT end with /t/?",
+    "choices": [
+     "cup",
+     "cat",
+     "coat"
+    ],
+    "answer": 0,
+    "hint": "Say each word slowly and listen to the end.",
+    "explain": "Cup. C-u-p ends with /p/. Cat and coat end with /t/."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Which way helps you find the last sound?",
+    "choices": [
+     "Say the word slowly and listen to the end",
+     "Look at the last letter",
+     "Listen to the first sound"
+    ],
+    "answer": 0,
+    "hint": "Can you always trust the last letter? Think of cake.",
+    "explain": "Say the word slowly and listen to the end. The last letter can trick you, like the e in cake."
+   },
+   {
+    "type": "numeric",
+    "id": "m9",
+    "prompt": "Sam sorts {n} pictures into the ends-with-/n/ box. Then he adds a pen. How many pictures are in the box now?",
+    "answer": "n+1",
+    "params": {
+     "n": [
+      2,
+      5
+     ]
+    },
+    "hint": "Pen is p-e-n, so it ends with /n/. Count on 1.",
+    "explain": "P-e-n ends with /n/, so {n} and 1 more is {=n+1} pictures."
+   },
+   {
+    "type": "mc",
+    "id": "m10",
+    "prompt": "Which word ends with /g/?",
+    "choices": [
+     "pig",
+     "goat",
+     "gate"
+    ],
+    "answer": 0,
+    "hint": "Goat and gate start with /g/. Which one ends with it?",
+    "explain": "Pig. P-i-g ends with /g/. Goat and gate only start with /g/."
+   }
+  ]
+ }
+}
