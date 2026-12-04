@@ -99,4 +99,4 @@ CLUSTERS[("Responsible Decision-Making", 4)] = CLUSTERS[("Responsible Decision-M
 CLUSTERS[("Learning to Learn", 8)] = CLUSTERS[("Learning to Learn", 8)][:-1] + ", and to notice when their attention has drifted and take a short moving break before going straight back to the work."
 # wave 45
 CLUSTERS[("Counting & Cardinality", 4)] = CLUSTERS[("Counting & Cardinality", 4)][:-1] + ", and telling numbers that count, like 3 ducks, from numbers that are only names, like the number 7 bus."
-CLUSTERS[("Ecosystems & Habitats", 5)] = CLUSTERS[("Ecosystems & Habitats", 5)][:-1] + ", and that all our food comes from plants or animals: bread from wheat, cheese from milk and milk from a cow that eats grass."
+CLUSTERS[("Ecosystems & Habitats", 5)] = CLUSTERS[("Ecosystems & Habitats", 5)][:-1] + ", and that almost all our food comes from plants or animals: bread from wheat, cheese from milk and milk from a cow that eats grass."

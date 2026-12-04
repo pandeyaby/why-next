@@ -15,8 +15,8 @@ lesson titles, key ideas, kid text and labs on 3 Dec 2026:
   groups' (4-5, flagnumer) only teaches numerals as counts; 'First, second, third (ordinal numbers)' is position only;
   'Reading signs and logos around us' (English) only says to look for the bus and door number; 'Types of data' (11+)
   names shirt and phone numbers as labels in one line. No lesson teaches telling a count from a name number.
-- Where our food comes from: plants and animals (Science, Ecosystems & Habitats 5-6): every food comes from a plant or
-  an animal, even when a factory has changed it: bread and pasta are made from wheat, chips from potatoes, jam from
+- Where our food comes from: plants and animals (Science, Ecosystems & Habitats 5-6): almost every food comes from a
+  plant or an animal (not water or salt; mushrooms are fungi), even when a factory has changed it: bread and pasta are made from wheat, chips from potatoes, jam from
   fruit, popcorn from maize (plants); cheese and yoghurt are made from milk, eggs come from hens, honey from bees, fish
   fingers from fish (animals); and the animals eat plants, so cows eat grass to make milk. National Curriculum Year 2
   'Living things and their habitats': 'describe how animals obtain their food from plants and other animals, using the
@@ -45,7 +45,7 @@ T("y45_num_names", C, CC, "Numbers that count and numbers that are names", "4-5"
 
 # ---------------------------------------------------------------- Science, ages 5-6 (food from plants and animals, NC Y2)
 T("y45_food_from", C, EH, "Where our food comes from: plants and animals", "5-6",
-  "Know that all our food comes from plants or animals, even when it has been changed to make it: bread and pasta are made from wheat (a plant), chips from potatoes that grow under the ground, jam from fruit and popcorn from maize; cheese and yoghurt are made from milk (from cows, goats or sheep), eggs come from hens, honey is made by bees and fish fingers are made from fish; trace a food back step by step (cheese, then milk, then a cow); know that the animals eat plants too, so a cow eats grass to make milk, which makes a simple food chain with people at the end; and know that what a food looks like, or the shop and the packet, does not tell you where it comes from",
+  "Know that almost all our food comes from plants or animals, even when it has been changed to make it (water and salt come from neither, and mushrooms are fungi): bread and pasta are made from wheat (a plant), chips from potatoes that grow under the ground, jam from fruit and popcorn from maize; cheese and yoghurt are made from milk (from cows, goats or sheep), eggs come from hens, honey is made by bees and fish fingers are made from fish; trace a food back step by step (cheese, then milk, then a cow); know that the animals eat plants too, so a cow eats grass to make milk, which makes a simple food chain with people at the end; and know that what a food looks like, or the shop and the packet, does not tell you where it comes from",
   ["Sorts everyday foods into made from a plant and made from an animal",
    "Traces a food back step by step, such as cheese, then milk, then a cow",
    "Says that bread and pasta come from wheat, a plant, and cheese comes from milk, from an animal",
