@@ -1,0 +1,250 @@
+{
+ "topicId": "mt_SXVecpEKT9",
+ "title": "Numbers that count and numbers that are names",
+ "audience": "family",
+ "keyIdea": "Some numbers tell how many: 3 ducks, 4 candles on a cake. You can check them by counting. Some numbers are names: the number 7 bus, door number 12, shirt number 9. They do not tell how many. The number 7 bus is one bus, and counting does not check it. A bigger name number is not a bigger or better thing: bus 10 is not bigger than bus 2. And 1st, 2nd and 3rd tell a place in a line or a race.",
+ "familyTip": "On a walk, stop at a door number or a bus number and ask: does this number tell how many, or is it a name? Then count something together, like birds on a fence, for a number that tells how many.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "How many, or a name? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Tells how many",
+    "A name number"
+   ],
+   "items": [
+    [
+     "3 ducks",
+     0
+    ],
+    [
+     "Bus number 7",
+     1
+    ],
+    [
+     "4 candles on a cake",
+     0
+    ],
+    [
+     "Door number 12",
+     1
+    ],
+    [
+     "Shirt number 9",
+     1
+    ],
+    [
+     "5 apples",
+     0
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagnumtag",
+  "caption": "Flagship lab: sort number cards, tap to count a sign, compare bus 10 and bus 2, find who won whatever the shirt says, and spot name numbers.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Numbers have jobs. Some numbers tell how many. Look at 3 ducks. Count them: one, two, three. The 3 tells you how many ducks.",
+   "Some numbers are names. The number 7 bus is one bus. Its name is 7. Your door number is a name for your house. Counting does not check a name number.",
+   "A big name number is not a big thing. Bus 10 is not bigger than bus 2. A player in shirt 9 is not better than a player in shirt 4.",
+   "To find out, ask: can I count it? If you count and get the same number, the number tells how many. If not, it is a name."
+  ],
+  "adult": [
+   "Ages 4 to 5. Children see numerals everywhere, on buses, doors, shirts and packets, long before they know which ones are counts. Number words have several jobs (Fuson 1988): cardinal (how many, 3 ducks), ordinal (a place in order, 2nd in the race), measure (4 years old, 2 metres) and nominal (a name or label, the number 7 bus). Key words: how many, count, number, name, label, 1st, 2nd, 3rd.",
+   "This builds on matching numerals to amounts (Development Matters 2021: link numerals and amounts, up to 5). The new step is noticing that some numerals are not amounts at all. Counting is the test: if counting the things gives the number, it is a count. A bus with 7 on it gives 1 when you count, so 7 is its name (Montague-Smith and Price 2012).",
+   "Common mistakes: saying the number 7 bus means 7 buses; thinking a bigger name number means a bigger, faster or better thing; reading a shirt number as a race place, so shirt 1 must have won; and calling every number a name once the idea is new, even 4 candles on a cake. The same numeral can do both jobs: shirt 6 is a name, and 6 eggs is how many.",
+   "In the lab your child sorts number cards, taps to count and checks four signs, compares bus 10 with bus 2 and 5 candles with 3, finds who came 1st whatever the shirt says, and picks out name numbers on a street. Each wrong move gets its own reply."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "The number 7 bus stops. How many buses are there?",
+   "choices": [
+    "1 bus",
+    "7 buses",
+    "8 buses"
+   ],
+   "answer": 0,
+   "hint": "Look at the stop and count the buses you can see.",
+   "explain": "1 bus. The 7 is the bus's name, so it does not tell how many."
+  },
+  {
+   "type": "mc",
+   "id": "p2",
+   "prompt": "A cake has 4 candles on it. What does the 4 tell you?",
+   "choices": [
+    "How many candles there are",
+    "The name of the cake",
+    "Which cake came first"
+   ],
+   "answer": 0,
+   "hint": "Count the candles: do you get the same number?",
+   "explain": "How many candles. Count them and you get 4, so this number tells how many."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "Your house is number {n}. How many houses is that?",
+   "answer": "1",
+   "params": {
+    "n": [
+     2,
+     20
+    ]
+   },
+   "hint": "A door number is a name for one house.",
+   "explain": "1 house. Number {n} is the name of your house, not how many houses."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "There are {a} ducks on the pond. {b} more ducks swim over. How many ducks now?",
+   "answer": "a+b",
+   "params": {
+    "a": [
+     1,
+     3
+    ],
+    "b": [
+     1,
+     2
+    ]
+   },
+   "hint": "These numbers tell how many. Count on from {a}.",
+   "explain": "{a} ducks and {b} more make {=a+b} ducks. Counting checks it."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Bus 10 and bus 2 are at the stop. Which bus is bigger?",
+   "choices": [
+    "You cannot tell from the numbers",
+    "Bus 10",
+    "Bus 2"
+   ],
+   "answer": 0,
+   "hint": "Are bus numbers counts, or names?",
+   "explain": "You cannot tell. 10 and 2 are names, so they say nothing about size."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Which number tells how many?",
+    "choices": [
+     "3 apples in a bowl",
+     "Door number 3",
+     "Bus number 3"
+    ],
+    "answer": 0,
+    "hint": "Which one can you count to check?",
+    "explain": "3 apples. Count them and you get 3. The door and the bus are one thing each."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "A footballer wears shirt number 9. What does the 9 tell you?",
+    "choices": [
+     "It is the player's name number",
+     "She has scored 9 goals",
+     "She is the 9th best player"
+    ],
+    "answer": 0,
+    "hint": "A shirt number helps you spot which player it is.",
+    "explain": "It is a name number. It tells you which player, not how many or how good."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "The runner in shirt 1 crossed the finish line last of three. What place did she come?",
+    "choices": [
+     "3rd",
+     "1st",
+     "We cannot say"
+    ],
+    "answer": 0,
+    "hint": "A place comes from the finish line, not from the shirt.",
+    "explain": "3rd. Her shirt number is a name. She was third to finish."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "A box says 6 eggs. How can you check it?",
+    "choices": [
+     "Count the eggs",
+     "Read the box again",
+     "Look at the colour of the box"
+    ],
+    "answer": 0,
+    "hint": "This number tells how many.",
+    "explain": "Count the eggs, one at a time. If you get 6, the box is right."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Shirt number 6 and a box of 6 eggs. Do both 6s tell how many?",
+    "choices": [
+     "No, only the eggs; the shirt 6 is a name",
+     "Yes, both tell how many",
+     "No, neither does"
+    ],
+    "answer": 0,
+    "hint": "Can you count 6 of something on the shirt?",
+    "explain": "Only the eggs. The same number can be a name on a shirt and a count on a box."
+   },
+   {
+    "type": "numeric",
+    "id": "m6",
+    "prompt": "A cake has {n} candles. How many candles will you count?",
+    "answer": "n",
+    "params": {
+     "n": [
+      2,
+      5
+     ]
+    },
+    "hint": "Candles on a cake: does this number tell how many?",
+    "explain": "{n} candles. This number tells how many, so counting gives {n}."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "The number {n} bus comes to the stop. How many buses came?",
+    "answer": "1",
+    "params": {
+     "n": [
+      3,
+      12
+     ]
+    },
+    "hint": "Count the buses, not the number on the front.",
+    "explain": "1 bus. Its name is {n}, but there is only one bus."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Mia says door number 20 must be a bigger house than door number 4. Is she right?",
+    "choices": [
+     "No, door numbers are names, not sizes",
+     "Yes, 20 is more than 4",
+     "Yes, it has 20 rooms"
+    ],
+    "answer": 0,
+    "hint": "Does a door number tell how big the house is?",
+    "explain": "No. A door number is a name, so it says nothing about how big the house is."
+   }
+  ]
+ }
+}
