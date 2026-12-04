@@ -100,3 +100,6 @@ CLUSTERS[("Learning to Learn", 8)] = CLUSTERS[("Learning to Learn", 8)][:-1] + "
 # wave 45
 CLUSTERS[("Counting & Cardinality", 4)] = CLUSTERS[("Counting & Cardinality", 4)][:-1] + ", and telling numbers that count, like 3 ducks, from numbers that are only names, like the number 7 bus."
 CLUSTERS[("Ecosystems & Habitats", 5)] = CLUSTERS[("Ecosystems & Habitats", 5)][:-1] + ", and that almost all our food comes from plants or animals: bread from wheat, cheese from milk and milk from a cow that eats grass."
+# wave 46
+CLUSTERS[("Reading Comprehension", 4)] = "Your child is learning to read the bubbles in picture books and comics: a speech bubble's tail points to the character who is talking, and a cloud-shaped thought bubble shows what a character is thinking, which the others cannot hear."
+CLUSTERS[("Responsible Decision-Making", 6)] = CLUSTERS[("Responsible Decision-Making", 6)][:-1] + ", and how to stay safe around fireworks and sparklers: stand back, never go back to a lit firework, and put a used sparkler in a bucket of water."
