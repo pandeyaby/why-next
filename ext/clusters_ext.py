@@ -97,3 +97,6 @@ CLUSTERS[("Phonics & Word Reading", 4)] = "Your child is learning to hear the se
 CLUSTERS[("Responsible Decision-Making", 4)] = CLUSTERS[("Responsible Decision-Making", 4)][:-1] + ", and never to eat berries, leaves or mushrooms they find outside unless a trusted grown-up says they are safe food."
 # wave 44
 CLUSTERS[("Learning to Learn", 8)] = CLUSTERS[("Learning to Learn", 8)][:-1] + ", and to notice when their attention has drifted and take a short moving break before going straight back to the work."
+# wave 45
+CLUSTERS[("Counting & Cardinality", 4)] = CLUSTERS[("Counting & Cardinality", 4)][:-1] + ", and telling numbers that count, like 3 ducks, from numbers that are only names, like the number 7 bus."
+CLUSTERS[("Ecosystems & Habitats", 5)] = CLUSTERS[("Ecosystems & Habitats", 5)][:-1] + ", and that all our food comes from plants or animals: bread from wheat, cheese from milk and milk from a cow that eats grass."
