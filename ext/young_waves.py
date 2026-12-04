@@ -38,3 +38,4 @@ import src_young43  # noqa: F401  (wave 43: young PSD berries, leaves and mushro
 import src_young44  # noqa: F401  (wave 44: young Learning to Learn moving breaks, get up, move, then get back to work)
 import src_young45  # noqa: F401  (wave 45: young Maths numbers that count and numbers that are names, Science where our food comes from)
 import src_young46  # noqa: F401  (wave 46: young English speech and thought bubbles, PSD fireworks and sparklers)
+import src_young47  # noqa: F401  (wave 47: young Learning to Learn music while you study, songs with words get in the way)

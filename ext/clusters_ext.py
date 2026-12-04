@@ -103,3 +103,5 @@ CLUSTERS[("Ecosystems & Habitats", 5)] = CLUSTERS[("Ecosystems & Habitats", 5)][
 # wave 46
 CLUSTERS[("Reading Comprehension", 4)] = "Your child is learning to read the bubbles in picture books and comics: a speech bubble's tail points to the character who is talking, and a cloud-shaped thought bubble shows what a character is thinking, which the others cannot hear."
 CLUSTERS[("Responsible Decision-Making", 6)] = CLUSTERS[("Responsible Decision-Making", 6)][:-1] + ", and how to stay safe around fireworks and sparklers: stand back, never go back to a lit firework, and put a used sparkler in a bucket of water."
+# wave 47
+CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to choose quiet or music without words for reading and learning words, because songs with words get in the way even when you like them."
