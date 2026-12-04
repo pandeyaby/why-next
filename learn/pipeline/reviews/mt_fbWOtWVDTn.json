@@ -1,0 +1,50 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Every value was recomputed: the twelve lattice points of (x − 1)² + y² = 25 come from 3-4-5 and 5-0-5 triangles (the Show me uses (4, 4), (6, 0), (1, 5), (−2, −4)); x² + y² + 6x − 4y − 3 = 0 gives (x + 3)² + (y − 2)² = 9 + 4 + 3 = 16; x² + y² − 6x + 4y − 3 = 0 gives centre (3, −2), r = 4; x² + y² + 8x − 2y + 8 = 0 gives (x + 4)² + (y − 1)² = 9; x² + y² − 4x + 10 = 0 gives r² = −6 (no points); (−1, 7) on (x − 2)² + (y − 3)² = 25 since 9 + 16 = 25. The general-form result (centre (−f, −g), r² = f² + g² − c) and the curriculum placement (GCSE higher x² + y² = r², A level centre and radius by completing the square, CCSS HSG-GPE.A.1) match the cited documents."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "The six documented slips each have a trap: wrong-sign centre (step 2 prediction '(−3, 1)', the centre placed at (−3, 1) gets its own reply, step 3 '(x − 2)²' tile, challenge tag 'sign', p1, m1, m2); r² taken as r (step 2 radius reply, step 3 tile '3', tags 'rsq' and 'root'); halving wrongly or forgetting to take away the square (step 4 tiles '(x + 6)² − 36' and '(x + 3)²', step 4 prediction 'Nothing: they are equal', tags 'half' and 'forget'); adding across and up instead of Pythagoras (step 1 prediction '7', the reply when |dx| + |dy| = 5, tag 'add'); comparing coordinates with r instead of the sum of squares with r² (tag 'test', m9); and a negative r² read as a circle (tag 'neg', m7)."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "The lab is built on this topic's own mechanism: a draggable point whose across and up legs from a fixed centre are squared and summed against 25, a movable and resizable circle matched to a bracketed equation, slot-by-slot construction of (x − a)² + (y − b)² = r² from a drawn circle, an x² + 6x area picture with the missing 3 × 3 corner, and a sum-of-squares test against r² = 13. It is not a relabelled flagunit, flagcircp or flagpolxy, and the source passes the 30% shingle limit against every other flagship lab."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "The learner discovers before the text confirms: step 1 only rewards points whose squares add to 25, so points such as (3, 3) that are 5 'across plus up' are rejected with the Pythagoras reason; step 2 shows the circle jumping to the wrong side when the signs are copied; step 4 shows the uncovered 3 × 3 corner before asking what x² + 6x equals; step 5 makes the learner find values below, equal to and above 13. Each DONE line then states the rule the learner has just used."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Three locked predictions, each with a tempting wrong option that the step then disproves: '7' for the distance 3 across and 4 up (step 1 shows only squares-sum points lie on the circle, so it is 5), '(−3, 1)' for the centre of (x − 3)² + (y + 1)² = 16 (step 2 shows that circle does not fit), and 'Nothing: they are equal' for x² + 6x versus (x + 3)² (step 4's area picture shows the extra 9)."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Seven challenge questions; every wrong option carries one of eight tags with its own reply that names the slip with numbers: 'sign' (the bracket is zero at the centre), 'rsq' (√49 = 7), 'half' (x² − 8x needs (x − 4)²), 'forget' (take the 16 away again), 'test' (41 > 36 so outside), 'add' (√(6² + 8²) = 10), 'root' (100 is r²) and 'neg' (r² = −4 means no circle). In-step replies also name the slip, e.g. 'Moving a number across the = changes its sign'."
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Kid paragraphs use short sentences and grade 1.7 on the repo's Flesch-Kincaid estimate (learner limit 6.5); adult text is 8.6 (limit 9.5). The precise terms centre, radius, r², completing the square, coefficient and Pythagoras are each used and explained by an example, and on-canvas text is one task line plus one feedback line."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Each kid paragraph does one job: derive the equation from Pythagoras, read centre and radius, complete the square on a worked example, test a point. The adult text gives curriculum placement, the general form and the no-circle case, the named common mistakes and what the lab does. The filler gate passes and no paragraph repeats another lesson's template."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked every step before and after Show me on iPhone 13 (dark) and desktop (light) screenshots: the phone canvas height was cut from 1.5 to 1.36 of the width to remove empty space under the grid, the inside/on/outside tags were moved to the empty top-left corner because they covered the point at (4, 4), and the completing-the-square tiles wrap inside full-width 52 px buttons. Grid labels, leg tags and equation lines stay readable at 390 px."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every drag or tap has a button (x ± 1 and y ± 1 for the point, centre left/right/up/down and radius ± 1 for the circle, a labelled button for every equation tile and every completing-the-square option), the canvas aria-label is rewritten after each move with the spoken calculation, the challenge feedback is a polite live region, and the browser gate ran axe (WCAG 2.1 AA) clean in light and dark themes on desktop and iPhone 13 with no console errors."
+  }
+ },
+ "sources": [
+  "Common Core State Standards for Mathematics, HSG-GPE.A.1: derive the equation of a circle of given center and radius using the Pythagorean Theorem; complete the square to find the center and radius of a circle given by an equation",
+  "DfE (2013). Mathematics GCSE subject content and assessment objectives, A16: recognise and use the equation of a circle with centre at the origin",
+  "DfE (2017). Mathematics AS and A level subject content, E (coordinate geometry): understand and use the coordinate geometry of the circle, including using the equation of a circle in the form (x − a)² + (y − b)² = r², and completing the square to find the centre and radius",
+  "Pearson Edexcel A level Mathematics Pure Year 1, chapter 6 'Circles' (the general form x² + y² + 2fx + 2gy + c = 0 with centre (−f, −g) and radius √(f² + g² − c))"
+ ]
+}
