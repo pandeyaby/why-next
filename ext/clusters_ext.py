@@ -109,3 +109,6 @@ CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + "
 CLUSTERS[("Vocabulary", 4)] = CLUSTERS[("Vocabulary", 4)][:-1] + ", and sound words such as buzz, splash and pop, which copy the sound they name."
 # wave 49
 CLUSTERS[("Responsible Decision-Making", 4)] = CLUSTERS[("Responsible Decision-Making", 4)][:-1] + ", and to walk wide around moving swings, wait until the slide is clear and take off a helmet or scarf before climbing."
+# wave 50
+CLUSTERS[("Geometry", 4)] = CLUSTERS[("Geometry", 4)][:-1] + ", and to know their left hand from their right, and that a person facing them has their left hand on the other side."
+CLUSTERS[("Phonics & Word Reading", 4)] = CLUSTERS[("Phonics & Word Reading", 4)][:-1] + ", and then the middle sound, such as /a/ in cat, hearing that changing it makes a new word: pin, pan, pen."
