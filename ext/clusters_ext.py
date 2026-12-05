@@ -107,3 +107,5 @@ CLUSTERS[("Responsible Decision-Making", 6)] = CLUSTERS[("Responsible Decision-M
 CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to choose quiet or music without words for reading and learning words, because songs with words get in the way even when you like them."
 # wave 48
 CLUSTERS[("Vocabulary", 4)] = CLUSTERS[("Vocabulary", 4)][:-1] + ", and sound words such as buzz, splash and pop, which copy the sound they name."
+# wave 49
+CLUSTERS[("Responsible Decision-Making", 4)] = CLUSTERS[("Responsible Decision-Making", 4)][:-1] + ", and to walk wide around moving swings, wait until the slide is clear and take off a helmet or scarf before climbing."
