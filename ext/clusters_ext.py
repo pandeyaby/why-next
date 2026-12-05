@@ -105,3 +105,5 @@ CLUSTERS[("Reading Comprehension", 4)] = "Your child is learning to read the bub
 CLUSTERS[("Responsible Decision-Making", 6)] = CLUSTERS[("Responsible Decision-Making", 6)][:-1] + ", and how to stay safe around fireworks and sparklers: stand back, never go back to a lit firework, and put a used sparkler in a bucket of water."
 # wave 47
 CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to choose quiet or music without words for reading and learning words, because songs with words get in the way even when you like them."
+# wave 48
+CLUSTERS[("Vocabulary", 4)] = CLUSTERS[("Vocabulary", 4)][:-1] + ", and sound words such as buzz, splash and pop, which copy the sound they name."

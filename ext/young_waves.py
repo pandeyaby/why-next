@@ -39,3 +39,4 @@ import src_young44  # noqa: F401  (wave 44: young Learning to Learn moving break
 import src_young45  # noqa: F401  (wave 45: young Maths numbers that count and numbers that are names, Science where our food comes from)
 import src_young46  # noqa: F401  (wave 46: young English speech and thought bubbles, PSD fireworks and sparklers)
 import src_young47  # noqa: F401  (wave 47: young Learning to Learn music while you study, songs with words get in the way)
+import src_young48  # noqa: F401  (wave 48: young English sound words, buzz, splash and pop)
