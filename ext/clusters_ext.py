@@ -112,3 +112,6 @@ CLUSTERS[("Responsible Decision-Making", 4)] = CLUSTERS[("Responsible Decision-M
 # wave 50
 CLUSTERS[("Geometry", 4)] = CLUSTERS[("Geometry", 4)][:-1] + ", and to know their left hand from their right, and that a person facing them has their left hand on the other side."
 CLUSTERS[("Phonics & Word Reading", 4)] = CLUSTERS[("Phonics & Word Reading", 4)][:-1] + ", and then the middle sound, such as /a/ in cat, hearing that changing it makes a new word: pin, pan, pen."
+# wave 51
+CLUSTERS[("Organisms & Life Processes", 4)] = CLUSTERS[("Organisms & Life Processes", 4)][:-1] + ", and planting bulbs tip up, knowing that a bulb's thick leaves are a store of food."
+CLUSTERS[("Learning to Learn", 4)] = CLUSTERS[("Learning to Learn", 4)][:-1] + ", and talking themselves through a job, saying the next step quietly to themselves."
