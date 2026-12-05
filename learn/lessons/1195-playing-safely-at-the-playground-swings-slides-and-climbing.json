@@ -1,0 +1,267 @@
+{
+ "topicId": "mt_jqHcP-RYs9",
+ "title": "Playing safely at the playground: swings, slides and climbing",
+ "audience": "family",
+ "keyIdea": "Walk wide round a moving swing, never just in front of it or just behind it, because it comes back fast and hard. On a swing, sit down in the middle, one child on each seat, hold on with both hands and wait until it stops before you get off. On a slide, wait until the child at the bottom has got off, then go down sitting up and feet first, one at a time. Climb up the ladder, never up the slide part. Take off a bike helmet, scarf or necklace before you climb, because they can catch and pull tight round your neck. On a hot day, feel a metal slide with your hand first. Tell a grown-up if something is broken or someone is hurt.",
+ "familyTip": "At the playground, stand by the swings together and ask: where is the safe way to walk past? What do we take off before we climb? How do you know the slide is clear?",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Safe or not safe? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Safe",
+    "Not safe"
+   ],
+   "items": [
+    [
+     "Walking wide round a moving swing",
+     0
+    ],
+    [
+     "Walking just behind a moving swing",
+     1
+    ],
+    [
+     "Going down the slide feet first",
+     0
+    ],
+    [
+     "Climbing up the slide part",
+     1
+    ],
+    [
+     "Taking off a bike helmet to climb",
+     0
+    ],
+    [
+     "Climbing with a long scarf on",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagplaysafe",
+  "caption": "Flagship lab: walk Mia wide round a moving swing, sort swing rules, wait for a clear slide, take off a helmet and scarf before climbing, and feel a hot slide.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "A moving swing comes back fast and hard. Do not walk just in front of it or just behind it. Walk wide round the side.",
+   "On a swing, sit down in the middle. Hold on with both hands. One child goes on each seat. Wait until the swing stops, then get off.",
+   "On a slide, wait at the top until the child at the bottom has got off. Then go down sitting up, feet first. Go up the ladder, not up the slide.",
+   "Before you climb, take off your bike helmet, your scarf and your necklace. They can catch and pull tight on your neck. Your shoes and coat can stay on. On a hot, sunny day, a metal slide can burn. Feel it with your hand first. If something is broken, or someone is hurt, tell a grown-up."
+  ],
+  "adult": [
+   "Ages 4 to 5. This lesson follows the U.S. Consumer Product Safety Commission's Public Playground Safety Handbook (2015), RoSPA play safety advice and Nemours KidsHealth. Key words: swing, seat, chains, slide, ladder, feet first, climbing frame, helmet, cords, hot surface.",
+   "Swings cause many playground injuries, often to children walking past rather than the child swinging. The CPSC advises children to keep well clear of moving swings, to sit in the middle of the seat with both hands holding on, to have one child per swing and to stop the swing before getting off. On slides, children should wait until the child in front is clear of the bottom, go down sitting up and feet first, and use the ladder rather than climbing up the sliding surface.",
+   "Common mistakes: thinking it is safe to walk just behind a swing that is moving away; two children sharing one seat; jumping off a swing while it is still moving; going down head first; and keeping a bike helmet on to climb. Be careful with helmets: the CPSC warns that bike helmet straps, scarves, necklaces and drawstrings can catch on equipment and strangle a child, so they come off before play. Metal slides, decks and steps in direct sun can get hot enough to burn in minutes.",
+   "In the lab your child drags Mia past a moving swing and sees that only the wide way round the side is safe. They sort swing cards, choose when Mia may go down the slide and how, decide what comes off before climbing and what stays on, and drag a hand onto a sunny slide to feel that it is too hot."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "A swing is moving. How do you walk past it?",
+   "choices": [
+    "Wide round the side",
+    "Just behind it",
+    "Right in front of it"
+   ],
+   "answer": 0,
+   "hint": "Where does the swing go when it comes back?",
+   "explain": "Wide round the side. A swing that goes away comes back fast and hard, so stay out of its way, in front and behind."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "There are {s} swing seats. How many children can be on the swings at once?",
+   "answer": "s",
+   "params": {
+    "s": [
+     2,
+     6
+    ]
+   },
+   "hint": "How many children go on each seat?",
+   "explain": "{s}. One child on each seat, so {s} seats means {s} children. The others wait for a turn."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "{n} children are waiting in a line at the top of the slide. One goes down. How many are still waiting at the top?",
+   "answer": "n-1",
+   "params": {
+    "n": [
+     2,
+     5
+    ]
+   },
+   "hint": "Only one child goes down at a time. The others wait at the top.",
+   "explain": "{=n-1}. One child goes down at a time, so {n} take away 1 leaves {=n-1} still waiting for the bottom to be clear."
+  },
+  {
+   "type": "mc",
+   "id": "p4",
+   "prompt": "How do you go down a slide?",
+   "choices": [
+    "Sitting up, feet first",
+    "Head first, on my tummy",
+    "Standing up"
+   ],
+   "answer": 0,
+   "hint": "Which part of you should get to the bottom first?",
+   "explain": "Sitting up, feet first, so your feet reach the bottom first and you can stand up and move away."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "You rode your bike to the park. What do you do with your helmet before you climb?",
+   "choices": [
+    "Take it off",
+    "Keep it on",
+    "Push it back on my neck"
+   ],
+   "answer": 0,
+   "hint": "Could the straps catch on the climbing frame?",
+   "explain": "Take it off. A bike helmet keeps your head safe on a bike, but on a climbing frame its straps can catch and pull tight."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "How do you sit on a swing?",
+    "choices": [
+     "Sit down in the middle, both hands on",
+     "Stand up on the seat",
+     "Kneel on it, one hand on"
+    ],
+    "answer": 0,
+    "hint": "How do you stay on the seat if it moves fast?",
+    "explain": "Sit down in the middle and hold the chains with both hands, so you do not slip off."
+   },
+   {
+    "type": "numeric",
+    "id": "m2",
+    "prompt": "There are {s} swing seats and {k} children want a go. How many children wait for a turn?",
+    "answer": "k-s",
+    "params": {
+     "s": [
+      2,
+      4
+     ],
+     "k": [
+      5,
+      8
+     ]
+    },
+    "hint": "Only one child goes on each seat. Everyone else waits.",
+    "explain": "{=k-s}. One child on each seat, so {s} children swing and {k} take away {s} leaves {=k-s} waiting for a turn."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "You want to get off the swing. When do you get off?",
+    "choices": [
+     "When it has stopped",
+     "While it is still going high",
+     "Jump off at the top"
+    ],
+    "answer": 0,
+    "hint": "What could happen if you jump off while it moves?",
+    "explain": "When it has stopped. Jumping off a moving swing can make you fall, and the empty seat can hit someone."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Sam is still sitting at the bottom of the slide. What does Mia do?",
+    "choices": [
+     "Wait until Sam gets off",
+     "Go now, quickly",
+     "Shout and go"
+    ],
+    "answer": 0,
+    "hint": "What happens if Mia comes down while Sam is there?",
+    "explain": "Wait until Sam has got off and moved away. Then the bottom is clear and Mia can go."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "How do you get to the top of the slide?",
+    "choices": [
+     "Up the ladder or steps",
+     "Up the slide part",
+     "Up the outside of the rails"
+    ],
+    "answer": 0,
+    "hint": "Someone might be coming down the slide part.",
+    "explain": "Up the ladder or steps. The slide part is for coming down, and someone may be on the way."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "You have a long scarf and a necklace on. What do you do before you climb?",
+    "choices": [
+     "Take them off",
+     "Tuck them in a bit",
+     "Keep them on"
+    ],
+    "answer": 0,
+    "hint": "Could they catch on the frame?",
+    "explain": "Take them off. A scarf or necklace can catch on the climbing frame and pull tight round your neck."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "It is a hot, sunny day. What do you do before you go down a metal slide?",
+    "choices": [
+     "Feel it with my hand first",
+     "Nothing, slides are never hot",
+     "Go down fast"
+    ],
+    "answer": 0,
+    "hint": "Can metal get hot in the sun?",
+    "explain": "Feel it with your hand first. Metal in the sun can get hot enough to burn. If it is hot, do not go on it."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "A step on the climbing frame is broken. What do you do?",
+    "choices": [
+     "Tell a grown-up",
+     "Climb round it",
+     "Jump over it"
+    ],
+    "answer": 0,
+    "hint": "Who can sort out broken things?",
+    "explain": "Tell a grown-up. Do not play on broken things. A grown-up can keep everyone away and get it fixed."
+   },
+   {
+    "type": "numeric",
+    "id": "m9",
+    "prompt": "{a} children are wearing bike helmets and {b} children have long scarves on. Before they climb, how many things come off?",
+    "answer": "a+b",
+    "params": {
+     "a": [
+      1,
+      3
+     ],
+     "b": [
+      1,
+      3
+     ]
+    },
+    "hint": "Every bike helmet and every scarf comes off, because they can catch.",
+    "explain": "{=a+b}. All {a} helmets and all {b} scarves come off, because straps and scarves can catch on the frame and pull tight."
+   }
+  ]
+ }
+}
