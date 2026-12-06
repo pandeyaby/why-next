@@ -1,0 +1,271 @@
+{
+ "topicId": "mt_tZEeZw8ABy",
+ "title": "Railways and level crossings: wait until the lights stop",
+ "audience": "family",
+ "keyIdea": "Cross a railway only at a level crossing, a bridge or a subway, never on the track itself. When a yellow or red light shows, the alarm rings or the barriers come down, stop and wait behind the line. A train cannot swerve and needs a very long way to stop, about a mile when it is going fast, so never try to beat it. If a train goes by and the red lights are still flashing, keep waiting: another train is coming, maybe from the other way. Cross only when the lights have gone off and the barriers are all the way up. Never go round or under a barrier, and never play on or near the track.",
+ "familyTip": "Next time you wait at a level crossing, or watch one in a video, ask: the train has gone, so can we go yet? What are the lights doing? What do the barriers need to do first?",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Safe or not safe near the railway? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Safe",
+    "Not safe"
+   ],
+   "items": [
+    [
+     "Waiting behind the line while the red lights flash",
+     0
+    ],
+    [
+     "Crossing as soon as the train has gone by, with the lights still flashing",
+     1
+    ],
+    [
+     "Crossing when the lights are off and the barriers are up",
+     0
+    ],
+    [
+     "Ducking under a barrier that is coming down",
+     1
+    ],
+    [
+     "Using the footbridge over the railway",
+     0
+    ],
+    [
+     "Taking a short cut over the track",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flaglevelx",
+  "caption": "Flagship lab: find the safe place to cross, judge the lights and barriers, wait for a second train, brake a car and a train, and sort railway rules.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Only cross a railway at a level crossing, a bridge or a subway. Never walk on the track or along it.",
+   "At a level crossing, a yellow light comes on first. Then red lights flash, an alarm rings and the barriers come down. Any of these means stop. Wait behind the white line.",
+   "A train is very heavy. It cannot swerve, and it needs a long, long way to stop. A fast train needs about a mile. So never try to run across before it comes.",
+   "When a train has gone by, look at the lights. If they still flash, another train is coming, maybe from the other way. Wait until the lights go off and the barriers are all the way up. Then cross with your grown-up. If there are no lights, stop, look both ways and listen."
+  ],
+  "adult": [
+   "Ages 6 to 7. This lesson follows the UK Highway Code (Rules 34 and 293) and the DfT guide 'Know your traffic signs'. It also uses Network Rail's crossing guide, its 'No Second Chances' campaign and Operation Lifesaver (USA). Key words: railway, track, level crossing, barrier, warning lights, alarm, stop line, footbridge.",
+   "Rule 34 says people on foot must not cross the stop line when the red lights show. They should not cross while an alarm sounds or the barriers are coming down. The alarm may change its sound if another train is coming. A steady yellow light comes before the flashing reds. When the barriers rise, wait until the lights go out. With no lights or barriers, stop, look both ways and listen.",
+   "Common mistakes: crossing as soon as one train has passed while the lights still flash; ducking under barriers that are coming down; thinking no train is coming because none can be seen or heard; and fetching a ball from the track. Network Rail warns that a second train can be hidden and come from either way, and that trains are quieter than you think. Be careful to give the reason: a train at 80 mph needs about a mile to stop. A car at 30 mph stops in about 23 metres, or six car lengths. A train cannot steer round anyone, and some lines have a live rail or wires that are always on.",
+   "In the lab your child drags Sam to the one safe place to cross and judges four pictures of the lights and barriers. Then they wait through a second train that comes the other way. They brake a car and a train from the same spot to see how much further the train slides, and sort railway cards into safe and not safe."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Where is a safe place to cross the railway?",
+   "choices": [
+    "At a level crossing or a footbridge",
+    "Anywhere the track looks empty",
+    "Along the track to the next road"
+   ],
+   "answer": 0,
+   "hint": "Which places are built for people to cross?",
+   "explain": "At a level crossing or a footbridge. Those are made for crossing. The track itself is never a safe place to walk."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "While you wait, {a} trains go past one way and then {b} go past the other way. How many trains went past?",
+   "answer": "a+b",
+   "params": {
+    "a": [
+     1,
+     2
+    ],
+    "b": [
+     1,
+     2
+    ]
+   },
+   "hint": "Add the trains from both ways. Trains can come from either side.",
+   "explain": "{=a+b}. {a} one way and {b} the other way make {=a+b}. That is why you wait for the lights to stop, not just for one train."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "A train has just gone by. The red lights are still flashing. What do you do?",
+   "choices": [
+    "Keep waiting: another train is coming",
+    "Cross now, the train has gone",
+    "Cross if I run fast"
+   ],
+   "answer": 0,
+   "hint": "What do flashing red lights tell you?",
+   "explain": "Keep waiting. Flashing red lights mean a train is still coming, maybe from the other way. Cross only when they go off and the barriers are up."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "{n} trains will go past before the lights stop. {k} has gone by. How many more trains are coming?",
+   "answer": "n-k",
+   "params": {
+    "n": [
+     2,
+     5
+    ],
+    "k": [
+     1,
+     1
+    ]
+   },
+   "hint": "Take the train that has gone away from all the trains.",
+   "explain": "{=n-k}. {n} take away {k} leaves {=n-k} still to come, so the lights keep flashing and you keep waiting."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "The barriers are coming down. What do you do?",
+   "choices": [
+    "Stop and wait behind the line",
+    "Duck under them quickly",
+    "Run across before they close"
+   ],
+   "answer": 0,
+   "hint": "Why are the barriers coming down?",
+   "explain": "Stop and wait behind the line. The barriers come down because a train is coming, and a train cannot stop for you."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "A yellow light comes on at the level crossing. What does it mean?",
+    "choices": [
+     "Stop: the red lights are next",
+     "Hurry across",
+     "Nothing, only red lights matter"
+    ],
+    "answer": 0,
+    "hint": "Which light comes just before the red ones?",
+    "explain": "Stop. The yellow light comes on first, then the red lights flash and the barriers come down. Wait behind the line."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "The barriers are lifting, but the red lights still flash. What do you do?",
+    "choices": [
+     "Wait until the lights go off",
+     "Cross, the barriers are moving",
+     "Duck under them"
+    ],
+    "answer": 0,
+    "hint": "What must the lights do before you cross?",
+    "explain": "Wait until the lights go off and the barriers are all the way up. Then cross with your grown-up."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Why can a train not stop for you the way a car can?",
+    "choices": [
+     "It is very heavy and needs a very long way to stop",
+     "It can, trains stop quickly",
+     "It can swerve round you"
+    ],
+    "answer": 0,
+    "hint": "Think about how heavy a train is, and what it runs on.",
+    "explain": "A train is very heavy, so it needs a long way to stop, about a mile when it is fast. It runs on rails, so it cannot swerve either."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "The barriers are down, but you cannot see or hear a train. What do you do?",
+    "choices": [
+     "Wait: trains can be quiet and fast",
+     "Go round the barrier",
+     "Cross, there is no train"
+    ],
+    "answer": 0,
+    "hint": "Why did the barriers come down?",
+    "explain": "Wait. The barriers come down because a train is coming. Trains can be quieter than you think and get to you very fast."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Your ball rolls onto the railway track. What do you do?",
+    "choices": [
+     "Leave it and tell a grown-up",
+     "Run and get it quickly",
+     "Climb down when no train is there"
+    ],
+    "answer": 0,
+    "hint": "Is the track ever a safe place to go?",
+    "explain": "Leave it and tell a grown-up. Never go onto the track, even for a ball. Some rails carry electricity that is always on."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "There are no lights, alarm or barriers at a crossing. What do you do?",
+    "choices": [
+     "Stop, look both ways and listen, with a grown-up",
+     "Just walk over",
+     "Look one way only"
+    ],
+    "answer": 0,
+    "hint": "A train can come from either side.",
+    "explain": "Stop, look both ways and listen, with a grown-up. Cross only when you are sure no train is coming from either way."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "The first train had {a} carriages and the second train had {b}. How many carriages went past while you waited?",
+    "answer": "a+b",
+    "params": {
+     "a": [
+      2,
+      5
+     ],
+     "b": [
+      2,
+      5
+     ]
+    },
+    "hint": "Add the carriages of both trains.",
+    "explain": "{=a+b}. {a} and {b} make {=a+b}. Two trains came, so it was right to keep waiting after the first one."
+   },
+   {
+    "type": "numeric",
+    "id": "m8",
+    "prompt": "The red lights kept flashing while {n} trains went by, one after another. How many times did a train go by while the lights were still flashing for another one?",
+    "answer": "n-1",
+    "params": {
+     "n": [
+      2,
+      5
+     ]
+    },
+    "hint": "After every train except the last one, the lights kept flashing.",
+    "explain": "{=n-1}. After each train except the last, the lights kept flashing because another train was coming. Only after the last one did they go off."
+   },
+   {
+    "type": "mc",
+    "id": "m9",
+    "prompt": "The level crossing is a long walk away. Can you cross the track here instead?",
+    "choices": [
+     "No, walk to the crossing or a bridge",
+     "Yes, if I look first",
+     "Yes, if I run"
+    ],
+    "answer": 0,
+    "hint": "Where are the only safe places to cross?",
+    "explain": "No. Walk to the level crossing or a bridge, even if it takes longer. Never take a short cut over the track."
+   }
+  ]
+ }
+}
