@@ -1,0 +1,51 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Checked against AQA GCSE Chemistry 8462 4.9.3.1-4.9.3.2 (sulfur in fuels burns to SO2; oxides of nitrogen from N2 and O2 in air at high temperature; particulates from incomplete combustion; SO2 and NOx cause respiratory problems and acid rain; particulates cause global dimming and health problems). Masses use S = 32, O = 16, SO2 = 64, so SO2 mass is exactly twice the sulfur. Rain pH 5.6 clean and 4.2-4.4 acid from US EPA 'What is acid rain?'. Limestone scrubbers about 90% removal from EPA-452/F-03-034 and EPA/600/R-00/093. Road fuel 10 mg/kg sulfur from EU Directive 2009/30/EC. The NO rate bar uses the Zeldovich step with Ea about 318 kJ/mol (Turns) and is labelled as each mark = 10 times faster; no absolute rates are claimed."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Each documented slip has a trap and a tagged reply: nitrogen in NOx from the fuel (scene 1 NO and NO2 cards, prediction 1, p1, tag 'fuelN'), SO2 from the hydrocarbon itself (SO2 card, m1, 'hydro'), SO2 mass equal to the sulfur mass (prediction 3 with '20 kg' option, p2, p4, m2, 'mass'), rate rising linearly with temperature (prediction 2 'about doubles', 'linear'), clean rain being pH 7 (prediction 4, m3, 'neutral'), acid rain from CO2 (p5, 'co2acid'), particulates and the ozone hole or warming ('ozone', 'warming', m4) and catalytic converters removing CO2 (m5, 'catco2')."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "The lab models this topic's own chemistry: an atom-source sort with a separate box for N2 and O2 from the air, a flame temperature slider driving a log-scale thermal NO rate bar from the Zeldovich activation energy, a fuel burner that weighs sulfur in and SO2 out for coal, 1990s diesel and ultra-low-sulfur diesel with fuel-specific fixes (limestone scrubbing for coal, refinery desulfurisation for diesel), and a draggable rain cloud that reads pH over clean air, a power station and diesel trucks. lab_distinct passes under 30% against every flagship including flagburn and flagacid."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "The learner meets each idea by acting: putting NO into the fuel box is rejected with the air reason before the text says it; moving the slider from 1000 to 2200 C shows the bar jump about six marks, i.e. about a million times faster, making 'steep, not steady' visible; burning coal shows 20 kg of sulfur becoming a 40 kg SO2 bar, and the fix cuts it to 4 kg; dragging the cloud shows pH 5.6 over clean air and 4.3 over the power station while the statue wears away and the sun dims over the trucks. Done lines restate the rule."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Four locked predictions, each with a tempting wrong option the lab disproves: 'Nitrogen impurities in the petrol' (the NO cards only go in the air box), 'It about doubles' (the log bar climbs about six marks), '20 kg, the same as the sulfur' (the SO2 bar reads 40 kg), and '7, pure water' for clean rain (the meter reads 5.6). The done line reports the learner's prediction against the result."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Nine challenge questions; every wrong option carries a tag with its own reply naming the slip (fuelN, hydro, linear, mass, neutral, co2acid, ozone, warming, cat, catco2, scrub), fourteen distinct messages in why(). Wrong sort cards in scene 5 get the specific fix reason, e.g. 'At a power station, SO2 is scrubbed out of the waste gas with limestone (calcium carbonate).'"
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Kid paragraphs were rewritten into short sentences with everyday words ('join with oxygen', 'weighs twice as much', 'make it hard to breathe') and pass the kid limit in validate_lessons; adult text passes its limit. Canvas text is short: box labels such as 'Air: N2 and O2', 'S + O2 -> SO2 (32 g -> 64 g)' and 'Rain pH 4.3'. Precise GCSE terms (sulfur impurity, nitrogen oxides, particulates, global dimming, catalytic converter) are kept and defined."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Every sentence teaches a source, an effect, a number or a fix; the filler gate passes. Numeric items are chemistry calculations (SO2 from sulfur mass, from percentage sulfur, sulfur from SO2, scrubber removal at 90%) whose explanations show the 32 to 64 ratio, not bare arithmetic."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked on iPhone 13 screenshots in both themes: the canvas is 1.45 times taller than wide on phones; the three source boxes and three fix boxes fit side by side with wrapped labels; the slider knob has a 44 px hit area and +/-200 C buttons; fuel and place chips are 50 px tall; sorted job cards show as dots so nothing is clipped; the cloud, statue, stack and trucks stay inside the frame."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every canvas action has a DOM button: each card to each box, Cooler and Hotter plus a button per flame, a burn button per fuel and Remove the sulfur, and a rain-cloud button per place; every action updates the canvas aria-label and c.say with the same sentence; the challenge uses buttons and a polite live region; walk.cjs reports axe WCAG 2.1 AA clean in both themes on desktop and iPhone 13 with no console errors."
+  }
+ },
+ "sources": [
+  "AQA GCSE Chemistry 8462 specification, 4.9.3.1 Atmospheric pollutants from fuels and 4.9.3.2 Properties and effects of atmospheric pollutants",
+  "US EPA, What is Acid Rain? (normal rain about pH 5.6; acid rain usually pH 4.2-4.4)",
+  "US EPA, Air Pollution Control Technology Fact Sheet: Flue Gas Desulfurization, EPA-452/F-03-034; Controlling SO2 Emissions, EPA/600/R-00/093 (wet limestone about 90%)",
+  "Directive 2009/30/EC (EU Fuel Quality Directive): petrol and diesel at most 10 mg/kg sulfur",
+  "S. R. Turns, An Introduction to Combustion (thermal NO, Zeldovich mechanism, activation energy about 318 kJ/mol)"
+ ]
+}
