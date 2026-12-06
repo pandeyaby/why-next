@@ -41,3 +41,6 @@ def extend(CLUSTERS):
     CLUSTERS[("English Thinking", 8)] = "Your child is learning to think about words while they read — working out a new word from the words around it, using clues such as or, but and such as, and checking the guess in the sentence and in a dictionary."
     # wave 53
     CLUSTERS[("Responsible Decision-Making", 6)] = CLUSTERS[("Responsible Decision-Making", 6)][:-1] + ", and how to cross a railway: only at a level crossing, waiting until the lights stop and the barriers are up, because another train may be coming."
+    # wave 54
+    CLUSTERS[("Geometry", 4)] = CLUSTERS[("Geometry", 4)][:-1] + ", and to fold a picture to see if its two halves match, knowing that the other half is flipped over, with each part the same distance from the fold."
+    CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to remember a list in order by putting each thing, as a big strange picture, at a place along a route they know well."

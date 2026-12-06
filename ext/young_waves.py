@@ -45,3 +45,4 @@ import src_young50  # noqa: F401  (wave 50: young Maths left and right, English 
 import src_young51  # noqa: F401  (wave 51: young Science seeds and bulbs, Learning to Learn self-talk)
 import src_young52  # noqa: F401  (wave 52: English context clues, ages 8-10)
 import src_young53  # noqa: F401  (wave 53: young PSD railways and level crossings)
+import src_young54  # noqa: F401  (wave 54: young Maths mirror halves, Learning to Learn memory walk)
