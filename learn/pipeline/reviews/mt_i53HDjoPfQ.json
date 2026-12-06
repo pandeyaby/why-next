@@ -1,0 +1,51 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "The definition (a line of symmetry is a fold line where one half lands exactly on the other) matches the England National Curriculum Year 2 geometry wording 'line symmetry in a vertical line' and standard mirror-symmetry definitions. Every picture's verdict was checked by its drawing: the butterfly, heart and rocket are drawn mirror-exact about the centre in mirhalf_art.js, the boot's toe and the teapot's spout and handle sit on one side only, and the window is a 16 by 12 rectangle with central bars, so it has exactly two fold lines (a diagonal fold of a non-square rectangle does not match, the 'corner' reply). The paint prints use the same distance from the fold on both sides. Faces are called nearly, not exactly, symmetric. Development claims cite Bornstein, Ferdinandsen and Gross 1981 (infants process vertical symmetry best) and Sarama and Clements 2009."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Each documented slip has a trap and its own reply: sliding a copy instead of flipping (flip scene 'slide' piece, prediction 2, p5, challenge tag 'slide'); measuring from the page edge rather than the fold (paint scene: the slid position 2-d gets its own message, prediction 1, m9, tag 'edge'); turning upside down instead of flipping sideways (upside piece, tag 'turn'); ignoring colour (peg board wrong-colour reply, m2, tag 'colour'); believing any picture matches if folded hard (m8, tags 'fold' and 'hard'); thinking a window has one or four fold lines (prediction 3, m3, tags 'one' and 'corner'); and calling faces exactly symmetric (m5, tag 'exact')."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "The lab is built on folding itself: each picture's left half swings over the fold with a canvas transform (folded() in mirhalf_art.js) and stays see-through so a mismatch shows; paint blobs print across the fold at their mirrored distance; puzzle pieces are the flipped half, a slid copy and an upside-down half of the same picture; a peg board copies colours across a line; and dashed lines fold up-and-down or across. lab_distinct passes under 30% against every flagship, including flagsymm (squared-paper completion for ages 8-9) and flagfit."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "The child acts before being told: a wrong sort folds the picture anyway, so the boot visibly fails to match; a wrong paint guess names where a slid copy would land, then the correct press shows the print at the same distance; choosing the slid piece shows a wing pointing the wrong way; on the heart, folding across shows the halves missing before the up-and-down fold works. Each done line states the rule, e.g. 'Each print lands the same distance from the fold as its paint, on the other side.'"
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Three locked predictions, each with a tempting wrong option the scene then disproves: 'Near the fold' for paint near the edge (the slide answer; the print lands near the other edge), 'The same half, slid across' for finishing the butterfly (the slid piece is rejected because its wing points the wrong way), and 'Just one' fold line for a window (folding across also matches). The done line reports the child's prediction against the answer through A.reveal."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Eight challenge questions; every wrong option carries a tag with its own coach line naming the slip: slide, gone, edge, same, turn, boot, spout, far, colour, one, corner, exact, none, fold and hard (fifteen distinct replies, four written in flag_mirhalf.js and the rest in MHKIT.SLIP). Canvas mistakes get specific replies too, e.g. 'Right hole! But its partner is blue. Pick blue, then tap it again.'"
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Kid paragraphs use short sentences and everyday words (fold, match, half, wing, paint, print, flipped) and pass validate_lessons within the kid limit; the one technical term, mirror line, is introduced once and shown. Canvas prompts are one short line ('Fold each picture. Do its two halves match?'), zone labels are Near fold, Middle and Edge, and the adult text names the curriculum terms line symmetry, mirror line and reflective symmetry."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Every sentence states a rule, an example or a check; the filler gate passes and there are no throat-clearing openers. Numeric items tie the arithmetic to symmetry (spots on matching wings, pegs and their partners) and each explanation restates the partner rule rather than giving a bare number."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked on iPhone 13 screenshots in light and dark themes: the canvas is 1.6 times taller than wide on phones, so the 2 by 2 picture grid and the two bins fit; canvas is 326 by 522 px; paint zones are about 51 px wide and full height, peg holes 62 px, puzzle pieces about 97 px; every DOM button measured 56 px tall or more (young class); nothing is clipped at 390 px, and the folded halves stay visible in both themes."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every canvas action has a DOM button (match and no match for each picture, the three print spots, the three pieces, both colours and all six holes, both fold lines and No fold line works), so nothing needs a drag; every action updates the canvas aria-label and c.say with the same message; the challenge uses buttons and a polite live region; walk.cjs reports axe WCAG 2.1 AA clean in both themes on desktop and iPhone 13 with no console errors."
+  }
+ },
+ "sources": [
+  "Department for Education (England), National Curriculum in England: mathematics programmes of study, Year 2 geometry (line symmetry in a vertical line), 2013",
+  "Department for Education, Development Matters: non-statutory curriculum guidance for the EYFS, 2021 (Reception: select, rotate and manipulate shapes)",
+  "Bornstein, M. H., Ferdinandsen, K. and Gross, C. G. (1981). Perception of symmetry in infancy. Developmental Psychology 17(1), 82-86",
+  "Bornstein, M. H. and Krinsky, S. J. (1985). Perception of symmetry in infancy: the salience of vertical symmetry. Journal of Experimental Child Psychology 39, 1-19",
+  "Sarama, J. and Clements, D. H. (2009). Early Childhood Mathematics Education Research: Learning Trajectories for Young Children. Routledge"
+ ]
+}
