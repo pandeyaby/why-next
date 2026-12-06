@@ -44,3 +44,5 @@ def extend(CLUSTERS):
     # wave 54
     CLUSTERS[("Geometry", 4)] = CLUSTERS[("Geometry", 4)][:-1] + ", and to fold a picture to see if its two halves match, knowing that the other half is flipped over, with each part the same distance from the fold."
     CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to remember a list in order by putting each thing, as a big strange picture, at a place along a route they know well."
+    # wave 55
+    CLUSTERS[("Phonics & Word Reading", 4)] = CLUSTERS[("Phonics & Word Reading", 4)][:-1] + ", and that ff, ll, ss and zz make one sound and end short words such as off, bell, kiss and buzz, straight after one vowel letter."
