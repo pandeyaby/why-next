@@ -43,3 +43,4 @@ import src_young48  # noqa: F401  (wave 48: young English sound words, buzz, spl
 import src_young49  # noqa: F401  (wave 49: young PSD playing safely at the playground, swings, slides and climbing)
 import src_young50  # noqa: F401  (wave 50: young Maths left and right, English hearing the middle sound)
 import src_young51  # noqa: F401  (wave 51: young Science seeds and bulbs, Learning to Learn self-talk)
+import src_young52  # noqa: F401  (wave 52: English context clues, ages 8-10)
