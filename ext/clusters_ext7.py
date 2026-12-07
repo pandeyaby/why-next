@@ -51,3 +51,5 @@ def extend(CLUSTERS):
     # wave 57
     CLUSTERS[("Handwriting & Transcription", 4)] = "Your child is learning to write lower-case letters at the right size on the lines: small letters reach the dashed middle line, tall letters such as b, d, h, k and l go up to the top line, tail letters such as g, p and y hang below the base line, and every letter sits on the base line."
     CLUSTERS[("Learning to Learn", 6)] = CLUSTERS[("Learning to Learn", 6)][:-1] + ", and to find every way to make something, such as every outfit, by keeping one thing the same and changing the other, so none is missed or made twice."
+    # wave 58
+    CLUSTERS[("Responsible Decision-Making", 3)] = CLUSTERS[("Responsible Decision-Making", 3)][:-1] + ", and that only food goes in their mouth: small things like coins, beads and tiny batteries go to a grown-up, and nothing goes up the nose or in the ears."

@@ -49,3 +49,4 @@ import src_young54  # noqa: F401  (wave 54: young Maths mirror halves, Learning 
 import src_young55  # noqa: F401  (wave 55: young English ff, ll, ss and zz at the end of short words)
 import src_young56  # noqa: F401  (wave 56: young PSD first aid for cuts, nosebleeds and burns)
 import src_young57  # noqa: F401  (wave 57: young English tall, small and tail letters, Learning to Learn finding every way)
+import src_young58  # noqa: F401  (wave 58: young PSD small things stay out of mouths, noses and ears)
