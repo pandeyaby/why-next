@@ -48,3 +48,6 @@ def extend(CLUSTERS):
     CLUSTERS[("Phonics & Word Reading", 4)] = CLUSTERS[("Phonics & Word Reading", 4)][:-1] + ", and that ff, ll, ss and zz make one sound and end short words such as off, bell, kiss and buzz, straight after one vowel letter."
     # wave 56
     CLUSTERS[("Responsible Decision-Making", 8)] = CLUSTERS[("Responsible Decision-Making", 8)][:-1] + ", and simple first aid for small hurts: press on a cut, lean forward and pinch the soft part of the nose for a nosebleed, and cool a burn under running water for 20 minutes."
+    # wave 57
+    CLUSTERS[("Handwriting & Transcription", 4)] = "Your child is learning to write lower-case letters at the right size on the lines: small letters reach the dashed middle line, tall letters such as b, d, h, k and l go up to the top line, tail letters such as g, p and y hang below the base line, and every letter sits on the base line."
+    CLUSTERS[("Learning to Learn", 6)] = CLUSTERS[("Learning to Learn", 6)][:-1] + ", and to find every way to make something, such as every outfit, by keeping one thing the same and changing the other, so none is missed or made twice."
