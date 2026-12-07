@@ -53,3 +53,5 @@ def extend(CLUSTERS):
     CLUSTERS[("Learning to Learn", 6)] = CLUSTERS[("Learning to Learn", 6)][:-1] + ", and to find every way to make something, such as every outfit, by keeping one thing the same and changing the other, so none is missed or made twice."
     # wave 58
     CLUSTERS[("Responsible Decision-Making", 3)] = CLUSTERS[("Responsible Decision-Making", 3)][:-1] + ", and that only food goes in their mouth: small things like coins, beads and tiny batteries go to a grown-up, and nothing goes up the nose or in the ears."
+    # wave 59
+    CLUSTERS[("Learning to Learn", 5)] = CLUSTERS[("Learning to Learn", 5)][:-1] + ", and to guess how much they will remember, then test themselves to check, because feeling sure is not the same as knowing."
