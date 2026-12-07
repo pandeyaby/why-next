@@ -46,3 +46,5 @@ def extend(CLUSTERS):
     CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to remember a list in order by putting each thing, as a big strange picture, at a place along a route they know well."
     # wave 55
     CLUSTERS[("Phonics & Word Reading", 4)] = CLUSTERS[("Phonics & Word Reading", 4)][:-1] + ", and that ff, ll, ss and zz make one sound and end short words such as off, bell, kiss and buzz, straight after one vowel letter."
+    # wave 56
+    CLUSTERS[("Responsible Decision-Making", 8)] = CLUSTERS[("Responsible Decision-Making", 8)][:-1] + ", and simple first aid for small hurts: press on a cut, lean forward and pinch the soft part of the nose for a nosebleed, and cool a burn under running water for 20 minutes."
