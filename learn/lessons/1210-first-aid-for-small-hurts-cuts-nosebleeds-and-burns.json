@@ -1,0 +1,259 @@
+{
+ "topicId": "mt_D7aSHmgXc8",
+ "title": "First aid for small hurts: cuts, nosebleeds and burns",
+ "audience": "family",
+ "keyIdea": "For small hurts you can help, and you always tell a grown-up. A small cut: wash your hands, press on it with a clean cloth until it stops bleeding, rinse it with clean tap water, then pat it dry and put on a plaster. A nosebleed: sit down, lean forward (not back), and pinch the soft part of the nose just above the nostrils for 10 to 15 minutes. A burn: hold it under cool running water for 20 minutes, with no ice, butter, cream or plaster. A grown-up calls 999 if bleeding will not stop, something is stuck in a cut, a nosebleed follows a hit on the head or lasts over 15 minutes, or a burn is big, deep or on the face.",
+ "familyTip": "Open your first aid kit together and let your child find the plasters and clean dressings. Then ask: 'A nosebleed: head forward or back? A burn: how many minutes under the cold tap?' Set a kitchen timer to 20 minutes so they feel how long that is.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Is it the right first aid? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Right thing to do",
+    "Wrong thing to do"
+   ],
+   "items": [
+    [
+     "Lean forward for a nosebleed",
+     0
+    ],
+    [
+     "Tip your head back for a nosebleed",
+     1
+    ],
+    [
+     "Cool a burn under running water",
+     0
+    ],
+    [
+     "Put butter on a burn",
+     1
+    ],
+    [
+     "Press a cut with a clean cloth",
+     0
+    ],
+    [
+     "Put ice on a burn",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagfirstaid",
+  "caption": "Flagship lab: put the steps for a cut in order, help with a nosebleed and a burn using a timer dial, sort which hurts need 999, and fix Jay's tips.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Small hurts happen to everyone. You can help, and you always tell a grown-up.",
+   "A small cut: wash your hands first. Press on it with a clean cloth until it stops bleeding. Rinse it with clean water. Then pat it dry and put on a plaster.",
+   "A nosebleed: sit down and lean forward. Do not tip your head back, or the blood goes down your throat. Pinch the soft part of your nose for 10 to 15 minutes.",
+   "A burn: put it under cool running water for 20 minutes. Never use ice, butter or cream. If a hurt is big, or the bleeding will not stop, a grown-up calls 999."
+  ],
+  "adult": [
+   "Ages 8 to 10. This lesson follows the NHS pages on cuts, nosebleeds and burns, and British Red Cross advice for children. Children learn to help with small, common hurts and to always tell an adult. Anything serious goes to an adult, who can call 999 or go to A&E.",
+   "For a cut: wash hands, press firmly with a clean cloth until the bleeding stops, rinse with tap water, pat dry and cover. For a nosebleed: sit, lean forward and pinch the soft part of the nose just above the nostrils for 10 to 15 minutes. Breathe through the mouth. For a burn: cool it under cool running water for at least 20 minutes. Then an adult lays cling film over it, not wrapped round. The Red Cross says a child's burn should always be checked by a doctor or nurse, so an adult should take a look.",
+   "Common mistakes: tipping the head back for a nosebleed, so blood runs down the throat; letting go to check every minute; putting ice, butter, cream or a plaster on a burn; cooling a burn for only a minute because it stops hurting; and putting a plaster on a cut that is still bleeding. Get help now if bleeding will not stop, if something is stuck in a cut, or if a nosebleed lasts over 15 minutes or came after a hit on the head. Big or deep burns, burns on the face, and burns from electricity or chemicals also need help now.",
+   "In the lab your child puts the four steps for a cut in order. For a nosebleed they choose how to sit and where to pinch, then set a timer dial to 10 to 15 minutes. For a burn they choose cool running water and set 20 minutes. Then they sort seven hurts into small or get help now, and find three wrong tips in Jay's list."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Mo has a nosebleed. Which way should Mo's head go?",
+   "choices": [
+    "Lean forward",
+    "Tip it back",
+    "Lie down flat"
+   ],
+   "answer": 0,
+   "hint": "Think about where the blood goes if the head tips back.",
+   "explain": "Lean forward. Tipping back or lying flat sends blood down the throat, which can make you sick."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "Ana's burn has been under cool running water for {n} minutes. How many more minutes does it need?",
+   "answer": "20-n",
+   "params": {
+    "n": [
+     1,
+     15
+    ]
+   },
+   "hint": "A burn needs 20 minutes under cool running water in all.",
+   "explain": "{=20-n} more minutes. 20 − {n} = {=20-n}. Keep it under the water for the full 20 minutes, even if it stops hurting."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "What goes on a burn?",
+   "choices": [
+    "Cool running water",
+    "Ice",
+    "Butter"
+   ],
+   "answer": 0,
+   "hint": "Which one takes the heat out without hurting the skin?",
+   "explain": "Cool running water, for 20 minutes. Ice can hurt the skin more, and butter keeps the heat in."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "Mo started pinching a nosebleed {n} minutes ago. How many more minutes until it has been 15?",
+   "answer": "15-n",
+   "params": {
+    "n": [
+     2,
+     12
+    ]
+   },
+   "hint": "The most you pinch for is 15 minutes; take away the minutes already done.",
+   "explain": "{=15-n} more minutes. 15 − {n} = {=15-n}. If it is still bleeding after 15 minutes, a grown-up takes Mo to hospital."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Sam's cut is bleeding. Sam has washed their hands. What next?",
+   "choices": [
+    "Press on it with a clean cloth",
+    "Put a plaster on straight away",
+    "Rinse it while it is still bleeding a lot"
+   ],
+   "answer": 0,
+   "hint": "Stop the bleeding before you clean or cover it.",
+   "explain": "Press on it with a clean cloth until it stops bleeding. Then rinse it, pat it dry and put on a plaster."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Where do you pinch a nosebleed?",
+    "choices": [
+     "The soft part, just above the nostrils",
+     "The hard, bony top of the nose",
+     "The tip of the nose only"
+    ],
+    "answer": 0,
+    "hint": "Pinch the part that can squeeze shut.",
+    "explain": "The soft part, just above the nostrils. That squeezes the place where most nosebleeds start."
+   },
+   {
+    "type": "numeric",
+    "id": "m2",
+    "prompt": "Ana puts her burn under the cool tap at {n} minutes past 4. At how many minutes past 4 can she stop?",
+    "answer": "n+20",
+    "params": {
+     "n": [
+      0,
+      35
+     ]
+    },
+    "hint": "A burn needs 20 minutes under cool running water. Add 20 to the start time.",
+    "explain": "{=n+20} minutes past 4. {n} + 20 = {=n+20}, so the burn has had the full 20 minutes."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Which hurt needs a grown-up to call 999 now?",
+    "choices": [
+     "A cut that will not stop bleeding",
+     "A small graze from a fall",
+     "A nosebleed that stopped after 10 minutes"
+    ],
+    "answer": 0,
+    "hint": "Which one is not getting better with first aid?",
+    "explain": "A cut that will not stop bleeding. The graze and the nosebleed that stopped can be looked after at home."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Why should you not put butter on a burn?",
+    "choices": [
+     "It keeps the heat in and can bring germs",
+     "It is too cold",
+     "It makes the burn heal faster"
+    ],
+    "answer": 0,
+    "hint": "What does a burn need to lose?",
+    "explain": "Butter keeps the heat in and can bring germs. A burn needs cool running water to take the heat out."
+   },
+   {
+    "type": "numeric",
+    "id": "m5",
+    "prompt": "Jay pinches a nosebleed for {n} minutes, then lets go to check. How many more minutes should he have kept going to reach 10?",
+    "answer": "10-n",
+    "params": {
+     "n": [
+      1,
+      8
+     ]
+    },
+    "hint": "Pinch for at least 10 minutes without letting go.",
+    "explain": "{=10-n} more minutes. 10 − {n} = {=10-n}. Letting go to check can start the bleeding again."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "There is a small piece of glass stuck in a cut. What should you do?",
+    "choices": [
+     "Leave it in and get a grown-up to call 999",
+     "Pull it out quickly",
+     "Press hard right on top of it"
+    ],
+    "answer": 0,
+    "hint": "Pulling it out can make the bleeding worse.",
+    "explain": "Leave it in and get a grown-up. The NHS says not to pull it out and not to press on it."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "What is the last step for a small cut?",
+    "choices": [
+     "Pat it dry and put on a plaster",
+     "Wash your hands",
+     "Press on it with a clean cloth"
+    ],
+    "answer": 0,
+    "hint": "The plaster goes on when the cut is clean and has stopped bleeding.",
+    "explain": "Pat it dry and put on a plaster. Washing hands comes first, then pressing, then rinsing."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Why should you not tip your head back for a nosebleed?",
+    "choices": [
+     "The blood goes down your throat",
+     "It makes the bleeding faster",
+     "It hurts your neck"
+    ],
+    "answer": 0,
+    "hint": "Think about where the blood goes.",
+    "explain": "The blood runs down your throat and can make you sick. Lean forward so it comes out of the nose."
+   },
+   {
+    "type": "mc",
+    "id": "m9",
+    "prompt": "Ana's burn stopped hurting after 2 minutes under the tap. What should she do?",
+    "choices": [
+     "Keep it under for the full 20 minutes",
+     "Stop, because it does not hurt",
+     "Put a plaster on it"
+    ],
+    "answer": 0,
+    "hint": "Not hurting does not mean it has cooled.",
+    "explain": "Keep it under cool running water for the full 20 minutes. Then a grown-up can lay cling film over it."
+   }
+  ]
+ }
+}
