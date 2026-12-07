@@ -1,0 +1,250 @@
+{
+ "topicId": "mt_r9dZsbLGza",
+ "title": "Finding every way: keep one, change the other",
+ "audience": "family",
+ "keyIdea": "To find every way to make something, work in order. Keep one thing the same and change the other through every choice, then move on to the next one. With 3 tops and 2 pairs of shorts, the red top goes with both pairs, then the blue top, then the yellow: 6 outfits, none missed and none made twice. Guessing in a muddle repeats some ways and misses others. The same two things said in a different order are the same way, not a new one.",
+ "familyTip": "Put out 2 cups and 3 spoons of different colours. Ask your child to make every cup-and-spoon pair. Do they keep one cup and change the spoon? Ask: how do you know you have them all?",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Is each pair a new outfit, or the same as red top with green shorts? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Same as red top with green shorts",
+    "A new outfit"
+   ],
+   "items": [
+    [
+     "green shorts, red top",
+     0
+    ],
+    [
+     "red top, purple shorts",
+     1
+    ],
+    [
+     "blue top, green shorts",
+     1
+    ],
+    [
+     "red top, green shorts",
+     0
+    ],
+    [
+     "yellow top, green shorts",
+     1
+    ],
+    [
+     "green shorts and red top",
+     0
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagallways",
+  "caption": "Flagship lab: dress a bear in every outfit, fix Mia's muddled list, make every ice cream in order, and search a shelf box by box.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Teddy has 3 tops and 2 pairs of shorts. How many outfits can he wear? If you pick in a muddle, you may make one twice and miss one.",
+   "Here is a better way. Keep one top on. Change the shorts: green, then purple. That is every outfit with the red top.",
+   "Now change to the blue top and do the shorts again. Then the yellow top. You get 2, 2 and 2 more. That makes 6.",
+   "Red top with green shorts is the same as green shorts with red top. The clothes are the same, so it is not a new one. But red top with purple shorts is new, because the shorts are different."
+  ],
+  "adult": [
+   "Ages 6 to 8. Working in order is a thinking skill for any problem that asks for every way: every outfit, every sandwich, every pair of numbers. The strategy has a name, the odometer strategy. Keep one item fixed and run the other through all its choices, then move the fixed item on one step, like the digits of a car's mileage counter.",
+   "Lyn English studied 50 children aged 4 to 10 dressing toy bears in all the outfits from a set of tops and pants. She found six strategies, from picking at random to the odometer strategy. A later study of 96 children aged 7 to 12 found that children who used it on two-item problems then built on it for harder three-item ones.",
+   "Common mistakes: stopping when no more ideas come, and taking that as proof all ways are found; counting a repeat as new; treating the same pair in a different order as new; treating two outfits that share one item as the same; and adding the choices (3 + 2 = 5) instead of matching each top with every pair. Laying the ways out in rows, one row for each top, shows gaps and repeats at a glance.",
+   "In the lab your child dresses a bear in every outfit, puts Mia's muddled outfits into a grid to find a gap and a repeat, makes every ice cream by keeping a cone until it has every flavour, judges same or new, and searches a shelf box by box for a lost key."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Teddy has 3 tops and 2 pairs of shorts. To find every outfit, what should he do after putting on the red top?",
+   "choices": [
+    "Keep the red top and try each pair of shorts",
+    "Change the top straight away",
+    "Pick tops and shorts at random"
+   ],
+   "answer": 0,
+   "hint": "Keep one thing the same and change the other.",
+   "explain": "Keep the red top and try each pair of shorts. When the red top has worn both pairs, change to the next top."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "There are {t} tops and 2 pairs of shorts. Each top is worn with both pairs. How many different outfits are there?",
+   "answer": "2*t",
+   "params": {
+    "t": [
+     2,
+     5
+    ]
+   },
+   "hint": "Each top makes a row of 2 outfits. How many rows are there?",
+   "explain": "{=2*t}. Each of the {t} tops goes with both pairs of shorts, so there are {t} rows of 2, which is {=2*t} outfits."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "Mia has red top with blue shorts. Is blue shorts with red top a new outfit?",
+   "choices": [
+    "No: it is the same outfit",
+    "Yes: the words are in a new order",
+    "Yes: the shorts come first"
+   ],
+   "answer": 0,
+   "hint": "Look at the clothes, not the order of the words.",
+   "explain": "No: it is the same outfit. The same top and the same shorts make the same outfit, however you say it."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "Sam keeps one cone and gives it every flavour. There are {f} flavours. How many ice creams does he make with that one cone?",
+   "answer": "f",
+   "params": {
+    "f": [
+     2,
+     5
+    ]
+   },
+   "hint": "Keep the cone the same. Each flavour makes one new ice cream.",
+   "explain": "{f}. Keeping the cone the same, each of the {f} flavours gives one new ice cream, so that cone makes {f}."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Sam made 4 outfits in a muddle and can't think of any more. What should he do?",
+   "choices": [
+    "Put them in order to find any gaps",
+    "Stop: he must have them all",
+    "Make the same ones again"
+   ],
+   "answer": 0,
+   "hint": "Running out of ideas is not the same as having them all.",
+   "explain": "Put them in order to find any gaps. In rows, one for each top, a missing outfit shows up as an empty space."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "2 tops and 3 pairs of shorts. How many different outfits?",
+    "choices": [
+     "6",
+     "5",
+     "3"
+    ],
+    "answer": 0,
+    "hint": "Each top goes with all 3 pairs of shorts.",
+    "explain": "6. The first top makes 3 outfits and the second top makes 3 more. Adding 2 and 3 counts the clothes, not the outfits."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Red top with green shorts, and red top with purple shorts. Are they the same outfit?",
+    "choices": [
+     "No: the shorts are different",
+     "Yes: both have the red top",
+     "Yes: both have shorts"
+    ],
+    "answer": 0,
+    "hint": "Do they share everything, or just one thing?",
+    "explain": "No: the shorts are different. Sharing the red top does not make them the same; one different item makes a new outfit."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Mia keeps the blue top on. What does she change next?",
+    "choices": [
+     "The shorts, one pair at a time",
+     "The top",
+     "Both at once"
+    ],
+    "answer": 0,
+    "hint": "Keep one, change the other.",
+    "explain": "The shorts, one pair at a time. She changes the top only when the blue top has worn every pair."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Sam's list: red with green, red with purple, blue with green, blue with purple, yellow with green. Which outfit is missing?",
+    "choices": [
+     "Yellow top with purple shorts",
+     "Red top with green shorts",
+     "Blue top with yellow shorts"
+    ],
+    "answer": 0,
+    "hint": "Look at the last top. Has it worn both pairs of shorts?",
+    "explain": "Yellow top with purple shorts. Red and blue have both pairs, but yellow has only green so far."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "You look for a lost key in a shelf of boxes. Which way means you never look in a box twice?",
+    "choices": [
+     "Go along each shelf, box by box",
+     "Tap boxes here and there",
+     "Look in the box you like best"
+    ],
+    "answer": 0,
+    "hint": "Which way lets you know exactly which boxes are left?",
+    "explain": "Go along each shelf, box by box. Working in order, you look in each box once and you know when you have checked them all."
+   },
+   {
+    "type": "numeric",
+    "id": "m6",
+    "prompt": "There are {c} cones and {f} flavours. Each cone gets every flavour. How many different ice creams are there?",
+    "answer": "c*f",
+    "params": {
+     "c": [
+      2,
+      3
+     ],
+     "f": [
+      2,
+      4
+     ]
+    },
+    "hint": "Make a row for each cone, with one ice cream for each flavour.",
+    "explain": "{=c*f}. There are {c} rows, one for each cone, and each row has {f} ice creams, so {c} rows of {f} is {=c*f}."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Why is working in order better than guessing?",
+    "choices": [
+     "Nothing is missed and nothing is made twice",
+     "It is quicker to guess",
+     "Guessing finds more ways"
+    ],
+    "answer": 0,
+    "hint": "Think about what goes wrong when you pick in a muddle.",
+    "explain": "Nothing is missed and nothing is made twice. In a muddle, it is easy to repeat one way and leave another out."
+   },
+   {
+    "type": "numeric",
+    "id": "m8",
+    "prompt": "Teddy has 3 tops and {s} pairs of shorts. He has finished every outfit with the first top. How many outfits has he made so far?",
+    "answer": "s",
+    "params": {
+     "s": [
+      2,
+      5
+     ]
+    },
+    "hint": "The first top is worn with each pair of shorts once.",
+    "explain": "{s}. The first top goes with each of the {s} pairs of shorts once, so that row has {s} outfits."
+   }
+  ]
+ }
+}
