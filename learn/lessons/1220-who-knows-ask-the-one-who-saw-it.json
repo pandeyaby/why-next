@@ -1,0 +1,263 @@
+{
+ "topicId": "mt_grvsF6t27G",
+ "title": "Who knows? Ask the one who saw it",
+ "audience": "family",
+ "keyIdea": "To find something out, ask the one who saw it, or the one who has been right before. Seeing is knowing: the one who looked in the box knows what is inside, and the one who only lifted it does not. If someone called a ball a shoe, do not learn new words from them. Being loud, big or sure does not make someone right. If nobody saw, look for yourself or ask the one who knows.",
+ "familyTip": "Hide a toy in a bag. Let one grown-up peek inside while the other only holds the bag. Ask your child: who knows what is in the bag? Why? Then peek together to check.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Does this child know, or are they just guessing? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Knows",
+    "Just guessing"
+   ],
+   "items": [
+    [
+     "I peeked in the box",
+     0
+    ],
+    [
+     "I shout the loudest",
+     1
+    ],
+    [
+     "Mum told me, she packed it",
+     0
+    ],
+    [
+     "I am the tallest",
+     1
+    ],
+    [
+     "I saw it go in",
+     0
+    ],
+    [
+     "I just feel sure",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagwhoknows",
+  "caption": "Flagship lab: find who knows what is in the box; tick Bo's and Pip's names; choose who to believe; sort knowing from guessing; find out.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "What is in the box? Kai looked in. Zoe just held it. So who knows? Kai! He saw it. When you look, you know. If you just hold a box, you do not know what is in it.",
+   "Bo the owl says a ball is a ball. Pip the cat says a ball is a shoe! Pip is wrong. Bo got it right. So if you want to know the name of a new thing, ask Bo.",
+   "Some kids shout. Some kids say they are sure. But that does not mean they know. Ask: did you see it? Did the one who knows tell you?",
+   "What if no one saw? Then you can look for yourself. Or you can ask the one who put it there. Then you will know too."
+  ],
+  "adult": [
+   "Ages 4 to 5. This is selective learning, sometimes called selective trust: children learn much of what they know from what other people tell them, so they need to judge who is worth learning from. Two cues come in early. Seeing leads to knowing, and a person who has been right before is a better source than one who has been wrong.",
+   "Pratt and Bryant (1990) showed that children aged 3 to 4 could say that a person who looked into a box knew what was in it, while one who only lifted it did not. Koenig and Harris (2005) had one speaker name familiar things correctly and another name them wrongly, such as calling a ball a shoe. Asked about new objects, 4-year-olds chose to ask, and believed, the speaker who had been right; 3-year-olds were less consistent.",
+   "Common mistakes: trusting whoever sounds sure, speaks first, shouts or is biggest; thinking that touching, lifting or shaking a box shows what is inside; and deciding that nobody can know when someone did see. Be careful not to teach that people who make one mistake can never be believed: the point is to ask, did they see it, and have they been right before?",
+   "In the lab your child picks who knows what is in three boxes, ticks or crosses Bo's and Pip's names for a ball, a cup and a shoe, chooses whom to believe about two new things, sorts what children say into knowing and just guessing, and picks good ways to find out when nobody saw."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Kai looked in the box. Zoe only lifted it. Who knows what is inside?",
+   "choices": [
+    "Kai",
+    "Zoe",
+    "Both of them"
+   ],
+   "answer": 0,
+   "hint": "Who saw what is inside the box?",
+   "explain": "Kai. He looked inside, so he knows. Lifting a box tells you it is heavy, not what is in it."
+  },
+  {
+   "type": "mc",
+   "id": "p2",
+   "prompt": "Pip called a cup a hat. Bo called it a cup. Who should you ask about a new thing?",
+   "choices": [
+    "Bo",
+    "Pip",
+    "The one who talks first"
+   ],
+   "answer": 0,
+   "hint": "Who has been right before?",
+   "explain": "Bo. Bo has been right before and Pip has been wrong, so Bo is the better one to learn a new name from."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "Bo named {n} things right and 1 thing wrong. How many things did Bo name?",
+   "answer": "n+1",
+   "params": {
+    "n": [
+     2,
+     5
+    ]
+   },
+   "hint": "Add the right ones and the wrong one.",
+   "explain": "{=n+1}. Bo got {n} right and 1 wrong, so Bo named {=n+1} things. Mostly right means Bo is a good one to ask."
+  },
+  {
+   "type": "mc",
+   "id": "p4",
+   "prompt": "Max shouts, 'It is a car! I am sure!' but he did not look. Does he know?",
+   "choices": [
+    "No, he did not look",
+    "Yes, he is sure",
+    "Yes, he is loud"
+   ],
+   "answer": 0,
+   "hint": "Shouting and being sure are not seeing.",
+   "explain": "No, he did not look. He may be right by luck, but he does not know. Ask the one who saw it."
+  },
+  {
+   "type": "numeric",
+   "id": "p5",
+   "prompt": "There are {n} children. 1 child looked in the box. The rest only guessed. How many only guessed?",
+   "answer": "n-1",
+   "params": {
+    "n": [
+     3,
+     6
+    ]
+   },
+   "hint": "Take away the one child who looked.",
+   "explain": "{=n-1}. Only 1 of the {n} children looked, so {=n-1} only guessed. Ask the one who looked."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Who knows what is in a lunch box?",
+    "choices": [
+     "The one who packed it",
+     "The biggest child",
+     "The one who shouts"
+    ],
+    "answer": 0,
+    "hint": "Who put the food in the box and saw it go in?",
+    "explain": "The one who packed it. They saw what went in, so they know."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Ivy saw Dad hide the teddy. Ben did not see. Who knows where it is?",
+    "choices": [
+     "Ivy",
+     "Ben",
+     "Nobody can know"
+    ],
+    "answer": 0,
+    "hint": "Which child saw Dad hide the teddy?",
+    "explain": "Ivy. She saw where Dad hid it, so she knows. Ben could only guess."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Nobody looked in the bag. What can you do?",
+    "choices": [
+     "Look for yourself",
+     "Pick the loudest guess",
+     "Say it is a car"
+    ],
+    "answer": 0,
+    "hint": "How can you find out for sure?",
+    "explain": "Look for yourself. Then you will know. The loudest guess is still a guess."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Zoe shook the box and heard a rattle. Does she know what is inside?",
+    "choices": [
+     "No, she did not see it",
+     "Yes, she heard it",
+     "Yes, she held it"
+    ],
+    "answer": 0,
+    "hint": "Does a rattle tell you what the thing is?",
+    "explain": "No, she did not see it. A rattle tells her something is inside, but not what it is."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Sam has been wrong about the names of three things. Who should you ask about a new thing?",
+    "choices": [
+     "Someone who has been right",
+     "Sam, because he is sure",
+     "Sam, because he is big"
+    ],
+    "answer": 0,
+    "hint": "Think about who has been right before.",
+    "explain": "Someone who has been right. Sam may be wrong again, even if he feels sure."
+   },
+   {
+    "type": "numeric",
+    "id": "m6",
+    "prompt": "Bo named {n} things right. Pip named {n} things wrong. How many things did they name in all?",
+    "answer": "n+n",
+    "params": {
+     "n": [
+      2,
+      6
+     ]
+    },
+    "hint": "Add Bo's things and Pip's things.",
+    "explain": "{=n+n}. Bo named {n} and Pip named {n}, so {=n+n} in all. Bo got every one right, so ask Bo."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Bo has always been right. Bo says a new thing is called a whisk. What do you think?",
+    "choices": [
+     "Bo is a good one to believe",
+     "Bo must be wrong",
+     "Nobody can tell"
+    ],
+    "answer": 0,
+    "hint": "Has Bo been right before?",
+    "explain": "Bo is a good one to believe. Bo has been right before. You can still check by asking a grown-up."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Which child knows what is in the bag?",
+    "choices": [
+     "Gran packed it and told me",
+     "I am the tallest",
+     "I said it the loudest"
+    ],
+    "answer": 0,
+    "hint": "Was the child told by the one who knows?",
+    "explain": "Gran packed it and told me. Gran saw what went in, and she told the child, so the child knows."
+   },
+   {
+    "type": "numeric",
+    "id": "m9",
+    "prompt": "{n} children looked in the box. {g} children only guessed. How many children know what is inside?",
+    "answer": "n",
+    "params": {
+     "n": [
+      1,
+      4
+     ],
+     "g": [
+      2,
+      5
+     ]
+    },
+    "hint": "Only the children who looked know. Guessing is not knowing.",
+    "explain": "{n}. The {n} who looked know what is inside. The {g} who guessed do not know, even if a guess is right."
+   }
+  ]
+ }
+}
