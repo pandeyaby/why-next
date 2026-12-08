@@ -1,0 +1,220 @@
+{
+ "topicId": "mt_VbDzeR_5Rg",
+ "title": "Digital footprint and reputation",
+ "audience": "learner",
+ "keyIdea": "Your digital footprint is every trace you leave online. Active traces are things you choose to share, like posts and comments. Passive traces are collected or posted about you, like location data, searches and a friend's tag. Posts last and spread: deleting removes your copy, but not screenshots or shares made first. Privacy settings choose who sees a post first, not what they do with it. Before you post, ask: would I be fine with a college or employer reading this in five years? A footprint can help you as well as hurt you. Never share someone else's photo without asking, and say no to pressure to post or send images.",
+ "familyTip": "Search your own name together in a private browser window and look at what comes up. Then open the privacy settings on one app and check who can see your posts, who can tag you and whether your location is shared.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Did you choose to share each trace, or was it collected or posted about you? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "You chose to share it",
+    "Collected or posted about you"
+   ],
+   "items": [
+    ["a comment you left on a video", 0],
+    ["your phone's location history", 1],
+    ["a photo you posted", 0],
+    ["a friend tags you in a photo", 1],
+    ["your search history", 1],
+    ["a review you wrote", 0]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagdigifoot",
+  "caption": "Flagship lab: sort active and passive traces, delete a post too late, set who can see four posts, apply the five-year test and answer pressure to post.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Your digital footprint is every trace you leave online. Some traces are active: you choose to share them. Posts, comments, reviews and your username are active. Some traces are passive: they are collected about you, or other people post them. Your location history, your searches and a friend tagging you are passive. So even if you never post, you still have a footprint.",
+   "Posts last and spread. Say you send a photo to 30 friends. One friend takes a screenshot. Then the screenshot goes to a group chat. If you delete your post now, your copy is gone, but the copies are not. Delete it before anyone copies it and it is gone. A story that vanishes in a day, or a promise to delete, cannot stop a screenshot.",
+   "Privacy settings choose who sees a post first. Public means anyone. Friends or close friends is smaller. But a setting cannot stop a friend from passing a post on. Some things should never be posted at all, like your home address. Send that in a private message to the people who need it.",
+   "Picture a college or an employer reading your posts in five years. Rude comments, posts about drinking and jokes that mock a group can cost you a place. Posts that show your skills, effort and kindness can help you. Ask before you post a photo of a friend. If someone pushes you to post or send a picture, say no. Tell a trusted adult, and block and report if it goes on."
+  ],
+  "adult": [
+   "Ages 14 to 15. The DfE's statutory RSHE guidance (2019) says that by the end of secondary school pupils should know that material they give to another person can be shared online, and that compromising material is hard to remove. They should not send material they would not want shared, or pass on personal material sent to them. The PSHE Association's key stage 4 programme covers managing online presence and reputation. Key terms: digital footprint, active and passive trace, privacy setting, audience, screenshot, reputation, right to erasure.",
+   "The evidence on who looks is real but often overstated. A 2018 Harris Poll for CareerBuilder asked 1,012 US hiring managers. 70% said they researched candidates on social media. Of those, 57% had found something that made them not hire, and 43% had found something that made them hire, such as proof of skills or creativity. The top reasons for rejection were provocative posts (40%), drinking or drugs (36%) and discriminatory comments (31%). Kaplan's 2023 survey found that 28% of US admissions officers had looked at an applicant's social media.",
+   "Common mistakes: thinking a footprint is only what you post; thinking a delete, a disappearing message or a private account makes a post safe; thinking the best footprint is none at all; and posting a friend's photo without asking. Be careful with pressure: a promise to delete cannot stop a screenshot. Sharing nude images of anyone under 18 is a crime in the UK, even between teens. Childline and the Internet Watch Foundation run Report Remove to get such images taken down.",
+   "Young people have rights too. Under Article 17 of the UK GDPR you can ask a company to erase your personal data. The ICO says data shared as a child gets particular weight, even after you turn 18. In the lab your teen sorts active and passive traces, deletes a photo before and after a screenshot, picks audiences for four posts, applies the five-year test to six posts and answers three pressure messages."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "What is a digital footprint, and which traces are active or passive?",
+   "choices": [
+    "Every trace you leave online: posts you share are active, and data collected or tags by others are passive",
+    "Only the posts on your public profile",
+    "Only what you post with your real name"
+   ],
+   "answer": 0,
+   "hint": "Think about your searches, your location history and the photos friends tag you in.",
+   "explain": "A digital footprint is every trace you leave online. Posts and comments you choose to share are active. Searches, location data and other people's tags are passive."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "You send a photo to {f} friends. {s} of them each forward it to {g} more people. How many people now have the photo, not counting you?",
+   "answer": "f+s*g",
+   "params": {
+    "f": [10, 30],
+    "s": [1, 5],
+    "g": [5, 40]
+   },
+   "hint": "Add the friends you sent it to and the people who got it forwarded: {s} × {g}.",
+   "explain": "{=f+s*g} people, because {f} + {s} × {g} = {f} + {=s*g} = {=f+s*g}. You chose only {f} of them. Every forward is out of your hands."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "Your account is set to friends only. A friend screenshots your post and shares it in a public group. What does this show?",
+   "choices": [
+    "Settings choose who sees a post first, not what they do with it",
+    "Private accounts stop screenshots",
+    "The post is still only seen by your friends"
+   ],
+   "answer": 0,
+   "hint": "Can a privacy setting control what a friend does with their own phone?",
+   "explain": "Settings pick your first audience. Anyone who can see a post can screenshot or reshare it, so it can reach people you never chose."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "You post a photo at minute 0. A friend screenshots it at minute {s}. You delete it at minute {d}. For how many minutes was the post up after the screenshot was taken?",
+   "answer": "d-s",
+   "params": {
+    "s": [2, 10],
+    "d": [15, 60]
+   },
+   "hint": "Take the screenshot time away from the delete time.",
+   "explain": "{=d-s} minutes, because {d} − {s} = {=d-s}. But the screenshot was made at minute {s}, so deleting later does not remove that copy."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Which post would most likely help you if a college looked you up?",
+   "choices": [
+    "A video of your science fair project",
+    "A joke that mocks people of one religion",
+    "A rude comment about a named teacher"
+   ],
+   "answer": 0,
+   "hint": "Use the five-year test: what would you be glad for a college to see?",
+   "explain": "The science fair video shows effort and skill. Mocking a group and bad-mouthing a person are reasons colleges and employers give for turning people down."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "You send a photo on an app where messages disappear after 10 seconds. Is it safe to send something you would not want shared?",
+    "choices": [
+     "No: it can be screenshotted or filmed on another phone first",
+     "Yes: it disappears",
+     "Yes, if the person promises not to save it"
+    ],
+    "answer": 0,
+    "hint": "What can someone do in those 10 seconds?",
+    "explain": "No. A timer cannot stop a screenshot or a photo of the screen, and a promise cannot either. Only send what you would be fine with anyone seeing."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Which of these is a passive trace?",
+    "choices": [
+     "The list of places your phone records as you move",
+     "A comment you typed under a video",
+     "A photo you chose to post"
+    ],
+    "answer": 0,
+    "hint": "A passive trace is collected about you without you choosing to share it then.",
+    "explain": "Location history is recorded in the background, so it is passive. The comment and the photo are active: you chose to share them."
+   },
+   {
+    "type": "numeric",
+    "id": "m3",
+    "prompt": "In a survey, 57 in every 100 employers who checked social media had found something that put them off a candidate. At that rate, about how many out of {=k*100} employers who check is that?",
+    "answer": "k*57",
+    "params": {
+     "k": [2, 9]
+    },
+    "hint": "57 in every 100, and there are {k} lots of 100.",
+    "explain": "About {=k*57}, because 57 × {k} = {=k*57}. The same survey found 43 in every 100 had seen something that made them want to hire."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "A friend asks you to post a funny photo of another friend asleep on the bus. What should you do?",
+    "choices": [
+     "Ask the friend in the photo first, and do not post it if they say no",
+     "Post it: it is only a joke",
+     "Post it on a story so it disappears"
+    ],
+    "answer": 0,
+    "hint": "Whose face, and whose footprint, is it?",
+    "explain": "Ask first. It is their face and their footprint. A story can still be screenshotted, so it is not a way round asking."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "You want a party invite to reach 12 guests. Where should your home address go?",
+    "choices": [
+     "In a private message to each guest",
+     "In a public post so everyone knows",
+     "In a friends-only post"
+    ],
+    "answer": 0,
+    "hint": "A post, even friends-only, can be screenshotted and passed on.",
+    "explain": "Send it privately to each guest. An address in any post can travel to people you do not know."
+   },
+   {
+    "type": "numeric",
+    "id": "m6",
+    "prompt": "You are {a} now. You post a photo today. How old will you be when it is {y} years old?",
+    "answer": "a+y",
+    "params": {
+     "a": [13, 16],
+     "y": [3, 10]
+    },
+    "hint": "Add the years to your age now.",
+    "explain": "{=a+y}, because {a} + {y} = {=a+y}. That is around the age of college and job applications, so picture that reader before you post."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "You shared personal data with an app when you were 13. You are now 17 and want it deleted. What does UK law say?",
+    "choices": [
+     "You can ask for it to be erased, and data given as a child gets extra weight",
+     "Data shared as a child can never be deleted",
+     "Only a parent can ask for it to be deleted"
+    ],
+    "answer": 0,
+    "hint": "Think of the right to erasure in the UK GDPR.",
+    "explain": "Article 17 of the UK GDPR gives a right to erasure. The ICO says requests about data given as a child get particular weight, even after you turn 18."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Someone keeps pushing you to send a photo and says they will delete it. What is the best response?",
+    "choices": [
+     "Say no, and block, report or tell a trusted adult if they keep pushing",
+     "Send it, because they promised",
+     "Send it, then ask them to delete it"
+    ],
+    "answer": 0,
+    "hint": "Can a promise stop a screenshot or a forward?",
+    "explain": "Say no. A promise cannot stop a screenshot. Pushing you to send images is pressure, so block, report and get help from a trusted adult."
+   }
+  ]
+ }
+}
