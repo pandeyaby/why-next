@@ -55,3 +55,6 @@ def extend(CLUSTERS):
     CLUSTERS[("Responsible Decision-Making", 3)] = CLUSTERS[("Responsible Decision-Making", 3)][:-1] + ", and that only food goes in their mouth: small things like coins, beads and tiny batteries go to a grown-up, and nothing goes up the nose or in the ears."
     # wave 59
     CLUSTERS[("Learning to Learn", 5)] = CLUSTERS[("Learning to Learn", 5)][:-1] + ", and to guess how much they will remember, then test themselves to check, because feeling sure is not the same as knowing."
+    # wave 60
+    CLUSTERS[("Counting & Cardinality", 3)] = CLUSTERS[("Counting & Cardinality", 3)][:-1] + ", and making their own marks, one for each thing, to show how many and read back later."
+    CLUSTERS[("Learning to Learn", 4)] = CLUSTERS[("Learning to Learn", 4)][:-1] + ", and choosing who to learn from: the person who saw it or has been right before, not the loudest guess."
