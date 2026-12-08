@@ -58,3 +58,5 @@ def extend(CLUSTERS):
     # wave 60
     CLUSTERS[("Counting & Cardinality", 3)] = CLUSTERS[("Counting & Cardinality", 3)][:-1] + ", and making their own marks, one for each thing, to show how many and read back later."
     CLUSTERS[("Learning to Learn", 4)] = CLUSTERS[("Learning to Learn", 4)][:-1] + ", and choosing who to learn from: the person who saw it or has been right before, not the loudest guess."
+    # wave 61
+    CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to use their hands while they explain: point, group numbers with a V of two fingers, and trace worked examples with a finger, then say in words what their hands showed."

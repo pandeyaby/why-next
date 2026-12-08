@@ -52,3 +52,4 @@ import src_young57  # noqa: F401  (wave 57: young English tall, small and tail l
 import src_young58  # noqa: F401  (wave 58: young PSD small things stay out of mouths, noses and ears)
 import src_young59  # noqa: F401  (wave 59: young Learning to Learn guess, then check how much I will remember)
 import src_young60  # noqa: F401  (wave 60: young Maths marks to show how many, Learning to Learn who knows)
+import src_young61  # noqa: F401  (wave 61: Learning to Learn use your hands to think, gesture and tracing)
