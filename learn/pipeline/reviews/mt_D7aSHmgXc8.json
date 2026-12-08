@@ -1,0 +1,50 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Every instruction was checked against the NHS pages fetched on 6 Dec 2026: 'Cuts and grazes' (reviewed April 2026: wash hands, press with a clean folded cloth, rinse with tap water, pat dry, plaster; 999 or A&E if you cannot stop the bleeding or something such as glass is stuck in the cut, do not take it out or press on it); 'Nosebleed' (sit down and lean forward, pinch just above the nostrils for 10 to 15 minutes, breathe through the mouth; A&E if it lasts longer than 10 to 15 minutes or started after a blow to the head; avoid blowing the nose for 24 hours, so 'for a day'); 'Burns and scalds' (reviewed March 2026: cool running water for 20 minutes; no creams, oils or butter; no plasters; cling film laid over, not wrapped; 999 or A&E for very large or deep burns, burns on the face, electrical or chemical burns). British Red Cross (fetched the same day): cool under cold running water for at least 20 minutes, no ice ('could damage the skin'), butter, cream or adhesive plasters, and always get medical advice for a burned child; so the dial accepts 20 minutes or more and the small-burn card says a grown-up checks it and may call 111. Numeric items were checked at every corner (20 − n for n 1-15, 15 − n for n 2-12, 10 − n for n 1-8, n + 20 for n 0-35)."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "The documented first aid myths each get a trap with its own reply: tipping the head back (prediction 1, the 'Tip head back' card with a dashed line down the throat, Jay's first tip, p1, m8, challenge tag back); lying flat (tag flat, p1 choice); pinching the bony top (pinch scene, m1); letting go to check (tag check, m5); ice, butter, cream and plasters on burns (burn cards each with a reason, Jay's ice tip, tags cold and fine, p3, m4); cooling for a minute or until it stops hurting (prediction 2, dial replies, tags short and pain, m9); a plaster on a bleeding cut (cut order reply, tag plaster, p5); and treating a hit-on-the-head nosebleed or glass in a cut as small (prediction 3, help scene, m6)."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "The lab is built on first aid's own actions: step cards dragged into numbered slots that only accept the next correct step, a side-view head that tips forward (drips fall in front) or back (a dashed line runs down the throat), a front-view nose with a hard top and a soft part to tap, a clock-style timer dial whose hand is dragged to 10-15 or 20 minutes, a burnt hand that only accepts cool running water, and two bins for small versus get help now. Shingle similarity is under 30% against every flagship, including flagemcall, flagkitchen and flagfwork."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "The child acts before being told: putting the plaster first is refused with 'The plaster goes on last, when the cut has stopped bleeding and is clean and dry'; choosing 'Tip head back' shows the blood line down the throat and the reply names the sickness risk; the dial accepts 5 minutes only as 'not long enough' so the child keeps going until the full 20 minutes; butter, ice, cream and a plaster are each refused with their own reason; the help scene mixes a stopped nosebleed with one after a hit on the head so the child must judge the cause, not the injury name."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Three locked predictions, each with a tempting wrong option that the scene then disproves: 'Tip it back to keep the blood in' (the tip-back card is refused and shows the blood going down the throat), 'About 1 minute, until it stops hurting' (the dial only completes at 20 minutes), and 'Pinch it and wait: it is just a nosebleed' for a nosebleed after a hit on the head (sorting it as small is refused). A.reveal reports the prediction against the answer in the done line."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Six challenge questions with twelve wrong options, each tagged with a reply that names the slip: back, short and check in flag_firstaid.js; flat, pain, plaster, rinse, graze, stopped, cold, fine and hour in AIDKIT.SLIP. Canvas slips get specific replies too, for example 'That is the hard, bony top of the nose. Pinching there does not press on the bleeding.'"
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Kid paragraphs use short sentences, everyday words (press, rinse, lean forward, cool running water) and one hurt per paragraph, inside the validate_lessons kid limit; canvas prompts are one line ('How should Mo sit?', 'Drag the dial: how many minutes?'). The adult text names the NHS sources, the steps, the common mistakes and the red flags for 999 or A&E."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Every sentence gives a step, a reason or a red flag; the filler gate passes. Numeric items practise the real timings (minutes left of 20 under the tap, of 10 or 15 of pinching, the stop time on a clock) and their explanations restate why the full time matters."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked on iPhone 13 screenshots in light and dark themes: the canvas is 1.5 times taller than wide on phones, so step slots, cards, heads, the nose, the hand, the dial and the bins stack without overlap; step cards are about 165 by 78 px, bins about 165 by 110 px, the dial about 210 px across with 16 px numbers; every action also has a DOM button; nothing is clipped at 390 px."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every canvas action has a DOM button (each step card, Tip head back and Lean forward, Pinch the hard top and Pinch the soft part, Add 5 minutes and Take off 5 minutes, each burn card, the two bins, Check for each tip), so nothing needs a drag; every action updates the canvas aria-label and c.say with the same sentence; the challenge uses buttons and a polite live region; walk.cjs reports axe WCAG 2.1 AA clean in both themes on desktop and iPhone 13 with no console errors."
+  }
+ },
+ "sources": [
+  "NHS, 'Cuts and grazes', nhs.uk/conditions/cuts-and-grazes (page last reviewed 2 April 2026)",
+  "NHS, 'Nosebleed', nhs.uk/conditions/nosebleed (sit, lean forward, pinch just above the nostrils for 10 to 15 minutes; A&E if longer than 10 to 15 minutes or after a blow to the head)",
+  "NHS, 'Burns and scalds', nhs.uk/conditions/burns-and-scalds (page last reviewed 31 March 2026: cool running water for 20 minutes; no creams, oils, butter or plasters)",
+  "British Red Cross, 'Learn first aid for a baby or child who has a burn', redcross.org.uk (cool under cold running water for at least 20 minutes; no ice, butter, cream or plasters; always seek medical advice for a burned child)"
+ ]
+}

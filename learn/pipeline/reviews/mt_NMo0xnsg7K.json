@@ -1,0 +1,50 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Every number was recomputed: 30 x 40 / 8 = 150; 8/40 = 0.20 = 30/150; the broken-assumption cases give 30 x 40 / 20 = 60, / 4 = 300, / 5 = 240 and / 14 = 85.7 (shown as 86); challenge answers 50 x 60 / 10 = 300, 40 x 4 = 160, 200 x 100 / 25 = 800; parameterised items m*k, 8c (40c/5), 5m (50m/10) and 5c (30c/6) are exact at every corner. The repeat surveys draw without replacement from 150 fish with 30 tagged (a hypergeometric sample with a seeded generator), so their spread is real. Curriculum and method checked against Pearson's Edexcel-AQA and Edexcel-OCR comparison documents (the Petersen capture-recapture method is expected at Higher tier under S1) and the past-paper questions quoted there (Saffron's fish; Albie's 55 rabbits, 40 tagged, estimate 50 impossible). The four assumptions (closed population, no lost marks, full mixing, equal catchability) match standard texts (Seber 1982)."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Each documented slip has a trap and a reply: adding the samples (prediction 'About 70', challenge tag 'add', m1 and p1 distractors); inverting the fraction (tag 'invert', m1 '12', the 800 question's '50'); dividing instead of scaling up (tag 'divide'); confusing R/C with M/N (tag 'frac', m7); the direction of bias from lost tags, unmixed or net-shy and net-happy animals (the four-problem scene refuses the wrong direction with the reason, tags 'dirlost' and 'dirmix', p3, p5, m2, m6, sorter visual); trusting one small sample (prediction 'the small net', the repeat scene, tags 'small' and 'size', m3); R = 0 (tag 'zero', the small-net reply); and an estimate below the number already seen (m4, the Edexcel Albie question)."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "The lab is built on this topic's own mechanism: a lake of 150 fish where the net, dragged or tapped onto the lake, catches the 30 nearest fish, which are tagged, released bunched together and then animated as they mix; a second catch of 40 in which the learner taps the tagged fish to find R; a slider for N that sets the lake's tagged-share bar against the net's (R/C = M/N) before every fish is counted; repeat hypergeometric surveys with 20- and 80-fish nets on a number line; and a four-problem assumption scene. It is under 30% the same as every other flagship (pipeline lab_distinct gate), including the sampling and proportion labs."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "The learner does each stage before the rule is stated: they see the tagged fish bunched where they were released and then mix; they count R themselves; they move N and read 30/N against 0.20 until the shares match, and only then does the done line give N = 30 x 40 / 8 = 150 and the full count confirm it; they run their own surveys and see small-net estimates range 100-300 against big-net 120-200; and they predict each bias direction before the reply explains it through R."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Three predictions, each with a tempting wrong option that the lab disproves: 30 tagged and then 8 of 40 tagged, about 70 or about 150 fish (the shares scene and the full count give 150); which net gives estimates closer together, the small net 'fewer fish to count' or the big net (the surveys show the small net scatters more); and do lost tags make the estimate too small or too big (the problem scene shows R falls to 4 and N rises to 300). A.reveal says whether the learner was right."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Eight challenge questions, every wrong option tagged with a reply naming the slip: adding the catches counts fish handled, some twice; the fraction is upside down; 1 in 4 tagged means the lake is 4 times the tagged fish; lost tags make R too small so N is too big; unmixed fish crowd the net so R is too big; R changes so the estimate changes; one tag more or less changes a small catch a lot; M/N versus R/C; and R = 0 means you cannot divide and should catch more. No reply is a bare 'try again'."
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Learner text uses short sentences and builds the idea from a worked case (30 tagged, 8 of 40) before the formula, and passes the learner kid and adult readability limits in validate_lessons. Terms are introduced with meaning: M, C, R and N are each defined in words where first used. Lab lines are one or two sentences and quote the numbers."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Each kid paragraph adds one step: why mark and recapture, the 1 in 5 reasoning, the formula with a warning against adding, and why it is only an estimate with the two bias directions. The adult text gives the curriculum place, the proportion argument and an exam-style impossibility check, the four assumptions with three named mistakes and a 'be careful' note, and the lab summary. The pipeline filler and duplicate checks pass."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked on iPhone 13 screenshots in light and dark themes before and after Show me at every step: the lake and its fish with the four stage cards, the 5 x 8 second-catch grid with larger orange tags and the R, C and M line split over two lines on phones, the two share bars and the N slider with its scale, both survey rows with the true-150 line, and the problem card, fish grid and Too big / Too small buttons, plus the wrapped four-problem summary. Button rows wrap under the canvas."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Everything the canvas does has a button: Cast the net, Tag the 30 fish, Release them, Wait a few days; Count the next tagged fish; N - 50, N - 10, N + 10, N + 50 and Count every fish; Small net survey (20 fish) and Big net survey (80 fish); Too big and Too small. Drags (net and slider) have button twins. Tags are a square shape as well as orange, and every reply states the numbers in words. Each action updates the canvas aria-label and the live region; the browser gate ran axe (WCAG 2.1 AA) clean in both themes on desktop and iPhone 13."
+  }
+ },
+ "sources": [
+  "Pearson Edexcel, GCSE (9-1) Mathematics: differences with AQA (2023) and with OCR (2023), S1 'infer properties of populations or distributions from a sample': 'At Higher tier, to include the Petersen capture-recapture method', with June and November 2022 Higher Paper 2 questions",
+  "Collins Edexcel GCSE Maths Higher Student Book, Chapter 18 supplement: The Petersen capture-recapture method (P = AB / C) and its assumptions",
+  "Seber, G. A. F. (1982). The Estimation of Animal Abundance and Related Parameters (2nd ed.). Griffin: the Petersen estimate and its assumptions of closure, mark retention, mixing and equal catchability",
+  "Lincoln, F. C. (1930). Calculating waterfowl abundance on the basis of banding returns. USDA Circular 118"
+ ]
+}

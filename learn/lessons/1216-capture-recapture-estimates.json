@@ -1,0 +1,250 @@
+{
+ "topicId": "mt_NMo0xnsg7K",
+ "title": "Capture–recapture estimates",
+ "audience": "learner",
+ "keyIdea": "Capture-recapture estimates a population you cannot count. Catch M animals, mark them and let them go. Later catch C animals and count the R that are marked. If the marked share of the sample matches the marked share of the population, R/C = M/N, so N = M × C ÷ R. With 30 tagged, then 8 tagged in a catch of 40, N = 30 × 40 ÷ 8 = 150. The answer is an estimate, and it is only fair if the population stays the same, marks stay on, and marked animals mix and are as easy to catch as the rest.",
+ "familyTip": "Fill a jar with dried beans. Take out a handful, count it, mark each with a pen and mix them back. Draw a second handful and count the marked ones. Estimate the total with N = M × C ÷ R, then count the jar to check.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Does each problem make the estimate too big or too small? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Estimate too big (R too small)",
+    "Estimate too small (R too big)"
+   ],
+   "items": [
+    [
+     "Tags fall off before the second catch",
+     0
+    ],
+    [
+     "Second catch taken before the tagged fish mix",
+     1
+    ],
+    [
+     "Tagged fish avoid the traps",
+     0
+    ],
+    [
+     "Tagged fish keep coming back to the bait",
+     1
+    ],
+    [
+     "Paint washes off some marked animals",
+     0
+    ],
+    [
+     "Marked animals all stay where they were released",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagcaprec",
+  "caption": "Flagship lab: tag and release fish, count tags in a second catch, match the shares to find N, rerun surveys and break the assumptions.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Nobody can count every fish in a lake. So ecologists catch some, mark them and let them go. Say you tag 30 fish. Later you catch 40, and 8 of them have tags.",
+   "8 out of 40 is 1 in 5. If the tagged fish have mixed in, about 1 in 5 of all the fish in the lake are tagged too. You know 30 are tagged, so 30 is about a fifth of the lake. That gives 30 × 5 = 150 fish.",
+   "As a formula: the share in the catch, R/C, equals the share in the lake, M/N. So N = M × C ÷ R. Here M = 30, C = 40 and R = 8, so N = 1200 ÷ 8 = 150. Do not add the catches. 30 + 40 counts fish you caught, not the lake.",
+   "It is only an estimate. A new catch gives a new R, and a bigger catch is usually more reliable. It also goes wrong if R is pushed up or down. Lost tags make R too small, so N comes out too big. Fish caught before they mix make R too big, so N comes out too small."
+  ],
+  "adult": [
+   "Ages 14 to 16. This is the Petersen (or Lincoln-Petersen) method. Pearson Edexcel GCSE Mathematics (1MA1) expects it at Higher tier under S1: infer properties of a population from a sample, knowing the limits of sampling. Biology uses it as mark-release-recapture for animals that move, where quadrats do not work.",
+   "The method sets two proportions equal. The marked share of the second sample, R/C, estimates the marked share of the population, M/N. Rearranging gives N = MC/R. Exam questions ask for the estimate, the assumptions, and why a claimed answer is impossible. For example, the population cannot be smaller than the number of different animals already seen.",
+   "Assumptions: the population is closed, with no births, deaths or movement between samples; marks are not lost; marked animals mix fully; and every animal is equally likely to be caught. Common mistakes: adding M and C; inverting the fraction; and getting the direction of a bias wrong. Be careful: anything that lowers R raises the estimate. With R = 0 there is no estimate.",
+   "In the lab you cast a net, tag 30 fish, release them and let them mix. You count the tags in a catch of 40, drag N until the shares match, then count every fish. You rerun surveys with a small and a big net, and judge four broken assumptions."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "In capture-recapture, M fish are tagged first. Later C fish are caught and R of them are tagged. Which formula estimates the population N?",
+   "choices": [
+    "N = M × C ÷ R",
+    "N = M + C",
+    "N = M × R ÷ C"
+   ],
+   "answer": 0,
+   "hint": "Set the tagged share of the catch equal to the tagged share of the lake: R/C = M/N.",
+   "explain": "N = M × C ÷ R. From R/C = M/N, multiply both sides by N and by C/R. Adding counts fish caught, not the lake."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "{m} fish are tagged and released. In a second catch, 1 in {k} fish has a tag. Estimate the population.",
+   "answer": "m*k",
+   "params": {
+    "m": [
+     20,
+     60
+    ],
+    "k": [
+     3,
+     8
+    ]
+   },
+   "hint": "The tagged fish are 1 in {k} of the lake too, so the lake is {k} times the tagged fish.",
+   "explain": "{=m*k}. If 1 in {k} is tagged, the {m} tagged fish are 1/{k} of the lake, so N = {m} × {k} = {=m*k}."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "Some of the tags fall off between the two catches. How does this affect the estimate?",
+   "choices": [
+    "It makes it too big",
+    "It makes it too small",
+    "It has no effect"
+   ],
+   "answer": 0,
+   "hint": "Lost tags change R. What happens to M × C ÷ R when R is smaller?",
+   "explain": "Too big. Tagged fish that lost their tags look untagged, so R is too small, and dividing by a smaller R gives a bigger N."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "40 fish are tagged. Later a catch of {c} fish contains 5 tagged fish. Estimate the population.",
+   "answer": "8*c",
+   "params": {
+    "c": [
+     20,
+     60
+    ]
+   },
+   "hint": "Use N = M × C ÷ R with M = 40, C = {c} and R = 5.",
+   "explain": "{=8*c}. N = 40 × {c} ÷ 5 = 8 × {c} = {=8*c}."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Why should you wait before taking the second catch?",
+   "choices": [
+    "So the tagged animals mix with the rest",
+    "So more animals are born",
+    "So the tags come off"
+   ],
+   "answer": 0,
+   "hint": "The method assumes the tagged share is the same everywhere.",
+   "explain": "So the tagged animals mix with the rest. If you catch again where you released them, the net holds too many tagged animals, R is too big and N is too small."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "50 fish are tagged. Later 60 are caught and 10 of them are tagged. Estimate the population.",
+    "choices": [
+     "300",
+     "110",
+     "12"
+    ],
+    "answer": 0,
+    "hint": "Use N = M × C ÷ R with M = 50, C = 60 and R = 10.",
+    "explain": "300. N = 50 × 60 ÷ 10 = 300. 110 adds the catches, and 12 turns the fraction upside down."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "The second catch is taken straight away, where the tagged fish were let go. The estimate will be…",
+    "choices": [
+     "too small",
+     "too big",
+     "unchanged"
+    ],
+    "answer": 0,
+    "hint": "Will the net hold more or fewer tagged fish than a fair sample?",
+    "explain": "Too small. The unmixed tagged fish crowd the net, so R is too big, and dividing by a bigger R gives a smaller N."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Which change usually makes the estimate more reliable?",
+    "choices": [
+     "A bigger second catch",
+     "A smaller second catch",
+     "Catching in one corner only"
+    ],
+    "answer": 0,
+    "hint": "Think about how much one extra tag changes R/C in a small catch.",
+    "explain": "A bigger second catch. In a small catch, one tag more or less changes the answer a lot, so estimates scatter more."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Albie catches 55 rabbits in one day and 40 of them have tags. He estimates there are 50 rabbits in the wood. Why can this not be right?",
+    "choices": [
+     "He has just seen 55 different rabbits, so there are at least 55",
+     "50 is smaller than 40",
+     "Rabbits cannot be tagged"
+    ],
+    "answer": 0,
+    "hint": "Could a wood hold fewer rabbits than were caught there in one day?",
+    "explain": "He has just caught 55 different rabbits, so the population is at least 55. An estimate below the number already seen is impossible."
+   },
+   {
+    "type": "numeric",
+    "id": "m5",
+    "prompt": "{m} birds are ringed and released. Later 50 birds are caught and 10 of them have rings. Estimate the population.",
+    "answer": "5*m",
+    "params": {
+     "m": [
+      20,
+      90
+     ]
+    },
+    "hint": "10 out of 50 is 1 in 5, so the ringed birds are a fifth of the population.",
+    "explain": "{=5*m}. N = {m} × 50 ÷ 10 = {m} × 5 = {=5*m}."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Tagged fish learn to avoid the net. How does this affect the estimate?",
+    "choices": [
+     "Too big",
+     "Too small",
+     "No effect"
+    ],
+    "answer": 0,
+    "hint": "Net-shy fish change R. Up or down?",
+    "explain": "Too big. Tagged fish are caught less often than untagged ones, so R is too small and N = M × C ÷ R is too big."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "In R/C = M/N, what does M/N stand for?",
+    "choices": [
+     "The tagged share of the whole population",
+     "The tagged share of the second catch",
+     "The share of fish caught twice"
+    ],
+    "answer": 0,
+    "hint": "M is the number tagged; N is everyone.",
+    "explain": "The tagged share of the whole population. R/C is the tagged share of the second catch, which estimates it."
+   },
+   {
+    "type": "numeric",
+    "id": "m8",
+    "prompt": "30 fish are tagged. Later {c} fish are caught and 6 of them are tagged. Estimate the population.",
+    "answer": "5*c",
+    "params": {
+     "c": [
+      30,
+      90
+     ]
+    },
+    "hint": "N = M × C ÷ R = 30 × {c} ÷ 6.",
+    "explain": "{=5*c}. N = 30 × {c} ÷ 6 = 5 × {c} = {=5*c}."
+   }
+  ]
+ }
+}

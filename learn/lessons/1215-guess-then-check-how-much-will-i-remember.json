@@ -1,0 +1,250 @@
+{
+ "topicId": "mt_SUHHQT5W8G",
+ "title": "Guess, then check: how much will I remember?",
+ "audience": "family",
+ "keyIdea": "Before you learn some things, guess how many you will remember. Then check by testing yourself: cover them and try. Looking at them again only makes them feel easy. Most people guess too many, and young children guess even more, so feeling sure is not the same as knowing. After the test, practise the ones you got wrong, not the ones you know. Then use your score to make your next guess closer.",
+ "familyTip": "Put 6 small toys on a tray. Before your child looks, ask: how many will you remember? Look for 20 seconds, cover the tray, and let them name the toys. Compare the guess with the score, then ask: what will you guess next time?",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Does each one show if you know your words, or only make them feel known? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Shows if I know it",
+    "Only feels like I know it"
+   ],
+   "items": [
+    [
+     "Cover the word and spell it",
+     0
+    ],
+    [
+     "Read the list again",
+     1
+    ],
+    [
+     "Ask a grown-up to test me",
+     0
+    ],
+    [
+     "Stare at the word for longer",
+     1
+    ],
+    [
+     "Draw the picture from memory",
+     0
+    ],
+    [
+     "Say I am sure I know it",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagmemguess",
+  "caption": "Flagship lab: guess how many pictures you will remember, then try; sort ways to check; find sure-but-wrong words; fill a practise basket.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Here are 6 pictures. How many will you remember when they are hidden? Make a guess first. Then hide them and try. Was your guess right?",
+   "Most people guess too many. Children often say they will remember them all, but they remember fewer. That is fine. It is why we check.",
+   "How do you check? Cover it and try. Say it, write it or draw it with no help. Reading it again does not check. It just makes it feel easy.",
+   "Feeling sure is not the same as knowing. Mia was sure she could spell said, but she wrote sed. So practise the ones you got wrong. Next time, use your last score to make a closer guess."
+  ],
+  "adult": [
+   "Ages 5 to 7. Guessing how much you will remember, then checking, is a first step in metamemory: knowing how your own memory works. Researchers call the guess a prediction or judgement of learning. The check is self-testing, also called retrieval practice. Children use both later to decide what to study.",
+   "Young children are very overconfident about memory. Flavell, Friedrichs and Hoyt (1970) showed children a growing row of pictures and asked if they could still remember them all. Over half of the children aged about 4 to 6 said yes to all 10, against fewer than a quarter of those aged 7 to 10. Lipko, Dunlosky and Merriman (2009) found that preschoolers guessed about 8 of 10 pictures and recalled about 4, and stayed too sure across trials. Prompts and feedback help.",
+   "Common mistakes: taking a feeling of being sure as proof; checking by looking again, which makes words feel familiar but tests nothing; practising the easy ones because it feels good; and making the same big guess after a low score. Be careful to praise the honest check, not the score, so a child is happy to find a gap.",
+   "In the lab your child guesses how many of 6 pictures they will put back in order, then hides them and tries. They sort ways of checking, find Mia's sure-but-wrong words, drag Sam's missed pictures into a practise basket, and use Ben's last score to guess closer."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "You guess how much you will remember of 6 pictures. How do you check your guess?",
+   "choices": [
+    "Hide the pictures and try to remember them",
+    "Look at them again until they feel easy",
+    "Say you will remember them all"
+   ],
+   "answer": 0,
+   "hint": "A check means trying with no help, then comparing with your guess.",
+   "explain": "Hide the pictures and try to remember them. Then compare your score with your guess. Looking again only makes them feel easy."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "Leo guessed he would remember {g} pictures. He remembered 3. How many more did he guess than he got?",
+   "answer": "g-3",
+   "params": {
+    "g": [
+     4,
+     8
+    ]
+   },
+   "hint": "Take the number he got away from the number he guessed.",
+   "explain": "{=g-3}. He guessed {g} and got 3, so his guess was {=g-3} too big. Most people guess too many."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "Which way shows if you really know your spellings?",
+   "choices": [
+    "Cover them and try to write them",
+    "Read them again",
+    "Feel if you are sure"
+   ],
+   "answer": 0,
+   "hint": "Which one makes you remember with no help?",
+   "explain": "Cover them and try to write them. Reading them again makes them feel easy, but it does not test you."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "Sam tested himself on 6 pictures. He got {r} right. How many should he practise?",
+   "answer": "6-r",
+   "params": {
+    "r": [
+     1,
+     5
+    ]
+   },
+   "hint": "He practises the ones he got wrong.",
+   "explain": "{=6-r}. He got {r} of 6 right, so {=6-r} were wrong. Those are the ones to practise."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Mia was sure she could spell they. She wrote thay. What does this show?",
+   "choices": [
+    "Feeling sure is not the same as knowing",
+    "She knew it really",
+    "Tests do not matter"
+   ],
+   "answer": 0,
+   "hint": "Did feeling sure make her right?",
+   "explain": "Feeling sure is not the same as knowing. Only the test showed that she needs to practise they."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Most children guess they will remember...",
+    "choices": [
+     "more than they really do",
+     "fewer than they really do",
+     "exactly the right number"
+    ],
+    "answer": 0,
+    "hint": "Think of the children who said they would remember all 10 pictures.",
+    "explain": "More than they really do. Young children often guess they will remember everything, so checking matters."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "After a test, which words should you practise?",
+    "choices": [
+     "The ones you got wrong",
+     "The ones you got right",
+     "All of them the same"
+    ],
+    "answer": 0,
+    "hint": "Which ones do you still need to learn?",
+    "explain": "The ones you got wrong. The ones you got right are fine for now, so spend your time on the misses."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Ben guessed 8 and remembered 4. What is a good guess for next time?",
+    "choices": [
+     "About 4 or 5",
+     "8 again",
+     "10"
+    ],
+    "answer": 0,
+    "hint": "Use his last score to guess.",
+    "explain": "About 4 or 5. He got 4 last time, so a guess near 4 is closer than 8."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Sam looked at 6 pictures for a long time. Will he remember them all?",
+    "choices": [
+     "He can only tell by trying",
+     "Yes: he looked for a long time",
+     "Yes: he feels sure"
+    ],
+    "answer": 0,
+    "hint": "Looking and feeling sure are not checks.",
+    "explain": "He can only tell by trying. Cover the pictures and name them to find out."
+   },
+   {
+    "type": "numeric",
+    "id": "m5",
+    "prompt": "Ava guessed {g} words. She got {s} words right. How many too many did she guess?",
+    "answer": "g-s",
+    "params": {
+     "g": [
+      6,
+      10
+     ],
+     "s": [
+      2,
+      5
+     ]
+    },
+    "hint": "Take the score away from the guess.",
+    "explain": "{=g-s}. She guessed {g} and got {s}, so her guess was {=g-s} too big."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Why test yourself before a quiz?",
+    "choices": [
+     "To find what you still need to practise",
+     "To feel good",
+     "Tests are only for teachers"
+    ],
+    "answer": 0,
+    "hint": "What does a test show you?",
+    "explain": "To find what you still need to practise. A test you give yourself is for you."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Which one is a real check?",
+    "choices": [
+     "Ask a grown-up to test me",
+     "Read the list again",
+     "Stare at the word"
+    ],
+    "answer": 0,
+    "hint": "In a real check you have to remember with no help.",
+    "explain": "Ask a grown-up to test me. Reading and staring only make the words feel known."
+   },
+   {
+    "type": "numeric",
+    "id": "m8",
+    "prompt": "Ben has {n} picture cards. He got 2 wrong in his test. How many did he get right?",
+    "answer": "n-2",
+    "params": {
+     "n": [
+      4,
+      9
+     ]
+    },
+    "hint": "Take the wrong ones away from all the cards.",
+    "explain": "{=n-2}. He has {n} cards and got 2 wrong, so {=n-2} were right. He practises the 2 he missed."
+   }
+  ]
+ }
+}

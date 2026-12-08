@@ -1,0 +1,52 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Each claim was checked against its source: Roediger 1980 compared four mnemonics and found the method of loci and the pegword method gave the best ordered recall; Qureshi et al. 2014 report higher assessment scores for students taught loci; Dresler et al. 2017 trained adults for 40 days (about six weeks) and 72-word recall rose from about 26 to about 62; Bower 1970 explains loci through interacting images tied to known cues; Maguire et al. 2003 found nearly all superior memorisers used the method. The lesson stresses that the picture must touch the place (interaction, the robust factor per Wollen, Weber and Lowry 1972) and calls bizarreness a help rather than a guarantee; 'about' is used for every number, and the scope is limited to lists in order."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Each documented slip has a trap and its own reply: a route known poorly (route scene museum card, prediction 1, p1, tag 'new'); changing the order of stops (walking out of order, m6, tag 'change'); two things at one stop (placing scene 'One thing per place' reply, m1, tag 'crowd'); things out of list order (placing reply naming thing and stop numbers, m7); a plain picture or a strange one away from the place (picture scene 'plain' and 'apart' replies, prediction 2, p3, m5); guessing or giving up when stuck (recall decoy cheese, m2, tags 'guess' and 'stop'); thinking it only runs forwards (prediction 3, m3, tag 'fwd'); and using it for understanding (jobs scene, p5, m8, tag 'why')."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "The lab is built on the route itself: a floor plan with five numbered stops joined by a dashed path that must be walked in order, shopping items dropped onto stops with the one-per-stop and list-order rules enforced, picture choices drawn onto the stop, and a walker dot that moves forwards and then backwards while the hidden items reappear at their stops. It could not be relabelled for another topic; lab_distinct passes under 30% against every flagship, including flagmnem, flagmindpic, flagchunk and flagrecall."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "The learner does the method before reading about it: choosing the museum gets the reason it fails; placing bread at the front door is refused because the eggs are already there; a plain or floating picture is rejected with the reason; recall happens with the list hidden, stop by stop, and then the same stops give the list backwards; the jobs sort separates lists from ideas that need understanding. Each done line states the rule, e.g. 'The walk gives the list back in order, and backwards too.'"
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Three locked predictions, each with a tempting wrong option the scene disproves: 'A new, exciting place' for the best route (the museum card is rejected), 'A neat, normal picture' for the picture that sticks (plain pictures are rejected at each stop), and 'No, only from the start' for saying the list backwards (the walker then recalls all five from the fridge back to the door). The done line reports the prediction against the answer through A.reveal."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Eight challenge questions; every wrong option has a tag with its own coach line naming the slip: new, change, crowd, plain, apart, guess, stop, fwd, write, why, skill, skip, instant and born (fourteen distinct replies; five written in flag_memwalk.js, the rest in MWKIT.SLIP). Canvas mistakes name the exact stop, e.g. 'The bread wait at the stairs. You are at the front door: look around it.'"
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Kid paragraphs use short sentences and concrete words (route, stop, front door, eggs, picture, backwards) and pass validate_lessons within the kid limit; the term method of loci appears only in the key idea and adult text. Canvas prompts are one line each ('The list is hidden. What is waiting at the front door?'), and picture options are single concrete scenes."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Every sentence gives a rule, an example or a reason; the filler gate passes; there is no throat-clearing. Numeric items count stops and things (one per stop, stops still needed, the stop number for thing k) so the arithmetic restates the method rather than standing alone."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked on iPhone 13 screenshots in light and dark themes: the canvas is 1.7 times taller than wide on phones, so the five-stop plan, tray and labels fit; stop cards are about 81 px, tray tokens about 55 by 80 px, job cards about 150 by 100 px; dark-theme stop numbers and the Forwards label were lightened to #93c5fd after a screenshot check; the Needs understanding bin wraps to two lines; every DOM button measured 48 px tall or more and nothing is clipped at 390 px."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every canvas action has a DOM button (both routes, walk to each stop, put the next thing at each free stop, each picture choice, each recall choice, memory walk or needs understanding for the current card), so nothing needs a drag; every action updates the canvas aria-label and c.say with the same message; the challenge uses buttons and a polite live region; walk.cjs reports axe WCAG 2.1 AA clean in both themes on desktop and iPhone 13 with no console errors."
+  }
+ },
+ "sources": [
+  "Roediger, H. L. (1980). The effectiveness of four mnemonics in ordering recall. Journal of Experimental Psychology: Human Learning and Memory 6(5), 558-567",
+  "Bower, G. H. (1970). Analysis of a mnemonic device. American Scientist 58, 496-510",
+  "Qureshi, A., Rizvi, F., Syed, A., Shahid, A. and Manzoor, H. (2014). The method of loci as a mnemonic device to facilitate learning in endocrinology. Advances in Physiology Education 38(2), 140-144",
+  "Dresler, M. et al. (2017). Mnemonic training reshapes brain networks to support superior memory. Neuron 93(5), 1227-1235",
+  "Maguire, E. A., Valentine, E. R., Wilding, J. M. and Kapur, N. (2003). Routes to remembering: the brains behind superior memory. Nature Neuroscience 6, 90-95",
+  "Wollen, K. A., Weber, A. and Lowry, D. H. (1972). Bizarreness versus interaction of mental images as determinants of learning. Cognitive Psychology 3, 518-523"
+ ]
+}

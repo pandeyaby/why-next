@@ -1,0 +1,167 @@
+{
+ "topicId": "mt_ghpb-z4kBG",
+ "title": "Combining and composing functions",
+ "audience": "learner",
+ "keyIdea": "You can build a new function from two others. Combine them with + − × (profit P(n) = R(n) − C(n)), or compose them: f(g(x)) means do g first, then put its whole output into f. With f(x) = x² and g(x) = x + 3, f(g(x)) = (x + 3)² but g(f(x)) = x² + 3, so the order usually matters. To find f(g(x)) as one rule, replace every x in f with g(x) in brackets.",
+ "familyTip": "Make two 'machines' with your teen: one adds 3, one squares. Feed a number through both orders and compare the outputs. Then ask: 'A shop's revenue is 5n and its cost is 2n + 30. Which function gives the profit, and how many sales break even?'",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "With f(x) = x² and g(x) = x + 3: which belong to f(g(x)) and which to g(f(x))? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": ["f(g(x))", "g(f(x))"],
+   "items": [
+    ["(x + 3)²", 0],
+    ["x² + 3", 1],
+    ["Add 3, then square", 0],
+    ["Square, then add 3", 1],
+    ["Gives 25 when x = 2", 0],
+    ["Gives 7 when x = 2", 1]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagfog",
+  "caption": "Flagship lab: chain function machines to make f(g(2)), compare both orders, write f(g(x)) as one rule, find break-even profit, and split a composite.",
+  "opts": {"step": 0}
+ },
+ "explain": {
+  "kid": [
+   "Think of a function as a machine. Let g add 3 and let f square. f(g(2)) means: put 2 into g, which gives 5. Then put 5 into f, which gives 25. The inside function acts first.",
+   "Swap the order and you get g(f(2)). Now f squares 2 to get 4, and g adds 3 to give 7. So f(g(x)) and g(f(x)) are usually different. For these two they match at only one input, x = −1.",
+   "To write f(g(x)) as one rule, take the rule for f and put all of g(x) where the x was, in brackets. f(x) = x², so f(g(x)) = (x + 3)². Without brackets you would get x + 3², which is x + 9.",
+   "You can also join functions with + − or ×. If a café earns R(n) = 5n and spends C(n) = 2n + 30, the profit is P(n) = 5n − (2n + 30) = 3n − 30. It breaks even when P(n) = 0, at n = 10."
+  ],
+  "adult": [
+   "This is CCSS HSF-BF.A.1b (combine standard function types using arithmetic operations) and HSF-BF.A.1c (compose functions), and composite functions in GCSE Mathematics (DfE subject content A7, Higher tier; AQA 8300 and Edexcel 1MA1). Key terms: composite function, inner and outer function, (f + g)(x), (f − g)(x), (fg)(x), f(g(x)), also written fg(x) or (f ∘ g)(x).",
+   "For (f − g)(x) = f(x) − g(x) the whole of g is subtracted, so R(n) − C(n) = 5n − 2n − 30. For f(g(x)) the output of g becomes the input of f, so g's outputs must lie in f's domain. Composition is not commutative: (x + 3)² = x² + 3 only when 6x + 9 = 3, that is x = −1.",
+   "To decompose h(x) = (2x − 1)², ask what is done to x first: double and subtract 1 (inner g), then square (outer f). Swapping them builds 2x² − 1, a different function.",
+   "Common mistakes: applying the outer function first because it is written first; dropping the brackets when substituting, giving x + 3² instead of (x + 3)²; reading fg(x) as f(x) × g(x); and forgetting to subtract every term of C(n) when forming a profit function."
+  ]
+ },
+ "practice": [
+  {
+   "type": "numeric",
+   "id": "p1",
+   "prompt": "Composite function machines: f(x) = x² and g(x) = x + 3. Find f(g({a})).",
+   "answer": "(a+3)**2",
+   "params": {"a": [1, 6]},
+   "hint": "Inside first: g({a}) = {a} + 3. Then square that result.",
+   "explain": "g({a}) = {=a+3}, and f({=a+3}) = {=a+3}² = {=(a+3)**2}. The inside function g acts first."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "f(x) = x² and g(x) = x + 3. Find g(f({a})).",
+   "answer": "a*a+3",
+   "params": {"a": [1, 6]},
+   "hint": "Now f is inside: square {a} first, then add 3.",
+   "explain": "f({a}) = {=a*a}, and g({=a*a}) = {=a*a} + 3 = {=a*a+3}. Compare f(g({a})) = {=(a+3)**2}: the order changes the answer."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "f(x) = x² and g(x) = x + 3. Which expression is f(g(x))?",
+   "choices": ["(x + 3)²", "x² + 3", "x + 9"],
+   "answer": 0,
+   "hint": "Put the whole of g(x) into f, in brackets.",
+   "explain": "(x + 3)². x² + 3 is g(f(x)), and x + 9 comes from dropping the brackets (x + 3²)."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "Revenue R(n) = {r}n and cost C(n) = 2n + {k}. Find the profit P(n) = R(n) − C(n) when n = 20.",
+   "answer": "r*20-(2*20+k)",
+   "params": {"r": [4, 9], "k": [10, 40]},
+   "hint": "Work out R(20) and C(20), then subtract all of C(20).",
+   "explain": "R(20) = {=r*20} and C(20) = 40 + {k} = {=40+k}, so P(20) = {=r*20} − {=40+k} = {=r*20-(2*20+k)}."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "h(x) = (2x − 1)² is written as f(g(x)). Which pair is right?",
+   "choices": ["g(x) = 2x − 1 and f(x) = x²", "g(x) = x² and f(x) = 2x − 1", "g(x) = 2x and f(x) = x² − 1"],
+   "answer": 0,
+   "hint": "Which happens to x first: the doubling and subtracting, or the squaring?",
+   "explain": "x is doubled and 1 subtracted first (inner g), then the result is squared (outer f). The reverse builds 2x² − 1."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "numeric",
+    "id": "m1",
+    "prompt": "f(x) = 2x and g(x) = x − {b}. Find f(g(10)).",
+    "answer": "2*(10-b)",
+    "params": {"b": [1, 7]},
+    "hint": "g(10) = 10 − {b} first, then double it.",
+    "explain": "g(10) = {=10-b}, so f(g(10)) = 2 × {=10-b} = {=2*(10-b)}."
+   },
+   {
+    "type": "numeric",
+    "id": "m2",
+    "prompt": "f(x) = 2x and g(x) = x − {b}. Find g(f(10)).",
+    "answer": "20-b",
+    "params": {"b": [1, 7]},
+    "hint": "f is inside now: double 10 first, then subtract {b}.",
+    "explain": "f(10) = 20, so g(f(10)) = 20 − {b} = {=20-b}. Not the same as f(g(10)) = {=2*(10-b)}."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "In f(g(x)), which function acts on x first?",
+    "choices": ["g, the inner function", "f, because it is written first", "Both at the same time"],
+    "answer": 0,
+    "hint": "Work from the inside of the brackets outwards.",
+    "explain": "g acts first. Its whole output then becomes the input of f."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "f(x) = 3x and g(x) = x + 2. Which is f(g(x))?",
+    "choices": ["3x + 6", "3x + 2", "3x² + 2"],
+    "answer": 0,
+    "hint": "f triples whatever goes in, and what goes in is x + 2.",
+    "explain": "f(x + 2) = 3(x + 2) = 3x + 6. 3x + 2 is g(f(x)): triple first, then add 2."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "R(n) = 6n and C(n) = 2n + 20. Which is the profit function P(n) = R(n) − C(n)?",
+    "choices": ["4n − 20", "4n + 20", "8n + 20"],
+    "answer": 0,
+    "hint": "Subtract every term of C(n): 6n − (2n + 20).",
+    "explain": "6n − 2n − 20 = 4n − 20. The minus sign applies to the 20 as well."
+   },
+   {
+    "type": "numeric",
+    "id": "m6",
+    "prompt": "P(n) = {p}n − {q} is a profit function. Find P(n) when n = 10.",
+    "answer": "p*10-q",
+    "params": {"p": [2, 9], "q": [5, 30]},
+    "hint": "Substitute n = 10: {p} × 10, then subtract {q}.",
+    "explain": "P(10) = {p} × 10 − {q} = {=p*10-q}."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "f(x) = x² and g(x) = x + 3. For which input is f(g(x)) = g(f(x))?",
+    "choices": ["x = −1", "Every x", "No x at all"],
+    "answer": 0,
+    "hint": "Solve (x + 3)² = x² + 3. Expand the left side first.",
+    "explain": "x² + 6x + 9 = x² + 3 gives 6x = −6, so x = −1. Both give 4 there, and differ everywhere else."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "h(x) = √(x + 5) is written as f(g(x)). Which is the inner function g?",
+    "choices": ["g(x) = x + 5", "g(x) = √x", "g(x) = x"],
+    "answer": 0,
+    "hint": "What is done to x before the square root?",
+    "explain": "5 is added first, so g(x) = x + 5 is inner, and f(x) = √x is outer."
+   }
+  ]
+ }
+}

@@ -1,0 +1,264 @@
+{
+ "topicId": "mt_fbWOtWVDTn",
+ "title": "The equation of a circle",
+ "audience": "learner",
+ "keyIdea": "A circle is every point at distance r from its centre (a, b). For any point (x, y) on it, the across distance x − a and the up distance y − b make a right-angled triangle with hypotenuse r, so Pythagoras gives (x − a)² + (y − b)² = r². To read an equation, flip the signs in the brackets for the centre and take the square root of the right side for the radius. If the brackets are multiplied out, complete the square for x and for y first. A point is inside, on or outside when the left side is less than, equal to or more than r².",
+ "familyTip": "Give your teenager x² + y² − 6x + 4y − 3 = 0 and ask for the centre and radius. Then ask them to explain where the equation of a circle comes from, using a sketch and Pythagoras. If they can do both, they own the topic.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Inside, on or outside the circle x² + y² = 25? Work out x² + y² for each point and drag it into a box.",
+  "opts": {
+   "bins": [
+    "Inside: less than 25",
+    "On: exactly 25",
+    "Outside: more than 25"
+   ],
+   "items": [
+    [
+     "(3, 4)",
+     1
+    ],
+    [
+     "(1, 2)",
+     0
+    ],
+    [
+     "(4, 4)",
+     2
+    ],
+    [
+     "(0, −5)",
+     1
+    ],
+    [
+     "(−2, −3)",
+     0
+    ],
+    [
+     "(5, 1)",
+     2
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagcircleq",
+  "caption": "Flagship lab: drag a point round a circle to see Pythagoras build its equation, match and write equations, complete the square, and test points.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "A circle is all the points that are the same distance from one point, the centre. That distance is the radius, r. Take a circle with centre (a, b). Pick a point (x, y) on it. Go across from the centre by x − a, then up by y − b. Those two sides and the radius make a right-angled triangle. Pythagoras says (x − a)² + (y − b)² = r². That is the equation of the circle.",
+   "To read an equation, flip the signs. (x − 3)² + (y + 1)² = 16 has centre (3, −1), because each bracket is zero there. The right side is r², so r = √16 = 4, not 16.",
+   "Some equations come with the brackets multiplied out, like x² + y² + 6x − 4y − 3 = 0. Complete the square. Halve the 6 to get (x + 3)², then take away the 9 it adds. Halve the −4 to get (y − 2)², then take away 4. Move the numbers over: (x + 3)² + (y − 2)² = 16. The centre is (−3, 2) and r = 4.",
+   "To test a point, put it into the left side. If you get less than r², it is inside. Equal means on the circle. More means outside."
+  ],
+  "adult": [
+   "Ages 15 to 17. The circle x² + y² = r² is in GCSE Mathematics (higher tier), and the general form (x − a)² + (y − b)² = r² is in A level Mathematics, where students also find the centre and radius by completing the square. It matches Common Core HSG-GPE.A.1: derive the equation of a circle from the Pythagorean theorem and complete the square to find the centre and radius.",
+   "The equation is the distance formula with the distance fixed at r. This is why the brackets hold x − a and y − b: they are the horizontal and vertical gaps from the centre. When the equation is given in the form x² + y² + 2fx + 2gy + c = 0, completing the square gives the centre (−f, −g) and r² = f² + g² − c. If that value is zero or negative, there is no circle.",
+   "Common mistakes: reading the centre with the wrong signs, so (x − 3) gives −3; giving r² as the radius; halving wrongly or forgetting to take away the square when completing the square; adding the across and up distances instead of using Pythagoras; and testing a point by comparing each coordinate with r instead of comparing the sum of squares with r².",
+   "In the lab, your teenager drags a point round a circle centred at (1, 0) and finds four whole-number points where the squares add to 25. They then move and resize a circle to fit an equation, build an equation from a drawing, complete the square step by step with an area picture, and drag a point inside, onto and outside a circle."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "The equation of a circle: what are the centre and radius of (x − 3)² + (y + 1)² = 16?",
+   "choices": [
+    "Centre (3, −1), radius 4",
+    "Centre (−3, 1), radius 4",
+    "Centre (3, −1), radius 16"
+   ],
+   "answer": 0,
+   "hint": "Each bracket is zero at the centre. The right side is r², not r.",
+   "explain": "x − 3 = 0 when x = 3 and y + 1 = 0 when y = −1, so the centre is (3, −1). r² = 16, so r = 4."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "A circle has centre (0, 0) and radius {r}. Its equation is x² + y² = k. What is k?",
+   "answer": "r*r",
+   "params": {
+    "r": [
+     2,
+     9
+    ]
+   },
+   "hint": "The right side of the equation is the radius squared.",
+   "explain": "k = r² = {r}² = {=r*r}, so the equation is x² + y² = {=r*r}."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "A point on a circle is {a} across and {b} up from the centre. What is r²?",
+   "answer": "a*a+b*b",
+   "params": {
+    "a": [
+     1,
+     6
+    ],
+    "b": [
+     1,
+     6
+    ]
+   },
+   "hint": "The across and up distances are the two short sides of a right-angled triangle. The radius is the long side.",
+   "explain": "By Pythagoras r² = {a}² + {b}² = {=a*a} + {=b*b} = {=a*a+b*b}. Adding {a} + {b} would not give the distance."
+  },
+  {
+   "type": "mc",
+   "id": "p4",
+   "prompt": "Complete the square: x² + 10x = ?",
+   "choices": [
+    "(x + 5)² − 25",
+    "(x + 10)² − 100",
+    "(x + 5)²"
+   ],
+   "answer": 0,
+   "hint": "Halve the coefficient of x. Then take away the square of that half.",
+   "explain": "(x + 5)² = x² + 10x + 25, which is 25 too many, so x² + 10x = (x + 5)² − 25."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Find the centre and radius of x² + y² − 6x + 4y − 3 = 0.",
+   "choices": [
+    "Centre (3, −2), radius 4",
+    "Centre (−3, 2), radius 4",
+    "Centre (3, −2), radius √3"
+   ],
+   "answer": 0,
+   "hint": "Complete the square for x and for y, then move every number to the right side.",
+   "explain": "(x − 3)² − 9 + (y + 2)² − 4 − 3 = 0, so (x − 3)² + (y + 2)² = 16. The centre is (3, −2) and r = 4."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Which is the equation of the circle with centre (2, −5) and radius 6?",
+    "choices": [
+     "(x − 2)² + (y + 5)² = 36",
+     "(x + 2)² + (y − 5)² = 36",
+     "(x − 2)² + (y + 5)² = 6"
+    ],
+    "answer": 0,
+    "hint": "Each bracket must be zero at the centre, and the right side is r².",
+    "explain": "(x − 2)² + (y + 5)² = 36. The brackets are zero at x = 2 and y = −5, and 6² = 36."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "What is the centre of the circle (x + 4)² + y² = 9?",
+    "choices": [
+     "(−4, 0)",
+     "(4, 0)",
+     "(0, −4)"
+    ],
+    "answer": 0,
+    "hint": "Where is x + 4 zero? There is no y bracket, so what is b?",
+    "explain": "x + 4 = 0 when x = −4, and y² is (y − 0)², so the centre is (−4, 0). The radius is 3."
+   },
+   {
+    "type": "numeric",
+    "id": "m3",
+    "prompt": "A circle has centre (1, 2) and passes through the point ({a}, 2). What is its radius?",
+    "answer": "a-1",
+    "params": {
+     "a": [
+      3,
+      9
+     ]
+    },
+    "hint": "The point is level with the centre. How far across is it?",
+    "explain": "The point is {a} − 1 = {=a-1} across and 0 up from the centre, so r = {=a-1}."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Find the centre and radius of x² + y² + 8x − 2y + 8 = 0.",
+    "choices": [
+     "Centre (−4, 1), radius 3",
+     "Centre (4, −1), radius 3",
+     "Centre (−4, 1), radius 9"
+    ],
+    "answer": 0,
+    "hint": "x² + 8x = (x + 4)² − 16 and y² − 2y = (y − 1)² − 1.",
+    "explain": "(x + 4)² − 16 + (y − 1)² − 1 + 8 = 0, so (x + 4)² + (y − 1)² = 9. The centre is (−4, 1) and r = 3."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Why does the circle with centre (a, b) and radius r have the equation (x − a)² + (y − b)² = r²?",
+    "choices": [
+     "Pythagoras: the across and up gaps to any point on it make a right-angled triangle with long side r",
+     "Because x and y are squared on every curve",
+     "Because the area of a circle is πr²"
+    ],
+    "answer": 0,
+    "hint": "Draw the centre, a point on the circle and the across and up gaps between them.",
+    "explain": "The gaps x − a and y − b are the short sides of a right-angled triangle and the radius is the long side, so Pythagoras gives the equation."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Is the point (−1, 7) on the circle (x − 2)² + (y − 3)² = 25?",
+    "choices": [
+     "Yes, because 9 + 16 = 25",
+     "No, because −1 is less than 2",
+     "No, because 7 is more than 5"
+    ],
+    "answer": 0,
+    "hint": "Put x = −1 and y = 7 into the left side.",
+    "explain": "(−1 − 2)² + (7 − 3)² = 9 + 16 = 25, which equals r², so the point is on the circle."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "What is the graph of x² + y² − 4x + 10 = 0?",
+    "choices": [
+     "No points at all: r² would be −6",
+     "A circle of radius √10",
+     "A circle of radius √6"
+    ],
+    "answer": 0,
+    "hint": "Complete the square for x, then look at the sign of the right side.",
+    "explain": "(x − 2)² − 4 + y² + 10 = 0 gives (x − 2)² + y² = −6. Squares cannot add to a negative number, so it is not a circle."
+   },
+   {
+    "type": "numeric",
+    "id": "m8",
+    "prompt": "x² − 6x + y² = {c} is a circle. Complete the square. What is r²?",
+    "answer": "c+9",
+    "params": {
+     "c": [
+      1,
+      16
+     ]
+    },
+    "hint": "x² − 6x = (x − 3)² − 9. Move the −9 to the right side.",
+    "explain": "(x − 3)² − 9 + y² = {c}, so (x − 3)² + y² = {c} + 9 = {=c+9}."
+   },
+   {
+    "type": "mc",
+    "id": "m9",
+    "prompt": "Is the point (2, 3) inside, on or outside the circle x² + y² = 16?",
+    "choices": [
+     "Inside",
+     "On the circle",
+     "Outside"
+    ],
+    "answer": 0,
+    "hint": "Work out 2² + 3² and compare it with 16.",
+    "explain": "2² + 3² = 4 + 9 = 13, and 13 < 16, so the point is inside the circle."
+   }
+  ]
+ }
+}

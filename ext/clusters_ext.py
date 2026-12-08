@@ -81,3 +81,6 @@ CLUSTERS = {
 
 from clusters_ext6 import CLUSTERS6  # noqa: E402
 CLUSTERS.update(CLUSTERS6)
+# wave 38 onwards: extensions live in clusters_ext7.py (this file is at the 20 KB limit)
+from clusters_ext7 import extend  # noqa: E402
+extend(CLUSTERS)

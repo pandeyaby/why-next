@@ -1,0 +1,265 @@
+{
+ "topicId": "mt_KhS7K1Mgrw",
+ "title": "Expanding double brackets",
+ "audience": "learner",
+ "keyIdea": "To expand two brackets, multiply every term in the first bracket by every term in the second. That gives four products, so (x + 3)(x + 2) = x² + 2x + 3x + 6. Then collect like terms: x² + 5x + 6. Keep each sign with its number: (x + 4)(x − 3) has 4 × −3 = −12 and −3x + 4x = +x, so it is x² + x − 12. A squared bracket is two brackets: (x + 5)² = x² + 10x + 25, not x² + 25.",
+ "familyTip": "Ask your teenager to expand (x + 4)(x − 3) and then check it by putting x = 10 into both forms: 14 × 7 = 98 and 100 + 10 − 12 = 98. Then ask why (x + 5)² is not x² + 25.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "These are the four products of (x + 4)(x − 3). Put like terms together, then add each box: x² + x − 12.",
+  "opts": {
+   "bins": [
+    "x² terms",
+    "x terms",
+    "Number terms"
+   ],
+   "items": [
+    [
+     "x²",
+     0
+    ],
+    [
+     "+4x",
+     1
+    ],
+    [
+     "−3x",
+     1
+    ],
+    [
+     "−12",
+     2
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagdblbr",
+  "caption": "Flagship lab: join every term to every term, fill a multiplication grid, square a bracket, and catch wrong expansions with a number.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Two brackets next to each other are multiplied. In (x + 3)(x + 2), each term in the first bracket must multiply each term in the second. That is four products: x × x = x², x × 2 = 2x, 3 × x = 3x and 3 × 2 = 6. Then collect the like terms: 2x + 3x = 5x. So (x + 3)(x + 2) = x² + 5x + 6.",
+   "A grid keeps the four products tidy. Write one bracket across the top and the other down the side. Fill each box with the product of its row and column. Signs stay with their numbers. In (x + 4)(x − 3), the boxes hold x², +4x, −3x and −12. Collect: x² + x − 12.",
+   "Squaring a bracket means two brackets. (x + 5)² is (x + 5)(x + 5), so you get x² + 5x + 5x + 25 = x² + 10x + 25. It is not x² + 25: that leaves out the two middle products.",
+   "With a number in front of x, multiply the numbers and the letters: 2x × x = 2x². To check an expansion, put a number in for x in both forms. If they differ, the expansion is wrong. If they agree at one number, try another, because a wrong answer can still match once."
+  ],
+  "adult": [
+   "Ages 13 to 14. England's National Curriculum for key stage 3 lists 'expanding products of two or more binomials' among the ways to manipulate algebraic expressions, and GCSE Mathematics content A4 includes it. In the US it sits in high school algebra (CCSS A-APR.A.1, multiplying polynomials). Key terms: expand, bracket, binomial, term, product, like terms, coefficient.",
+   "The grid method is the area model: (x + 3)(x + 2) is the area of a rectangle with sides x + 3 and x + 2, cut into four parts. FOIL (first, outer, inner, last) names the same four products, but it only works for two terms times two terms, so the grid or 'every term with every term' is the better habit. The pattern (x + a)(x + b) = x² + (a + b)x + ab is what factorising later runs backwards.",
+   "Common mistakes: multiplying only first with first and last with last, so (x + 3)(x + 2) becomes x² + 6; writing (x + 5)² as x² + 25, which Kirshner and Awtry (2004) link to how 'neat' the wrong rule looks; losing a sign, as in 4 × −3 = +12; writing x × x as 2x; dropping the coefficient in 2x × x; and forgetting to collect like terms. Be careful with checks: a wrong expansion can agree with the right one at x = 0.",
+   "In the lab your teenager joins every term of (x + 3) to every term of (x + 2), fills a grid for (x + 4)(x − 3) and collects, shakes hands across (x + 5)(x + 5), fills a grid for (2x + 1)(x − 4), and drags x along a number line to catch two wrong expansions of (x + 3)(x − 1) that agree at x = 0."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Expand (x + 3)(x + 2).",
+   "choices": [
+    "x² + 5x + 6",
+    "x² + 6",
+    "x² + 6x + 5"
+   ],
+   "answer": 0,
+   "hint": "There are four products: x × x, x × 2, 3 × x and 3 × 2.",
+   "explain": "x² + 2x + 3x + 6 = x² + 5x + 6. The 5x comes from adding the two middle products, and the 6 from 3 × 2."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "(x + {a})(x + {b}) = x² + px + q. What is p?",
+   "answer": "a+b",
+   "params": {
+    "a": [
+     1,
+     9
+    ],
+    "b": [
+     1,
+     9
+    ]
+   },
+   "hint": "The x terms are x × {b} and {a} × x. Add them.",
+   "explain": "The middle products are {b}x and {a}x, so p = {a} + {b} = {=a+b}."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "(x + {a})(x − {b}) = x² + px + q. What is q?",
+   "answer": "-a*b",
+   "params": {
+    "a": [
+     1,
+     9
+    ],
+    "b": [
+     1,
+     9
+    ]
+   },
+   "hint": "The number term is the product of the two numbers, with their signs.",
+   "explain": "q = {a} × −{b} = {=-a*b}. Positive times negative is negative."
+  },
+  {
+   "type": "mc",
+   "id": "p4",
+   "prompt": "Expand (x + 5)².",
+   "choices": [
+    "x² + 10x + 25",
+    "x² + 25",
+    "x² + 5x + 25"
+   ],
+   "answer": 0,
+   "hint": "Write it as (x + 5)(x + 5) and find all four products.",
+   "explain": "x² + 5x + 5x + 25 = x² + 10x + 25. x² + 25 misses the two middle products."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "In the grid for (2x + 1)(x − 4), what goes in the 2x-by-x box?",
+   "choices": [
+    "2x²",
+    "2x",
+    "x²"
+   ],
+   "answer": 0,
+   "hint": "Multiply the numbers, then the letters.",
+   "explain": "2x × x = 2 × x × x = 2x². x × x is x², and the 2 stays in front."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Expand (x − 3)(x + 7).",
+    "choices": [
+     "x² + 4x − 21",
+     "x² − 4x − 21",
+     "x² + 4x + 21"
+    ],
+    "answer": 0,
+    "hint": "Keep each sign with its number: x × 7, −3 × x and −3 × 7.",
+    "explain": "x² + 7x − 3x − 21 = x² + 4x − 21, because −3 × 7 = −21 and 7x − 3x = 4x."
+   },
+   {
+    "type": "numeric",
+    "id": "m2",
+    "prompt": "(x + {a})² = x² + px + q. What is p?",
+    "answer": "2*a",
+    "params": {
+     "a": [
+      2,
+      9
+     ]
+    },
+    "hint": "Write the square as (x + {a})(x + {a}). How many x terms are there?",
+    "explain": "(x + {a})(x + {a}) has two middle products, {a}x and {a}x, so p = {=2*a}."
+   },
+   {
+    "type": "numeric",
+    "id": "m3",
+    "prompt": "(x − {a})(x − {b}) = x² + px + q. What is q?",
+    "answer": "a*b",
+    "params": {
+     "a": [
+      2,
+      9
+     ],
+     "b": [
+      2,
+      9
+     ]
+    },
+    "hint": "Multiply the two number terms, signs included.",
+    "explain": "q = −{a} × −{b} = {=a*b}. Negative times negative is positive."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Expand (2x + 3)(x + 1).",
+    "choices": [
+     "2x² + 5x + 3",
+     "x² + 5x + 3",
+     "2x² + 3"
+    ],
+    "answer": 0,
+    "hint": "The first product is 2x × x. Then find 2x × 1, 3 × x and 3 × 1.",
+    "explain": "2x² + 2x + 3x + 3 = 2x² + 5x + 3. The 2 stays in front of x²."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Expand (x − 5)(x − 2).",
+    "choices": [
+     "x² − 7x + 10",
+     "x² − 7x − 10",
+     "x² + 7x + 10"
+    ],
+    "answer": 0,
+    "hint": "Both numbers are negative. What is −5 × −2?",
+    "explain": "x² − 2x − 5x + 10 = x² − 7x + 10, because −5 × −2 = +10 and −2x − 5x = −7x."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Ana says (x + 1)(x + 2) = x² + 2, because both give 2 when x = 0. What shows she is wrong?",
+    "choices": [
+     "At x = 1, (x + 1)(x + 2) = 6 but x² + 2 = 3",
+     "Nothing: agreeing at x = 0 proves it",
+     "x² + 2 has fewer terms, so it is simpler"
+    ],
+    "answer": 0,
+    "hint": "Try a value of x other than 0 in both forms.",
+    "explain": "At x = 1 the brackets give 2 × 3 = 6 but x² + 2 gives 3. The right expansion is x² + 3x + 2."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Expand (3x − 2)(x + 4).",
+    "choices": [
+     "3x² + 10x − 8",
+     "3x² + 14x − 8",
+     "3x² + 10x + 8"
+    ],
+    "answer": 0,
+    "hint": "Find 3x × x, 3x × 4, −2 × x and −2 × 4.",
+    "explain": "3x² + 12x − 2x − 8 = 3x² + 10x − 8, because 12x − 2x = 10x and −2 × 4 = −8."
+   },
+   {
+    "type": "numeric",
+    "id": "m8",
+    "prompt": "Check (x + {a})(x + 1) at x = 10. What is (10 + {a}) × 11?",
+    "answer": "(10+a)*11",
+    "params": {
+     "a": [
+      2,
+      6
+     ]
+    },
+    "hint": "Work out 10 + {a} first, then multiply by 11.",
+    "explain": "(10 + {a}) × 11 = {=(10+a)*11}. The expansion x² + {=a+1}x + {a} gives 100 + {=10*(a+1)} + {a} = {=(10+a)*11} too, so it checks out."
+   },
+   {
+    "type": "mc",
+    "id": "m9",
+    "prompt": "Ben writes (x + 3)(x + 2) = x² + 2x + 3x. Which product has he left out?",
+    "choices": [
+     "3 × 2 = 6",
+     "x × 2 = 2x",
+     "x × x = x²"
+    ],
+    "answer": 0,
+    "hint": "List all four products: first × first, first × last, last × first, last × last.",
+    "explain": "He left out 3 × 2 = 6. The full expansion is x² + 2x + 3x + 6 = x² + 5x + 6."
+   }
+  ]
+ }
+}

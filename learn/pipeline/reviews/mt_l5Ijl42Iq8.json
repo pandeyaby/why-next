@@ -1,0 +1,50 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "The rule is quoted from England's National Curriculum English Appendix 1, Year 1 spelling: the /f/, /l/, /s/, /z/ and /k/ sounds are usually spelt ff, ll, ss, zz and ck straight after a single vowel letter in short words, exceptions if, pal, us, bus, yes; the lesson says 'usually' and teaches bus and yes as rule breakers, and the adult text adds is, his, has and as (/z/ spelt s). Every word was checked: hill, dress, fizz, cliff, doll, puff, kiss, bell, off, buzz, glass follow it; leaf (ea), wheel (ee) and roof (oo) have two vowel letters and one end letter. Sound counts are by grapheme: bell b-e-ll 3, kiss k-i-ss 3, off o-ff 2, buzz b-u-zz 3. Letters and Sounds 2007 places ff, ll, ss in Phase 2 and zz in Phase 3."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "The four documented slips each have a trap with its own reply: counting letters as sounds (count scene: choosing 4 for bell names letters versus sounds; prediction 1; p1, m2; challenge tag 'letters'); one letter after a short vowel (bel, fiz, dres: end scene wrong tile, prediction 2, Sam's list, m1, m9, tags 'single', 'hill', 'doll'); doubling after two vowel letters (two scene: leaff and wheell rejected with the vowel letters named; prediction 3; p5, m5; tag 'twovow'); and over-applying the rule to exceptions (break scene: buss, yess; prediction 4; Sam's 'buss'; m3; tags 'bus', 'his', 'kiss', 'puff')."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "The lab is built on this rule's own test: the stem is drawn letter by letter with its vowel letters coloured, a one-letter and a double-letter tile are dragged into the gap, and the reply names the vowel letters before the end sound; finished count words get sound buttons from FFKIT.buttons, a dot per single letter and one bar under ff, ll, ss or zz; Sam's list is proofread on lined paper with the fix written beside each slip. lab_distinct is under 30% against every flagship, including flagdgraph, flagmidsnd and flaglastsnd."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "The child commits before being told: tapping 4 for bell gets 'bell has 4 letters but 3 sounds: b-e-ll' and the bar appears under ll when they count right; on leaf the double tile is refused with 'lea has two vowel letters, e and a'; glass is mixed into the two-vowel scene so the child must count, not always pick one letter; bus is refused as buss before doll and puff confirm the rule. Each done line states the rule, e.g. 'After two vowel letters, use one letter: leaf, wheel, roof. Glass has one vowel letter, so ss.'"
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Four locked predictions, each with the tempting wrong option then disproved in the scene: '4: one for each letter' for bell (b-e-ll is 3), 'hil, one l' (the single tile is refused), 'wheell, two l's' after a scene of doubling (two vowel letters take one l), and 'buss' after three scenes of the rule (bus is a rule breaker). A.reveal reports the child's prediction against the answer in the done line."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Eight challenge questions; every wrong option carries a tag with its own reply naming the slip: letters, chunk, single, triple, hill, doll, twovow, drop, kiss, puff, every, twosnd, zs, e, bus and his (sixteen replies, four in flag_floss.js and the rest in FFKIT.SLIP). Canvas slips get replies too, e.g. 'Count the vowel letters in dre: just one, e. After one vowel letter the end sound is ss: dress.'"
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Kid paragraphs use short sentences and words a 5-year-old hears in phonics lessons (sound, letter, vowel letter, two, one), each with an example word, and pass validate_lessons inside the kid limit. Canvas prompts are one line ('How many sounds are in bell?', 'Finish the word: hi and one l, or two?'); tiles show only l or ll in 36-42 px letters. The adult text names grapheme, phoneme, sound button, vowel digraph and the floss rule."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Every sentence gives a rule, an example word or a check; the filler gate passes. Numeric items tie the counting to the rule (letters minus one for a double-letter ending, two letters per pair) and their explanations name real words for each value (off 2, puff 3, cliff 4) instead of a bare number."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked on iPhone 13 screenshots in light and dark themes: the canvas is 1.6 times taller than wide on phones, so picture, stem, gap and tiles stack without overlap; word letters are about 58 px, tiles about 140 by 86 px, number tiles about 92 by 76 px and list rows about 70 px tall; the young class makes every DOM button at least 56 px tall; nothing is clipped at 390 px and the vowel colour is lightened in dark theme."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every canvas action has a DOM button (2, 3 or 4 sounds; One l: hil and Two: hill for each word; Check for each word in Sam's list), so nothing needs a drag; each action updates the canvas aria-label and c.say with the same sentence; the challenge uses buttons and a polite live region; walk.cjs reports axe WCAG 2.1 AA clean in both themes on desktop and iPhone 13 with no console errors."
+  }
+ },
+ "sources": [
+  "Department for Education (England), The National Curriculum in England: English Appendix 1, Spelling, Year 1 ('The /f/, /l/, /s/, /z/ and /k/ sounds spelt ff, ll, ss, zz and ck'; exceptions if, pal, us, bus, yes), 2013",
+  "Department for Education and Skills, Letters and Sounds: Principles and Practice of High Quality Phonics, 2007 (Phase 2 sets 5 and 6: ff, ll, ss; Phase 3: zz)",
+  "Common Core State Standards, English Language Arts, Foundational Skills RF.K.3 and RF.1.3 (know spelling-sound correspondences, including consonant digraphs)",
+  "Department for Education, Development Matters, 2021 (Reception: read individual letters by saying the sounds for them; spell words by identifying the sounds)"
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "topicId": "mt_t4JqrwsiXw",
+ "title": "A memory walk: putting things along a route",
+ "audience": "family",
+ "keyIdea": "A memory walk, also called the method of loci, helps you remember a list in order. Pick a route you know very well, such as the rooms of your home. Put one thing from the list at each stop, as a big, strange picture that touches the place: giant eggs cracking all over the front door. To remember, walk the route in your head and look at each stop. The list comes back in order, and you can even walk it backwards. It works best for lists, like a shopping list or the planets, not for understanding why something is true, and it gets better with practice.",
+ "familyTip": "Give your child five things to buy. Ask them to put each one at a stop on the walk from your front door to the kitchen, as a silly picture. At the shop, ask: what is waiting at the front door? And on the stairs? Then try it backwards.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Good memory walk habit or not? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Helps",
+    "Does not help"
+   ],
+   "items": [
+    [
+     "Using the rooms of your own home as the route",
+     0
+    ],
+    [
+     "Choosing a new route every time",
+     1
+    ],
+    [
+     "Putting one thing at each stop",
+     0
+    ],
+    [
+     "Piling three things at one stop",
+     1
+    ],
+    [
+     "A giant, strange picture that touches the stop",
+     0
+    ],
+    [
+     "A plain picture somewhere away from the stop",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagmemwalk",
+  "caption": "Flagship lab: walk a route, put a list along it, pick pictures that stick, recall it both ways and sort which jobs it suits.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "A memory walk is a trick for remembering a list in order. First, pick a route you know really well. Your home works: front door, stairs, sofa, kitchen sink, fridge. Always walk it in the same order.",
+   "Now put one thing from the list at each stop. Eggs are first, so they go at the first stop, the front door. Make the picture big and strange, and make it touch the place. Picture giant eggs cracking all over the door, with yolk dripping down.",
+   "To remember, walk the route in your head. Look at the front door: eggs! Look at the stairs: bread! Each stop gives back its thing, in order. You can walk back from the fridge to say the list backwards.",
+   "Use it for lists, like a shopping list, the planets or the points of a talk. It cannot tell you why something is true. For that, you need to understand it. Start with short lists and practise."
+  ],
+  "adult": [
+   "Ages 9 to 11. This is the method of loci, one of the oldest memory strategies: items are linked to places (loci) along a familiar route and recalled by mentally walking it. It is a mnemonic for ordered lists. Key words: memory walk, route, stop, method of loci, mnemonic, recall in order.",
+   "The evidence is strong for ordered lists. Roediger (1980) found the method of loci and the pegword method gave the best ordered recall of the strategies he compared. Qureshi and colleagues (2014) found medical students who used it scored higher on test questions. Dresler and colleagues (2017) trained adults for six weeks: their recall of 72 words rose from about 26 to about 62. Bower (1970) explains why: odd, interacting images link each item to a cue that is already well known.",
+   "Common mistakes: choosing a route the child does not know well; changing the order of stops; piling two things at one stop; making a plain picture, or a strange one that does not touch the place; guessing when stuck instead of picturing the stop; and using it for things that need understanding, such as why the Moon changes shape. Be careful to start with five stops and short lists.",
+   "In the lab your child chooses a route and walks its stops in order, puts a shopping list along it, one thing per stop, picks the picture that will stick at three stops, recalls the hidden list forwards and then backwards, and sorts which jobs suit a memory walk."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Which route is best for a memory walk?",
+   "choices": [
+    "The rooms of your own home",
+    "A park you visited once",
+    "A new route each time"
+   ],
+   "answer": 0,
+   "hint": "You need to see every stop in your head, in the same order.",
+   "explain": "The rooms of your own home. You know every stop and the order you pass them."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "Your route has {n} stops. You put one thing at each stop. How many things can you remember?",
+   "answer": "n",
+   "params": {
+    "n": [
+     4,
+     9
+    ]
+   },
+   "hint": "One stop holds one thing.",
+   "explain": "{n}. One thing per stop, so {n} stops hold {n} things."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "Bread goes at the stairs. Which picture will you remember best?",
+   "choices": [
+    "A giant loaf sliding down the stairs like a sledge",
+    "A loaf of bread on a table",
+    "A loaf floating in space"
+   ],
+   "answer": 0,
+   "hint": "Make it big and strange, and make it touch the place.",
+   "explain": "The loaf sliding down the stairs. It is strange, and it is on the stairs, so you will find it on your walk."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "You want to remember {n} things, but your route has only 5 stops. How many more stops do you need?",
+   "answer": "n-5",
+   "params": {
+    "n": [
+     6,
+     10
+    ]
+   },
+   "hint": "Each thing needs its own stop.",
+   "explain": "{=n-5}. {n} things need {n} stops, and you have 5, so you need {=n-5} more."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Which job is a memory walk good for?",
+   "choices": [
+    "Remembering the planets in order",
+    "Understanding why it rains",
+    "Learning to swim"
+   ],
+   "answer": 0,
+   "hint": "A memory walk holds a list in order.",
+   "explain": "The planets in order. That is a list. Understanding why it rains needs explaining, and swimming needs practice in water."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "How many things should you put at each stop?",
+    "choices": [
+     "One",
+     "Three",
+     "As many as fit"
+    ],
+    "answer": 0,
+    "hint": "Two things at one stop get mixed up.",
+    "explain": "One. Each stop holds one thing, so nothing gets lost or swapped."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "You get stuck on the fourth thing. What should you do?",
+    "choices": [
+     "Picture the fourth stop and look around it",
+     "Guess any word",
+     "Give up on the rest"
+    ],
+    "answer": 0,
+    "hint": "The things are waiting at their stops.",
+    "explain": "Picture the fourth stop. The strange picture you made there brings the thing back."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "How can you say your list backwards?",
+    "choices": [
+     "Walk the route from the last stop to the first",
+     "Read it backwards from paper",
+     "You cannot"
+    ],
+    "answer": 0,
+    "hint": "The route goes both ways.",
+    "explain": "Walk the route backwards, from the last stop to the first, and look at each stop."
+   },
+   {
+    "type": "numeric",
+    "id": "m4",
+    "prompt": "You put a list of {n} things along your route, one per stop. Then you add 2 more stops for 2 more things. How many things are on the route now?",
+    "answer": "n+2",
+    "params": {
+     "n": [
+      3,
+      8
+     ]
+    },
+    "hint": "Add the new things to the ones already there.",
+    "explain": "{=n+2}. There were {n} things, and 2 more makes {=n+2}, one at each stop."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Why should the picture touch the place?",
+    "choices": [
+     "So you find it when you walk past that stop",
+     "So it looks neat",
+     "It does not matter where it is"
+    ],
+    "answer": 0,
+    "hint": "How do you find each thing when you remember?",
+    "explain": "So you find it. You remember by looking at each stop, so the picture must be there."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Ali changes the order of his stops each time he uses his route. What goes wrong?",
+    "choices": [
+     "The list comes back in a muddle",
+     "Nothing, order does not matter",
+     "He remembers more things"
+    ],
+    "answer": 0,
+    "hint": "The route gives the list its order.",
+    "explain": "The list comes back in a muddle. Keep the stops in the same order every time."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "A list has {n} things. The milk is thing number {k}. At which stop number should the milk go?",
+    "answer": "k",
+    "params": {
+     "n": [
+      6,
+      9
+     ],
+     "k": [
+      2,
+      5
+     ]
+    },
+    "hint": "Thing 1 goes at stop 1, thing 2 at stop 2.",
+    "explain": "Stop {k}. The list is in order, so thing number {k} goes at stop number {k}."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Which job needs understanding, not a memory walk?",
+    "choices": [
+     "Explaining why the Moon seems to change shape",
+     "The order of the planets",
+     "A shopping list"
+    ],
+    "answer": 0,
+    "hint": "Which one asks why something happens, not what comes next?",
+    "explain": "Explaining why the Moon seems to change shape. A memory walk can hold words but not the reason."
+   },
+   {
+    "type": "mc",
+    "id": "m9",
+    "prompt": "How do people get good at memory walks?",
+    "choices": [
+     "By practising, starting with short lists",
+     "It works perfectly the first time",
+     "Only people born with a great memory can"
+    ],
+    "answer": 0,
+    "hint": "In studies, training made a big difference.",
+    "explain": "By practising. Adults who trained for six weeks remembered far more words than before."
+   }
+  ]
+ }
+}
