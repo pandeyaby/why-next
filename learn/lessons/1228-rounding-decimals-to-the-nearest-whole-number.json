@@ -1,0 +1,262 @@
+{
+ "topicId": "mt_Fl7b8q9pI1",
+ "title": "Rounding decimals to the nearest whole number",
+ "audience": "family",
+ "keyIdea": "To round a number with one decimal place to the nearest whole number, find the two whole numbers it sits between and choose the one it is nearer to. The tenths digit tells you: 1 to 4 tenths round down to the whole number below, and 5 to 9 tenths round up to the next one. So 3.2 rounds to 3 and 3.7 rounds to 4. A number exactly halfway, like 6.5, is rounded up to 7 by the usual rule. Rounding is not chopping off the decimal: 6.8 is nearer 7 than 6. Rounding up can cross a ten, so 9.6 rounds to 10, and 0.4 rounds down to 0.",
+ "familyTip": "Read labels together: 1.5 litres of milk, 2.3 kg of potatoes, 0.7 km to the park. For each one ask, 'About how many whole litres (or kg, or km)? Which two whole numbers is it between, and which is it nearer?' Then say one wrong on purpose, like 'so 2.8 kg is about 2 kg', and let your child catch you.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Does it round down to 4 or up to 5? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Rounds down to 4",
+    "Rounds up to 5"
+   ],
+   "items": [
+    [
+     "4.2",
+     0
+    ],
+    [
+     "4.7",
+     1
+    ],
+    [
+     "4.5",
+     1
+    ],
+    [
+     "4.1",
+     0
+    ],
+    [
+     "4.9",
+     1
+    ],
+    [
+     "4.4",
+     0
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagrnddec",
+  "caption": "Flagship lab: place tenths on a zoomed number line, count tenth hops to each whole, round halfway numbers, cross a ten and round real measures.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Look at 3.7 on a number line. It sits between 3 and 4. The line from 3 to 4 has ten small steps. Each step is one tenth. 3.7 is 7 steps past 3. From 3.7 back to 3 is 7 tenths. Up to 4 is only 3 tenths. So 3.7 rounds to 4.",
+   "The tenths digit is a quick check. 1, 2, 3 or 4 tenths: round down. 5, 6, 7, 8 or 9 tenths: round up. So 8.2 rounds to 8 and 8.6 rounds to 9.",
+   "5 tenths is exactly halfway. It is the same distance from both ends. The rule is to round up, so 6.5 rounds to 7. Do not just chop off the decimal. 6.8 is only 2 tenths from 7, so it rounds to 7, not 6.",
+   "Watch out near 9 and near 0. 9.6 rounds up to 10, the next whole number. 0.4 rounds down to 0, and 0 is a whole number too."
+  ],
+  "adult": [
+   "Ages 8 to 9. The National Curriculum in England (Year 4, Fractions including decimals) asks pupils to 'round decimals with one decimal place to the nearest whole number'. Common Core 5.NBT.A.4 extends this to rounding decimals to any place. Key words: decimal, tenth, decimal place, whole number, round, nearest, halfway, round up, round down.",
+   "The idea underneath is distance on a number line. A one-place decimal lies on one of the ten tenth marks between two consecutive whole numbers, and rounding picks the nearer of the two. The tenths digit is a shortcut for that distance: t tenths past the lower whole is 10 − t tenths short of the next one. At exactly 5 tenths both distances are equal, and the school convention is to round up (round half up).",
+   "Common mistakes: truncating instead of rounding (6.8 becomes 6, because the decimal is 'cut off'); rounding 4.5 down, or saying it cannot be rounded; writing 9.6 as 9.10 or 9 instead of 10; refusing to round 0.4 to 0 because 'zero is nothing'; always rounding up; and keeping a tenth in the answer (7.5 or 8.0 offered as 'whole numbers'). Ask 'which two whole numbers is it between, and which is it nearer?' before any rule.",
+   "In the lab your child drags a bead to place 3.4, 6.8 and 12.5 on a number line from one whole number to the next. Then they tap the whole number a decimal is nearer to, with hop arrows counting tenths each way. They meet exactly halfway (6.5 and 3.5), cross a ten (9.6 and 19.5), land on zero (0.4), and drop real measures such as 2.7 kg and 0.3 km onto a line from 0 to 5."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Rounding decimals to the nearest whole number: round 3.7.",
+   "choices": [
+    "4",
+    "3",
+    "3.7"
+   ],
+   "answer": 0,
+   "hint": "3.7 is between 3 and 4. How many tenths is it from each one?",
+   "explain": "3.7 is 7 tenths past 3 but only 3 tenths from 4. It is nearer 4, so 3.7 rounds to 4."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "Round {=w+t/10} to the nearest whole number.",
+   "answer": "w+1",
+   "params": {
+    "w": [
+     1,
+     20
+    ],
+    "t": [
+     5,
+     9
+    ]
+   },
+   "hint": "The tenths digit is {t}. Is that 5 or more?",
+   "explain": "{=w+t/10} has {t} tenths, which is 5 or more, so it rounds up to the next whole number: {=w+1}."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "What is {=w+t/10} rounded to the nearest whole number?",
+   "answer": "w",
+   "params": {
+    "w": [
+     2,
+     30
+    ],
+    "t": [
+     1,
+     4
+    ]
+   },
+   "hint": "The tenths digit is {t}. Is that less than 5?",
+   "explain": "{=w+t/10} is only {t} tenths past {w}, less than halfway, so it rounds down to {w}."
+  },
+  {
+   "type": "mc",
+   "id": "p4",
+   "prompt": "Mia says 6.8 rounded to the nearest whole number is 6. What went wrong?",
+   "choices": [
+    "She chopped off the decimal",
+    "She rounded up by mistake",
+    "Nothing, she is right"
+   ],
+   "answer": 0,
+   "hint": "Count the tenths from 6.8 to 6, then from 6.8 to 7.",
+   "explain": "6.8 is 8 tenths from 6 but only 2 tenths from 7, so it rounds to 7. Cutting off the .8 is not rounding."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Round 9.6 to the nearest whole number.",
+   "choices": [
+    "10",
+    "9",
+    "9.10"
+   ],
+   "answer": 0,
+   "hint": "Which whole number comes straight after 9?",
+   "explain": "9.6 is between 9 and 10, and 6 tenths is more than halfway. It rounds up to 10. There is no number called 9.10 here."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Round 2.5 to the nearest whole number.",
+    "choices": [
+     "3",
+     "2",
+     "You cannot round it"
+    ],
+    "answer": 0,
+    "hint": "2.5 is exactly halfway. What is the rule for halfway?",
+    "explain": "2.5 is 5 tenths from 2 and 5 tenths from 3. The rule for exactly halfway is to round up, so 2.5 rounds to 3."
+   },
+   {
+    "type": "numeric",
+    "id": "m2",
+    "prompt": "A bag of flour weighs {=w+t/10} kg. To the nearest whole kg, about how many kg is that?",
+    "answer": "w+1",
+    "params": {
+     "w": [
+      1,
+      9
+     ],
+     "t": [
+      5,
+      9
+     ]
+    },
+    "hint": "Look at the tenths digit, {t}. Halfway or more means round up.",
+    "explain": "{t} tenths is halfway or more, so {=w+t/10} kg rounds up to {=w+1} kg."
+   },
+   {
+    "type": "numeric",
+    "id": "m3",
+    "prompt": "A path is {=w+t/10} km long. Round it to the nearest whole km.",
+    "answer": "w",
+    "params": {
+     "w": [
+      3,
+      15
+     ],
+     "t": [
+      1,
+      4
+     ]
+    },
+    "hint": "Is {t} tenths less than halfway between {w} and {=w+1}?",
+    "explain": "{t} tenths is less than halfway, so {=w+t/10} km rounds down to {w} km."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Round 0.4 to the nearest whole number.",
+    "choices": [
+     "0",
+     "1",
+     "4"
+    ],
+    "answer": 0,
+    "hint": "0.4 is between 0 and 1. Which is it nearer?",
+    "explain": "0.4 is 4 tenths from 0 and 6 tenths from 1, so it rounds down to 0. Zero is a whole number."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Round 19.7 to the nearest whole number.",
+    "choices": [
+     "20",
+     "19",
+     "19.10"
+    ],
+    "answer": 0,
+    "hint": "19.7 is between 19 and which whole number?",
+    "explain": "19.7 is between 19 and 20 and only 3 tenths from 20, so it rounds up to 20."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "A pencil is 12.4 cm long. What is that to the nearest whole cm?",
+    "choices": [
+     "12 cm",
+     "13 cm",
+     "12.4 cm"
+    ],
+    "answer": 0,
+    "hint": "4 tenths: is that less than halfway?",
+    "explain": "12.4 is 4 tenths past 12, less than halfway to 13, so the pencil is about 12 cm long."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Which number rounds to 8?",
+    "choices": [
+     "7.6",
+     "8.6",
+     "7.4"
+    ],
+    "answer": 0,
+    "hint": "Find a number that sits less than 5 tenths away from 8.",
+    "explain": "7.6 is 4 tenths below 8, so it rounds to 8. 8.6 rounds to 9 and 7.4 rounds to 7."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Ben says 'always round up when there is a decimal'. Is he right about 5.3?",
+    "choices": [
+     "No, 5.3 rounds down to 5",
+     "Yes, 5.3 rounds up to 6",
+     "Yes, 5.3 stays 5.3"
+    ],
+    "answer": 0,
+    "hint": "How many tenths is 5.3 past 5? Is that halfway yet?",
+    "explain": "5.3 is only 3 tenths past 5, so it rounds down to 5. You round up only for 5 tenths or more."
+   }
+  ]
+ }
+}
