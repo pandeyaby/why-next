@@ -11,9 +11,9 @@ titles, key ideas and kid text on 9 Dec 2026:
   happens to ('I can jump', 'Help me', not 'Me want it'), my for what is mine and your for what belongs to the person
   you talk to, and that these words shift with the speaker: when Mum says 'I', she means Mum, and when she asks
   'Do you want milk?', the child answers 'Yes, I do', not 'Yes, you do'. Me-for-I case errors ('me do it') are
-  documented in typical development to about age 4 (Rispoli 1998, JSLHR 41; Rispoli 2005); pronoun reversal (copying
+  documented in typical development to about age 4 (Rispoli 1998, JSLHR 41); pronoun reversal (copying
   'you' for self) is documented in young typical children (Chiat 1982, Journal of Child Language 9; Evans and Demuth
-  2012, First Language 32). DfE Development Matters 2021, 3 and 4 year olds, Communication and Language ('use longer
+  2012, Journal of Child Language 39). DfE Development Matters 2021, 3 and 4 year olds, Communication and Language ('use longer
   sentences of four to six words'; may still have problems with grammar) and Reception ('use new vocabulary in
   different contexts'); EYFS ELG Speaking ('express their ideas and feelings ... making use of ... tenses ... ')."""
 from dsl import T, U, L
