@@ -66,3 +66,5 @@ def extend(CLUSTERS):
     CLUSTERS[("Friendship & Cooperation", 6)] = "Your child is learning to tell a shared joke from hurtful teasing: a joke is only funny if the person it is about is having fun too, so they watch faces, stop and say sorry when someone stops laughing, and tell a grown-up if teasing goes on after they say stop."
     # wave 64
     CLUSTERS[("Organisms & Life Processes", 4)] = CLUSTERS[("Organisms & Life Processes", 4)][:-1] + ", and how animal parents feed, warm, guard and carry their babies, while some, like sea turtles, leave their eggs."
+    # wave 65
+    CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and saying I, me, my and you the right way round: I want a turn, help me, my hat, your hat."
