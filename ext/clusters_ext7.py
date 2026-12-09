@@ -62,3 +62,5 @@ def extend(CLUSTERS):
     CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to use their hands while they explain: point, group numbers with a V of two fingers, and trace worked examples with a finger, then say in words what their hands showed."
     # wave 62
     CLUSTERS[("Handwriting & Transcription", 7)] = "Your child is learning to spell the end sound in words like table, camel, metal and pencil: -le is the most common spelling, -el comes after m, n, r, v and w, many describing words end in -al, and only a few words, like pencil and fossil, end in -il."
+    # wave 63
+    CLUSTERS[("Friendship & Cooperation", 6)] = "Your child is learning to tell a shared joke from hurtful teasing: a joke is only funny if the person it is about is having fun too, so they watch faces, stop and say sorry when someone stops laughing, and tell a grown-up if teasing goes on after they say stop."
