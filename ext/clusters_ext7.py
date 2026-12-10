@@ -72,3 +72,6 @@ def extend(CLUSTERS):
     CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to catch their mind wandering while they read: stop after each paragraph to say what it said, and go back to the first line they cannot remember."
     # wave 67
     CLUSTERS[("The Human Body", 6)] = CLUSTERS[("The Human Body", 6)][:-1] + ", and why a wobbly milk tooth falls out: the adult tooth growing underneath melts its root, and the big six-year molars come in at the back without pushing any tooth out."
+    # wave 68
+    CLUSTERS[("Algebra", 9)] = "Your child is learning to use function machines: putting a number in, doing each step in order to get the output, seeing that swapping two steps can change the answer, working backwards from an output by undoing the last step first, and testing a rule on every pair."
+    CLUSTERS[("Phonics & Word Reading", 8)] = "Your child is learning to read homographs, words spelt the same but said two ways, such as a tear in your eye and a tear in your coat: they read to the end of the sentence, use the other words as clues, self-correct when it does not make sense, and move the stress in pairs like a REcord and to reCORD."
