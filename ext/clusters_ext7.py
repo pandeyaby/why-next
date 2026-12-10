@@ -70,3 +70,5 @@ def extend(CLUSTERS):
     CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and saying I, me, my and you the right way round: I want a turn, help me, my hat, your hat."
     # wave 66
     CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to catch their mind wandering while they read: stop after each paragraph to say what it said, and go back to the first line they cannot remember."
+    # wave 67
+    CLUSTERS[("The Human Body", 6)] = CLUSTERS[("The Human Body", 6)][:-1] + ", and why a wobbly milk tooth falls out: the adult tooth growing underneath melts its root, and the big six-year molars come in at the back without pushing any tooth out."
