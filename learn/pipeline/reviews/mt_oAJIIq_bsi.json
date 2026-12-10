@@ -1,0 +1,50 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Every number in the lab, lesson and challenge was recomputed in node and by hand: 4 through ×2 then +1 gives 9 and swapped gives 10; 15 back through −1 and ÷2 gives 7; 32 back through ÷4 and −3 gives 5; the hidden ×2 then +1 machine fits 2→5, 1→3, 3→7 while +3 and ×3 then −1 each fail one probe; ×3 then +2 and ×2 then +5 both turn 3 into 11. Terms input, output, function, inverse operation follow NC 2013 Year 6 algebra and White Rose Year 6 wording."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Five documented function-machine slips are each provoked and named: doing two steps in the wrong order (order scene and the +2 then ×3 build slip giving 15), stopping after the first step (challenge tag onestep), undoing in forwards order (back scene tile ÷2 into the first undo slot), repeating a step instead of its inverse (×4 tile message and tags same, wronginv), and trusting a rule from one input-output pair (+3 card says fits so far, test more)."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "flagfnmach is a vertical machine with input ball, step boxes and output ball, plus undo slots that run upward, a secret machine with a probe table and rule cards, and a build-a-machine tile tray. It is not a number line, bar model or balance; the shingle gate measures it under 30% against every flag lab, including the inverse-operation and pattern-rule labs it builds on."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "The child feeds four numbers to a ×3 machine to see one rule acting on every input, then runs 4 both ways through swapped steps and sees 9 against 10 before any rule is stated. Working backwards is discovered by dropping tiles into undo slots, where a wrong-order tile gets a reason, and the forwards check line confirms each answer. Rule finding is done by probing and testing cards, and building two machines for 3 → 11 shows why one pair cannot fix a rule."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Three predictions each with a tempting wrong option that the next task disproves: swapping ×2 and +1 keeps the output the same (the run shows 9 then 10); for output 15 undo ×2 first because it came first (the slot rejects ÷2 there and explains why); 2 goes in and 5 comes out so the rule is +3 (probing 3 gives 7, not 6, and the +3 card fails)."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Six challenge questions, all with two plausible distractors computed from a real slip, and eight distinct slip messages in fnmach_art.js slipFor: order, onestep, backorder, same, onepair, order2, big and wronginv. Each message works the correct numbers, for example 'That did −2 first. The machine does ×3 first: 5 × 3 = 15, then 15 − 2 = 13', rather than just saying wrong."
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "The learner kid text measures Flesch-Kincaid grade 1.7 and the adult text 5.2, both well inside limits. Kid paragraphs use input and output with a worked example in the same sentence, say 'take away undoes add, and divide undoes times' in words before symbols, and keep each worked chain to two short sums. Canvas messages stay under two lines at 360 px."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Each kid paragraph does one job: one-step rule with ×3, two steps and order with the 9 versus 10 pair, working backwards with the 15 → 7 chain and a forwards check, and testing a secret rule on several pairs. Adult paragraphs cover the curriculum and key words, why order matters as a composition, named mistakes, and what the lab does. The filler gate passes and overlap with other lessons stays under 12%."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked on 360 px Android screenshots in light and dark and at desktop width: ratio .78 with tall 1.6 keeps the machine, tray and message on screen; input chips are 64 by 52 px, undo and build tiles 62 by 50 px, probe chips 52 by 48 px, rule cards 52 px tall and full width, and the swap button 200 by 50 px. The run results line was moved below the output ball after the first screenshot showed it touching the ball."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "walk.cjs on desktop and iPhone 13 completes all four tasks via Show me within the time limit, shows the challenge and axe (WCAG 2.1 AA) reports no violations in light or dark. Every drag has a button twin (feed buttons, run and swap, one button per undo tile, probe and test-rule buttons, build tiles), each action updates the canvas aria-label and the c.say live line, and canvas colour pairs measure 4.57:1 or higher in both themes."
+  }
+ },
+ "sources": [
+  "DfE (2013) National Curriculum in England: mathematics programmes of study, Year 6 algebra (use simple formulae; express missing number problems algebraically)",
+  "White Rose Maths (2023) Year 6 Spring Block: Algebra, small steps 1-3 (one-step and two-step function machines, find a rule)",
+  "NCETM (2015) Year 6 Teaching for Mastery assessment materials: algebra, function machines and inverse operations",
+  "Hart, K. (ed.) (1981) Children's Understanding of Mathematics 11-16, chapter on algebra (letters, order of operations and working backwards errors)"
+ ]
+}
