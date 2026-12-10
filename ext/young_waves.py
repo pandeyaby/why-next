@@ -57,3 +57,4 @@ import src_young62  # noqa: F401  (wave 62: English spelling -le, -el, -al and -
 import src_young63  # noqa: F401  (wave 63: young PSD joking or hurting, funny for everyone or stop)
 import src_young64  # noqa: F401  (wave 64: young Science, how animal parents look after their babies)
 import src_young65  # noqa: F401  (wave 65: young English, I, me, my and you: words for who is talking)
+import src_young66  # noqa: F401  (wave 66: Learning to Learn catching your mind wandering while you read)

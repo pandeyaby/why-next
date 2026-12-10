@@ -68,3 +68,5 @@ def extend(CLUSTERS):
     CLUSTERS[("Organisms & Life Processes", 4)] = CLUSTERS[("Organisms & Life Processes", 4)][:-1] + ", and how animal parents feed, warm, guard and carry their babies, while some, like sea turtles, leave their eggs."
     # wave 65
     CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and saying I, me, my and you the right way round: I want a turn, help me, my hat, your hat."
+    # wave 66
+    CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to catch their mind wandering while they read: stop after each paragraph to say what it said, and go back to the first line they cannot remember."
