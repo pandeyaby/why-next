@@ -1,0 +1,271 @@
+{
+ "topicId": "mt_38A6Bro65Q",
+ "title": "Reaction profiles and activation energy",
+ "audience": "learner",
+ "keyIdea": "A reaction profile plots energy against the progress of a reaction. The reactants sit on the left, the products on the right, and the curve climbs over a hump between them. Activation energy, Ea, is the height of the hump measured from the reactants: the minimum energy colliding particles need to react. ΔH is the products' energy minus the reactants' energy. If the products are lower, ΔH is negative and the reaction is exothermic: it heats the surroundings. If they are higher, ΔH is positive and the reaction is endothermic: it cools them. A catalyst gives a route with a lower hump, so Ea falls but the reactants, products and ΔH stay the same.",
+ "familyTip": "Ask your teen to sketch a profile for a match being struck: why does it need a strike to start, and why does it then keep burning on its own? The strike supplies the activation energy, and the energy given out lets more particles get over the hump.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Does a catalyst change each of these? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Changed by a catalyst",
+    "Not changed by a catalyst"
+   ],
+   "items": [
+    [
+     "activation energy",
+     0
+    ],
+    [
+     "energy of the reactants",
+     1
+    ],
+    [
+     "energy of the products",
+     1
+    ],
+    [
+     "ΔH",
+     1
+    ],
+    [
+     "height of the hump",
+     0
+    ],
+    [
+     "rate at the same temperature",
+     0
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagrxprof",
+  "caption": "Flagship lab: build exothermic and endothermic profiles, place the Ea and ΔH arrows, lower a catalysed hump and compare three reactions.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "A reaction profile is a graph of energy as a reaction goes on. Energy goes up the side. The progress of the reaction goes along the bottom. The reactants are a flat line on the left. The products are a flat line on the right. In between, the curve climbs over a hump and comes down again.",
+   "The hump is there because bonds must start to break before new ones can form. The height of the hump above the reactants is the activation energy, Ea. It is the least energy two particles need when they collide, or they just bounce apart. Always measure Ea from the reactants, not from the bottom of the graph and not from the products.",
+   "The overall change, ΔH, is the energy of the products take away the energy of the reactants. If the products end lower, energy has gone out to the surroundings, so they warm up. ΔH is negative and the reaction is exothermic. If the products end higher, energy has come in, so the surroundings cool down. ΔH is positive and the reaction is endothermic. For an endothermic reaction the hump is above the products, so Ea is always bigger than ΔH.",
+   "A catalyst gives the reaction a different route with a lower hump. More collisions now have enough energy, so the reaction goes faster. The catalyst does not change the reactants or the products, so ΔH stays the same. A big ΔH does not make a reaction fast. The size of the hump decides that."
+  ],
+  "adult": [
+   "Ages 15 to 17. The AQA GCSE Chemistry specification (8462, 4.5.1.2) asks students to draw simple reaction profiles for exothermic and endothermic reactions. A profile shows the energy of the reactants and products, the activation energy and the overall energy change. A curved line shows the energy as the reaction goes on. Section 4.6.1.4 adds that a catalyst gives a different pathway with a lower activation energy. OCR Gateway C3.2 and NGSS HS-PS1-4 cover the same ideas.",
+   "Activation energy is the minimum energy that colliding particles must have to react. It is measured from the reactants to the top of the curve. The overall energy change, ΔH, is products minus reactants. It is negative when energy goes out to the surroundings (exothermic) and positive when energy is taken in (endothermic). The peak must lie above both levels, so the activation energy of an endothermic reaction is always bigger than its ΔH. Measured from the products, the hump gives the activation energy of the reverse reaction.",
+   "Common mistakes: measuring Ea from zero or from the products; drawing the ΔH arrow from the peak; giving ΔH the wrong sign, or an arrow that points the wrong way; thinking a catalyst lowers the products or changes ΔH; drawing an endothermic hump lower than the products; and thinking a more exothermic reaction must be faster. The rate depends on the activation energy, not on ΔH.",
+   "In the lab, students drag the products line and the peak on a true 0 to 300 kJ/mol scale. They hit a target Ea and ΔH, first for an exothermic and then an endothermic reaction. They tap the levels where each arrow starts and ends. Then they lower a catalysed hump while the ends stay locked, and compare three profiles on one scale. Be careful with the last task: the highest peak on the axis is not always the largest Ea."
+  ]
+ },
+ "practice": [
+  {
+   "type": "numeric",
+   "id": "p1",
+   "prompt": "On a reaction profile the reactants are at {r} kJ/mol and the peak is at {=r+e} kJ/mol. What is the activation energy, in kJ/mol?",
+   "answer": "e",
+   "params": {
+    "r": [
+     50,
+     150
+    ],
+    "e": [
+     40,
+     120
+    ]
+   },
+   "hint": "Measure the hump from the reactants, not from zero: peak minus reactants.",
+   "explain": "Ea = {=r+e} − {r} = {e} kJ/mol. The value {=r+e} is the peak's height above zero, which is not the activation energy."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "The reactants are at {r} kJ/mol and the products are at {=r-d} kJ/mol. What is ΔH, in kJ/mol? (Give the sign.)",
+   "answer": "-d",
+   "params": {
+    "r": [
+     150,
+     250
+    ],
+    "d": [
+     30,
+     120
+    ]
+   },
+   "hint": "ΔH is products minus reactants. Lower products give a negative value.",
+   "explain": "ΔH = {=r-d} − {r} = −{d} kJ/mol. It is negative because energy is given out: the reaction is exothermic."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "On a profile the products are higher than the reactants. What does the reaction do to the temperature of the surroundings?",
+   "choices": [
+    "It lowers it: the reaction is endothermic",
+    "It raises it: the reaction is exothermic",
+    "Nothing, because the hump is higher than both"
+   ],
+   "answer": 0,
+   "hint": "Higher products means the products store more energy. Where did that energy come from?",
+   "explain": "Energy was taken in from the surroundings, so they cool down. ΔH is positive: endothermic."
+  },
+  {
+   "type": "mc",
+   "id": "p4",
+   "prompt": "A catalyst is added to a reaction. Which part of the reaction profile changes?",
+   "choices": [
+    "The height of the hump, so Ea is lower",
+    "The energy of the products, so ΔH is bigger",
+    "Both the reactants and the products move down"
+   ],
+   "answer": 0,
+   "hint": "A catalyst provides a different route between the same reactants and products.",
+   "explain": "Only the hump is lower. The reactants and products are the same substances, so their energies and ΔH do not change."
+  },
+  {
+   "type": "numeric",
+   "id": "p5",
+   "prompt": "An endothermic reaction has reactants at 100 kJ/mol, products at {=100+d} kJ/mol and a peak at {=100+d+g} kJ/mol. What is the activation energy, in kJ/mol?",
+   "answer": "d+g",
+   "params": {
+    "d": [
+     20,
+     80
+    ],
+    "g": [
+     20,
+     60
+    ]
+   },
+   "hint": "Measure from the reactants at 100, not from the products.",
+   "explain": "Ea = {=100+d+g} − 100 = {=d+g} kJ/mol, which is bigger than ΔH = +{d}, as it must be for an endothermic reaction."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "What does the activation energy on a reaction profile show?",
+    "choices": [
+     "The minimum energy colliding particles need to react",
+     "The total energy given out by the reaction",
+     "The energy of the products"
+    ],
+    "answer": 0,
+    "hint": "Think about what the particles must get over before any products form.",
+    "explain": "Ea is the height of the hump above the reactants: the least energy a collision needs for the reaction to happen."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Where does the ΔH arrow start and end?",
+    "choices": [
+     "From the reactants to the products",
+     "From the peak to the products",
+     "From zero to the products"
+    ],
+    "answer": 0,
+    "hint": "ΔH is the overall change from start to finish.",
+    "explain": "ΔH runs from the reactants' level to the products' level. The hump does not affect it."
+   },
+   {
+    "type": "numeric",
+    "id": "m3",
+    "prompt": "Reactants {r} kJ/mol, peak {=r+e} kJ/mol, products {=r-d} kJ/mol. What is the activation energy, in kJ/mol?",
+    "answer": "e",
+    "params": {
+     "r": [
+      150,
+      160
+     ],
+     "e": [
+      40,
+      80
+     ],
+     "d": [
+      40,
+      80
+     ]
+    },
+    "hint": "Ignore the products for Ea. Peak minus reactants.",
+    "explain": "Ea = {=r+e} − {r} = {e} kJ/mol. Measuring from the products would give {=e+d}, the Ea of the reverse reaction."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "An endothermic reaction has ΔH = +60 kJ/mol. Which activation energy is possible?",
+    "choices": [
+     "95 kJ/mol",
+     "40 kJ/mol",
+     "0 kJ/mol"
+    ],
+    "answer": 0,
+    "hint": "The peak must be above the products, which are 60 above the reactants.",
+    "explain": "Ea must be more than ΔH for an endothermic reaction, so only 95 kJ/mol is possible."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Reaction X has Ea = 50 kJ/mol and ΔH = −30 kJ/mol. Reaction Y has Ea = 140 kJ/mol and ΔH = −250 kJ/mol. At the same temperature, which is likely faster?",
+    "choices": [
+     "X, because its activation energy is smaller",
+     "Y, because it gives out more energy",
+     "Neither: both are exothermic, so the rates are equal"
+    ],
+    "answer": 0,
+    "hint": "Which number decides how many collisions have enough energy?",
+    "explain": "With a smaller hump, more collisions have enough energy, so X is faster. ΔH tells you how much energy is given out, not how fast."
+   },
+   {
+    "type": "numeric",
+    "id": "m6",
+    "prompt": "Without a catalyst Ea is {e} kJ/mol. A catalyst lowers the peak by {k} kJ/mol. What is Ea with the catalyst, in kJ/mol?",
+    "answer": "e-k",
+    "params": {
+     "e": [
+      100,
+      180
+     ],
+     "k": [
+      20,
+      60
+     ]
+    },
+    "hint": "The reactants stay where they are; only the peak comes down.",
+    "explain": "Ea = {e} − {k} = {=e-k} kJ/mol. ΔH is unchanged because the reactants and products are unchanged."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "On a profile the products are drawn 90 kJ/mol below the reactants. Which is correct?",
+    "choices": [
+     "ΔH = −90 kJ/mol and the surroundings warm up",
+     "ΔH = +90 kJ/mol and the surroundings warm up",
+     "ΔH = −90 kJ/mol and the surroundings cool down"
+    ],
+    "answer": 0,
+    "hint": "Lower products means energy left the chemicals. Where did it go?",
+    "explain": "The energy went to the surroundings, so they warm up, and ΔH = products − reactants = −90 kJ/mol."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Why does every reaction profile have a hump, even for an exothermic reaction?",
+    "choices": [
+     "Bonds must start to break before new bonds form, and that needs energy",
+     "The products always have more energy than the reactants",
+     "The catalyst adds energy to the reaction"
+    ],
+    "answer": 0,
+    "hint": "What has to happen to the reactant bonds first?",
+    "explain": "Energy is needed to start breaking bonds, so the curve rises before it falls. That climb is the activation energy."
+   }
+  ]
+ }
+}
