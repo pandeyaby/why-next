@@ -1,0 +1,255 @@
+{
+ "topicId": "mt_NFJ9z7AvKG",
+ "title": "Quadratic functions and parabolas",
+ "audience": "learner",
+ "keyIdea": "The graph of y = ax² + bx + c is a parabola. The sign of a sets the direction: a > 0 opens up (∪) with a minimum, a < 0 opens down (∩) with a maximum, and a bigger |a| makes it narrower. It crosses the y-axis at (0, c). It crosses the x-axis at the roots, where y = 0. It is symmetric about the line x = −b ÷ 2a, which is halfway between the roots, and the vertex (turning point) sits on that line: for y = x² − 6x + 5 the axis is x = 3 and the vertex is (3, −4). To plot one, make a table of values, square first (so (−2)² = 4), and join the points with a smooth curve.",
+ "familyTip": "Throw a ball to each other and watch its path: it rises, turns at a highest point and falls the same way, like a ∩ parabola. Ask your teenager where the turning point was and whether the path looked the same on both sides.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Which way does each parabola open? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Opens up (∪)",
+    "Opens down (∩)"
+   ],
+   "items": [
+    [
+     "y = x² − 4x + 1",
+     0
+    ],
+    [
+     "y = −x² + 9",
+     1
+    ],
+    [
+     "y = 3 − 2x²",
+     1
+    ],
+    [
+     "y = 0.5x² − 7",
+     0
+    ],
+    [
+     "y = −(x − 1)(x − 5)",
+     1
+    ],
+    [
+     "y = (x + 2)(x − 3)",
+     0
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagparab",
+  "caption": "Flagship lab: plot from a table, change a, drag the axis and find the vertex, mark intercepts and roots, slide c for 2, 1 or 0 roots.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "A quadratic has an x² term, like y = x² − 2x − 3. Its graph is a curve called a parabola. To draw one, make a table. Pick some x values, work out y for each, plot the points, and join them with a smooth curve, not straight lines.",
+   "Square first, and watch the signs. At x = −2, x² is (−2)² = 4, not −4, and −2x is +4. So y = 4 + 4 − 3 = 5. The y values in the table come in matching pairs. That shows the curve is symmetric.",
+   "The number a in front of x² sets the shape. If a is positive, the curve opens up like ∪ and has a lowest point. If a is negative, it opens down like ∩ and has a highest point. A bigger a, ignoring the sign, makes it narrower.",
+   "The curve meets the y-axis where x = 0, so y = c. It meets the x-axis at the roots, where y = 0. The axis of symmetry is the line x = −b ÷ 2a. It sits halfway between the roots. The vertex, or turning point, is on that line. Put its x into the equation to get its y."
+  ],
+  "adult": [
+   "Ages 14 to 16. This covers GCSE work on quadratic graphs (AQA 8300 A11 and A12): plotting from a table, and finding roots, intercepts and turning points. It also covers CCSS F-IF.7a and F-IF.4. Key words: quadratic, parabola, vertex, turning point, maximum, minimum, axis of symmetry, root, intercept.",
+   "For y = ax² + bx + c, the axis is x = −b ÷ 2a. That is the mean of the two roots when there are two. The vertex has that x value. For y = x² − 6x + 5 the axis is x = 6 ÷ 2 = 3 and the vertex is (3, −4). Factorising gives the roots: (x + 4)(x − 2) = 0 means x = −4 or x = 2.",
+   "Common mistakes: squaring a negative to a negative, as in (−2)² = −4. Joining points with straight lines. Thinking c or the size of a sets the direction, when only the sign of a does. Using x = b, or x = −b without halving, for the axis. Flipping the signs of the roots, as in (x + 4) giving 4. Putting the y-intercept at (c, 0).",
+   "In the lab your student fills a table for y = x² − 2x − 3 and plots seven points. They try six values of a. They drag a line until its mirror image lands on the curve, then tap the vertex. They mark the intercepts of y = x² + 2x − 8. Then they slide c in y = x² − 2x + c to see 2, 1 and 0 roots."
+  ]
+ },
+ "practice": [
+  {
+   "type": "numeric",
+   "id": "p1",
+   "prompt": "For y = x² − 2x − 3, what is y when x = {n}?",
+   "answer": "n*n-2*n-3",
+   "params": {
+    "n": [
+     -3,
+     4
+    ]
+   },
+   "hint": "Square first, then do −2x, then take away 3. A negative squared is positive.",
+   "explain": "({n})² − 2 × ({n}) − 3 = {=n*n} − ({=2*n}) − 3 = {=n*n-2*n-3}."
+  },
+  {
+   "type": "mc",
+   "id": "p2",
+   "prompt": "Which way does y = −2x² + 3x + 1 open?",
+   "choices": [
+    "Down (∩), with a maximum",
+    "Up (∪), with a minimum",
+    "It depends on c"
+   ],
+   "answer": 0,
+   "hint": "Only the sign of a, the number in front of x², sets the direction.",
+   "explain": "a = −2 is negative, so the parabola opens down and its vertex is a maximum. c only moves it up or down."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "What is the axis of symmetry of y = x² − {=2*k}x + 7? Give the x value.",
+   "answer": "k",
+   "params": {
+    "k": [
+     1,
+     6
+    ]
+   },
+   "hint": "Use x = −b ÷ 2a. Here a = 1 and b = −{=2*k}.",
+   "explain": "x = −(−{=2*k}) ÷ (2 × 1) = {=2*k} ÷ 2 = {k}. Keep the minus sign and remember to halve."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "Where does y = x² + {b}x + {c} cross the y-axis? Give the y value.",
+   "answer": "c",
+   "params": {
+    "b": [
+     1,
+     9
+    ],
+    "c": [
+     2,
+     9
+    ]
+   },
+   "hint": "On the y-axis, x = 0. What is left when every x term is 0?",
+   "explain": "At x = 0, y = 0 + 0 + {c} = {c}, so the y-intercept is (0, {c})."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "What are the roots of y = (x − 3)(x + 5)?",
+   "choices": [
+    "x = 3 and x = −5",
+    "x = −3 and x = 5",
+    "x = 3 only"
+   ],
+   "answer": 0,
+   "hint": "Set each bracket equal to 0 and solve.",
+   "explain": "x − 3 = 0 gives x = 3, and x + 5 = 0 gives x = −5. The sign in the bracket flips in the root."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "numeric",
+    "id": "m1",
+    "prompt": "A parabola has roots x = {p} and x = {=p+2*k}. What is its axis of symmetry? Give the x value.",
+    "answer": "p+k",
+    "params": {
+     "p": [
+      -5,
+      1
+     ],
+     "k": [
+      1,
+      4
+     ]
+    },
+    "hint": "The axis is halfway between the roots: add them and halve.",
+    "explain": "({p} + {=p+2*k}) ÷ 2 = {=2*p+2*k} ÷ 2 = {=p+k}."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Which parabola is the narrowest?",
+    "choices": [
+     "y = 3x²",
+     "y = x²",
+     "y = 0.2x²"
+    ],
+    "answer": 0,
+    "hint": "Try x = 1 in each. Which climbs fastest?",
+    "explain": "At x = 1 they give 3, 1 and 0.2. The biggest |a| climbs fastest, so y = 3x² is the narrowest."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "What is the vertex of y = x² − 4x + 1?",
+    "choices": [
+     "(2, −3)",
+     "(−2, 13)",
+     "(4, 1)"
+    ],
+    "answer": 0,
+    "hint": "Find the axis x = −b ÷ 2a first, then put that x into the equation.",
+    "explain": "x = 4 ÷ 2 = 2, and y = 4 − 8 + 1 = −3. So the vertex is (2, −3), a minimum because a > 0."
+   },
+   {
+    "type": "numeric",
+    "id": "m4",
+    "prompt": "y = −x² + {=2*k}x. What is the maximum value of y?",
+    "answer": "k*k",
+    "params": {
+     "k": [
+      1,
+      6
+     ]
+    },
+    "hint": "The maximum is at the vertex. Its x is −b ÷ 2a = {k}.",
+    "explain": "x = −{=2*k} ÷ (2 × −1) = {k}. Then y = −{=k*k} + {=2*k*k} = {=k*k}."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "How many real roots does y = x² + 4 have?",
+    "choices": [
+     "None",
+     "Two: x = 2 and x = −2",
+     "One: x = 4"
+    ],
+    "answer": 0,
+    "hint": "Its vertex is (0, 4) and it opens up. Does it reach the x-axis?",
+    "explain": "The lowest point is (0, 4), above the x-axis, and the curve opens up, so it never meets the x-axis: no real roots."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Ali says the axis of symmetry of y = x² − 6x + 8 is x = 6. What is his slip?",
+    "choices": [
+     "He did not halve: x = 6 ÷ 2 = 3",
+     "There is no slip",
+     "The axis should be x = 8"
+    ],
+    "answer": 0,
+    "hint": "Use x = −b ÷ 2a with a = 1.",
+    "explain": "x = 6 ÷ (2 × 1) = 3. The roots are 2 and 4, and 3 is halfway between them."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "A table for a quadratic: x = 0, 1, 2, 3, 4 gives y = 5, 2, 1, 2, 5. Where is the vertex?",
+    "choices": [
+     "(2, 1)",
+     "(0, 5)",
+     "(1, 2)"
+    ],
+    "answer": 0,
+    "hint": "Look for where the y values start to repeat in pairs.",
+    "explain": "The y values mirror around x = 2 (2 and 2, 5 and 5), so the vertex is (2, 1), the lowest point."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Where does y = x² − 5x + 6 cross the y-axis?",
+    "choices": [
+     "(0, 6)",
+     "(6, 0)",
+     "(0, −5)"
+    ],
+    "answer": 0,
+    "hint": "On the y-axis x is 0, so every x term vanishes. What is left?",
+    "explain": "At x = 0, y = 6, so the point is (0, 6). (6, 0) would be on the x-axis."
+   }
+  ]
+ }
+}
