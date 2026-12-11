@@ -79,3 +79,5 @@ def extend(CLUSTERS):
     CLUSTERS[("Empathy & Social Awareness", 3)] = CLUSTERS[("Empathy & Social Awareness", 3)][:-1] + ", and to know the people whose jobs help us, such as doctors, firefighters, police officers, vets, librarians and postal workers, and that anyone can do these jobs."
     # wave 70
     CLUSTERS[("Learning to Learn", 6)] = CLUSTERS[("Learning to Learn", 6)][:-1] + ", and to pick a just-right challenge: too easy when every try is right first go, too hard when they are stuck even with a hint, and just right when they slip on some and can fix them, then move up or down a level."
+    # wave 71
+    CLUSTERS[("Responsible Decision-Making", 4)] = CLUSTERS[("Responsible Decision-Making", 4)][:-1] + ", and to stop and ask a grown-up before they tap a pop-up, a button to buy coins or gems, or a message from someone they do not know, and to turn the screen over and tell a grown-up if something upsetting appears."

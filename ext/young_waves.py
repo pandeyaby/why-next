@@ -62,3 +62,4 @@ import src_young67  # noqa: F401  (wave 67: young Science, milk teeth and adult 
 import src_young68  # noqa: F401  (wave 68: Maths function machines and English homographs, ages 8-11)
 import src_young69  # noqa: F401  (wave 69: young PSD, people who help us: who does which job)
 import src_young70  # noqa: F401  (wave 70: Learning to Learn, too easy, just right, too hard: picking a challenge)
+import src_young71  # noqa: F401  (wave 71: young PSD, stop and ask before you tap: pop-ups, buying and messages)
