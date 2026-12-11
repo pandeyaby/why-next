@@ -61,3 +61,4 @@ import src_young66  # noqa: F401  (wave 66: Learning to Learn catching your mind
 import src_young67  # noqa: F401  (wave 67: young Science, milk teeth and adult teeth, why a wobbly tooth falls out)
 import src_young68  # noqa: F401  (wave 68: Maths function machines and English homographs, ages 8-11)
 import src_young69  # noqa: F401  (wave 69: young PSD, people who help us: who does which job)
+import src_young70  # noqa: F401  (wave 70: Learning to Learn, too easy, just right, too hard: picking a challenge)

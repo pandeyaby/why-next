@@ -77,3 +77,5 @@ def extend(CLUSTERS):
     CLUSTERS[("Phonics & Word Reading", 8)] = "Your child is learning to read homographs, words spelt the same but said two ways, such as a tear in your eye and a tear in your coat: they read to the end of the sentence, use the other words as clues, self-correct when it does not make sense, and move the stress in pairs like a REcord and to reCORD."
     # wave 69
     CLUSTERS[("Empathy & Social Awareness", 3)] = CLUSTERS[("Empathy & Social Awareness", 3)][:-1] + ", and to know the people whose jobs help us, such as doctors, firefighters, police officers, vets, librarians and postal workers, and that anyone can do these jobs."
+    # wave 70
+    CLUSTERS[("Learning to Learn", 6)] = CLUSTERS[("Learning to Learn", 6)][:-1] + ", and to pick a just-right challenge: too easy when every try is right first go, too hard when they are stuck even with a hint, and just right when they slip on some and can fix them, then move up or down a level."
