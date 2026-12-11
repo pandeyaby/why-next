@@ -64,3 +64,4 @@ import src_young69  # noqa: F401  (wave 69: young PSD, people who help us: who d
 import src_young70  # noqa: F401  (wave 70: Learning to Learn, too easy, just right, too hard: picking a challenge)
 import src_young71  # noqa: F401  (wave 71: young PSD, stop and ask before you tap: pop-ups, buying and messages)
 import src_young72  # noqa: F401  (wave 72: English riddles and jokes, one word, two meanings, ages 8-9)
+import src_young73  # noqa: F401  (wave 73: young Science bird beaks, Learning to Learn the generation effect)

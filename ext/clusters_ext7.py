@@ -83,3 +83,6 @@ def extend(CLUSTERS):
     CLUSTERS[("Responsible Decision-Making", 4)] = CLUSTERS[("Responsible Decision-Making", 4)][:-1] + ", and to stop and ask a grown-up before they tap a pop-up, a button to buy coins or gems, or a message from someone they do not know, and to turn the screen over and tell a grown-up if something upsetting appears."
     # wave 72
     CLUSTERS[("English Thinking", 8)] = CLUSTERS[("English Thinking", 8)][:-1] + ", and to get and make riddles and jokes that play with a word's two meanings, finding the trick word and saying both meanings."
+    # wave 73
+    CLUSTERS[("Ecosystems & Habitats", 5)] = CLUSTERS[("Ecosystems & Habitats", 5)][:-1] + ", and that a bird's beak shape fits its food: short and thick to crack seeds, long and thin to sip nectar, hooked to tear meat, and wide and flat to sieve food from water."
+    CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to make a word from a clue instead of just reading it, because words you make yourself stick better, then check the answer straight away."
