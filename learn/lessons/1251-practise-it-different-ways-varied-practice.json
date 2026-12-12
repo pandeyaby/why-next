@@ -1,0 +1,260 @@
+{
+ "topicId": "mt_oOe-Lej4SG",
+ "title": "Practise it different ways: varied practice",
+ "audience": "family",
+ "keyIdea": "When you practise a skill, change it a little each time, around what you want to get good at: a bit nearer and a bit further, a new sentence, a new spot. Then you can work out new ones you never tried. In a bean-bag study, 8-year-olds who practised at 2 and 4 feet threw better at 3 feet than children who only practised at 3 feet. Practice in different ways can feel harder and get fewer right that day, but it helps more later.",
+ "familyTip": "Next time your child practises something, ask: 'How could we change it a little each go?' Throw a ball a bit nearer, then a bit further. Write a spelling word in three different sentences. Then test the in-between one together, and talk about how it felt.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Mia is learning to play a tune. Is each one practice in different ways, or the same way every time? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Different ways",
+    "Same way every time"
+   ],
+   "items": [
+    [
+     "Play it slow, then fast",
+     0
+    ],
+    [
+     "Play it at the same speed ten times",
+     1
+    ],
+    [
+     "Play it loud, then soft",
+     0
+    ],
+    [
+     "Play only the first line again and again",
+     1
+    ],
+    [
+     "Start from the middle, then from the end",
+     0
+    ],
+    [
+     "Always start at the very top",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagvarpr",
+  "caption": "Flagship lab: find the pushes for 2 and 4 steps, work out 3, plan goes for test day, rerun the 1978 study, sort practice.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "To get good at a skill, you practise. But how you practise matters. You can do it the same way every time. Or you can change it a little each go.",
+   "Throw a bean bag at 2 steps. Then throw it at 4 steps. Each one needs its own push. Further needs a harder push. Now put the hoop at 3 steps. You never tried 3. But you can work it out. Use a push in the middle.",
+   "In a real study, 8-year-olds threw bean bags. One group only threw at 3 feet. The other group threw at 2 feet and 4 feet. Then both groups threw at 3 feet. The 2 and 4 group did better! They had never thrown at 3 feet.",
+   "Changing it can feel harder. You may get fewer right that day. That is OK. It helps you later, when the task is new. Try it with words too. Write a new word in three different sentences."
+  ],
+  "adult": [
+   "Ages 7 to 8. Varied practice (also called variable practice) means practising one skill under a few different conditions around the goal, such as nearer and further, faster and slower, or different sentences, instead of repeating one fixed version. Key words: practice, varied, same way, target, in-between, test.",
+   "The best-known study is Kerr and Booth (1978, Perceptual and Motor Skills 46). Children aged 8 and 12 threw bean bags at a target without seeing where they landed, but were told the result after each throw. The 8-year-old specific group practised at 3 feet; the varied group practised at 2 and 4 feet and never at 3. Tested at 3 feet, the varied group did significantly better. Schema theory (Schmidt 1975) explains this: trying several distances teaches the rule linking push to distance, so in-between distances can be worked out.",
+   "The idea reaches beyond throwing. Goode, Geraci and Roediger (2008, Psychonomic Bulletin and Review 15) found that solving different jumbles of the same word helped more on a new jumble than solving one jumble three times. Be careful not to oversell it: an adult replication (Willey and Liu 2018, Vision Research) found a smaller advantage that faded after two weeks. Vary around the real goal, not far away from it.",
+   "Common mistakes: judging practice by how many you get right that day, thinking a skill only works in the exact way you practised it, and copying the same thing many times in a row. In the lab your child drags a bean bag to find the push for 2 and 4 steps, works out 3 steps from their notebook, plans six practice goes for test day, sets up the 1978 study and sorts school practice into different ways or the same way."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Mo wants to land a bean bag in a hoop at 3 steps on sports day. Which practice helps most?",
+   "choices": [
+    "Throw at 2 steps and at 4 steps",
+    "Throw only at 3 steps, lots of times",
+    "Throw at 20 steps"
+   ],
+   "answer": 0,
+   "hint": "Which practice goes a bit nearer and a bit further than the hoop?",
+   "explain": "Throwing at 2 and 4 steps teaches how the push changes with distance, so 3 steps can be worked out. In the 1978 study this beat practising only at 3."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "Your notebook says 2 steps needs push {a} and 4 steps needs push {=a+4}. What push should land 3 steps?",
+   "answer": "a+2",
+   "params": {
+    "a": [
+     2,
+     8
+    ]
+   },
+   "hint": "3 steps is in the middle of 2 and 4, so find the push in the middle of the two pushes.",
+   "explain": "The middle of {a} and {=a+4} is {=a+2}, so push {=a+2} should land 3 steps."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "Ava practises in different ways and lands fewer in the hoop than Sam today. What does that mean?",
+   "choices": [
+    "Her practice may still help her more later",
+    "Her practice is not working",
+    "She should only throw at one spot"
+   ],
+   "answer": 0,
+   "hint": "Is the score in practice the same as the score on test day?",
+   "explain": "Varied practice often feels harder and scores lower while you practise, but it can help more when the task is new."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "Each push notch carries the bean bag half a step. How many steps does push {p} go?",
+   "answer": "p/2",
+   "params": {
+    "p": [
+     4,
+     12
+    ]
+   },
+   "hint": "Half a step for each notch: share the push by 2.",
+   "explain": "{p} notches of half a step is {p} ÷ 2 = {=p/2} steps."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Which is practising a spelling in different ways?",
+   "choices": [
+    "Write it in three different sentences",
+    "Copy it ten times in a row",
+    "Look at it for a long time"
+   ],
+   "answer": 0,
+   "hint": "Which one changes how you use the word each time?",
+   "explain": "Three sentences use the word in three ways. Copying it ten times is the same way every time."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "In the 1978 bean-bag study, which group threw better at 3 feet?",
+    "choices": [
+     "The group that practised at 2 and 4 feet",
+     "The group that practised only at 3 feet",
+     "Both groups were just the same"
+    ],
+    "answer": 0,
+    "hint": "The surprise was that one group won at a distance it never practised.",
+    "explain": "The varied group, who practised at 2 and 4 feet, did better at 3 feet than the group who practised only at 3 feet."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "You only practised at 2 steps and 4 steps. Can you land 3 steps?",
+    "choices": [
+     "Yes: use a push in the middle",
+     "No: I never practised 3 steps",
+     "Yes: use my 4-step push"
+    ],
+    "answer": 0,
+    "hint": "3 steps sits between the two distances you tried.",
+    "explain": "You can work out an in-between distance from the two on each side: a push in the middle of your two pushes."
+   },
+   {
+    "type": "numeric",
+    "id": "m3",
+    "prompt": "Sam does {n} kicks from the left, {n} from the middle and {n} from the right. How many kicks is that?",
+    "answer": "3*n",
+    "params": {
+     "n": [
+      2,
+      6
+     ]
+    },
+    "hint": "Three spots, with the same number of kicks at each spot.",
+    "explain": "{n} + {n} + {n} = {=3*n} kicks, from three different spots around the goal."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Which one is practice in different ways?",
+    "choices": [
+     "Kick at the goal from the left, the middle and the right",
+     "Kick from the same spot every time",
+     "Watch someone else kick"
+    ],
+    "answer": 0,
+    "hint": "Which one changes the spot each time?",
+    "explain": "Changing the spot around the goal is varied practice. The same spot every time teaches only one kick."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "You can land 2 steps and 3 steps. The hoop moves to 6 steps. What is likely?",
+    "choices": [
+     "You need a new, harder push",
+     "Your 3-step push will reach it",
+     "Any push will do"
+    ],
+    "answer": 0,
+    "hint": "Is 6 steps between the distances you tried, or past them?",
+    "explain": "6 steps is further than anything you practised, so you need a harder push you have not tried yet."
+   },
+   {
+    "type": "numeric",
+    "id": "m6",
+    "prompt": "Ava has {g} practice goes. She does half at 2 steps and half at 4 steps. How many goes at 4 steps?",
+    "answer": "g/2",
+    "params": {
+     "g": [
+      4,
+      12
+     ]
+    },
+    "where": "g%2==0",
+    "hint": "Half of the goes go to each distance.",
+    "explain": "Half of {g} is {=g/2}, so {=g/2} goes at 4 steps."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Why can practice in different ways feel harder?",
+    "choices": [
+     "You have to change what you do each go",
+     "It is the wrong way to practise",
+     "It never helps"
+    ],
+    "answer": 0,
+    "hint": "Think about the push: does it stay the same, or change?",
+    "explain": "Each go needs a new push or a new way, so you get fewer right that day. The extra work is what helps later."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Leo wants to learn 7 x 8 = 56. Which is practice in different ways?",
+    "choices": [
+     "Say 7 x 8, then 8 x 7, then 56 shared into 7s",
+     "Say 7 x 8 = 56 ten times",
+     "Read it once"
+    ],
+    "answer": 0,
+    "hint": "Which one turns the same fact round in different ways?",
+    "explain": "Turning the fact round three ways is varied practice. Saying the same words ten times is the same way every time."
+   },
+   {
+    "type": "mc",
+    "id": "m9",
+    "prompt": "Mia practises throwing only at 3 steps. On test day the hoops are at 2, 3 and 4 steps. Which can she be sure to land?",
+    "choices": [
+     "Only the 3-step hoop",
+     "All three hoops",
+     "None of them"
+    ],
+    "answer": 0,
+    "hint": "Which push did she practise?",
+    "explain": "She only knows the push for 3 steps. Practice nearer and further would let her work out 2 and 4 steps too."
+   }
+  ]
+ }
+}
