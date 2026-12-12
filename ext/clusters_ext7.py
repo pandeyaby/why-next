@@ -90,3 +90,6 @@ def extend(CLUSTERS):
     CLUSTERS[("Responsible Decision-Making", 8)] = CLUSTERS[("Responsible Decision-Making", 8)][:-1] + ", and how to make a strong password from three random words, keep it secret from everyone but a parent or carer, and use a different one for important accounts."
     # wave 75
     CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and keeping a chat going for many turns: waiting for their turn, talking about the same thing, and asking a question back."
+    # wave 76
+    CLUSTERS[("Responsible Decision-Making", 6)] = CLUSTERS[("Responsible Decision-Making", 6)][:-1] + ", and how to stay safe around cars backing out: white lights at the back mean a car may move backwards, a driver cannot see a small child behind it, and driveways and car parks are not places to play."
+    CLUSTERS[("Learning to Learn", 7)] = CLUSTERS[("Learning to Learn", 7)][:-1] + ", and to practise a skill in a few different ways, a bit nearer and a bit further, so they can do it in new ways too, even though it feels harder while they practise."
