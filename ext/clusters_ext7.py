@@ -86,3 +86,5 @@ def extend(CLUSTERS):
     # wave 73
     CLUSTERS[("Ecosystems & Habitats", 5)] = CLUSTERS[("Ecosystems & Habitats", 5)][:-1] + ", and that a bird's beak shape fits its food: short and thick to crack seeds, long and thin to sip nectar, hooked to tear meat, and wide and flat to sieve food from water."
     CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to make a word from a clue instead of just reading it, because words you make yourself stick better, then check the answer straight away."
+    # wave 74
+    CLUSTERS[("Responsible Decision-Making", 8)] = CLUSTERS[("Responsible Decision-Making", 8)][:-1] + ", and how to make a strong password from three random words, keep it secret from everyone but a parent or carer, and use a different one for important accounts."
