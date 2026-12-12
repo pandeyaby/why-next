@@ -1,0 +1,262 @@
+{
+ "topicId": "mt_svFa6_mjO_",
+ "title": "Circles: circumference and area",
+ "audience": "learner",
+ "keyIdea": "The circumference of any circle is π times its diameter: C = πd, or C = 2πr because the diameter is two radii. π is about 3.14, so one turn of a wheel covers just over 3 of its diameters. The area is A = πr²: cut a circle into thin slices and lay them top to tail, and you get a near-rectangle πr long (half the circumference) and r high. Square the radius, not the diameter. Double the radius and the circumference doubles, but the area is 4 times as big. For a shape with a semicircle end, add half of πd to the outside straight edges; the line where the parts join is inside, so it is not part of the perimeter.",
+ "familyTip": "Find a round lid, a tin or a plate. Wrap a string round it and mark it, then lay the string along a ruler and measure the distance across. Divide the first by the second together: you should get about 3.1 every time, whatever the size.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Does each one give a circumference (a length) or an area? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Circumference (cm)",
+    "Area (cm²)"
+   ],
+   "items": [
+    [
+     "π × 8",
+     0
+    ],
+    [
+     "2 × π × 3",
+     0
+    ],
+    [
+     "π × 3²",
+     1
+    ],
+    [
+     "3.14 × 5 × 5",
+     1
+    ],
+    [
+     "The distance round a bike wheel",
+     0
+    ],
+    [
+     "The paint to cover a round table top",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagcircum",
+  "caption": "Flagship lab: roll wheels one turn, hit target circumferences, slice a circle into πr², double the radius, and measure a shape with a round end.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "The circumference is the distance all the way round a circle. The diameter is the distance across, through the centre. Roll a wheel one full turn and it goes just over 3 times its diameter. This is true for every circle, big or small.",
+   "That number is called π (pi). It is about 3.14, and its digits go on for ever. So C = π × d. The radius is half the diameter, so d = 2r and you can also write C = 2πr. A wheel 50 cm across rolls about 3.14 × 50 = 157 cm in one turn.",
+   "The area is the space inside, in square units like cm². Cut a circle into thin slices and lay them top to tail. You get a shape close to a rectangle. Its height is one radius. Its long side is half the crust, which is half of 2πr, so πr. Area = πr × r = πr².",
+   "Square the radius, not the diameter. If d = 10 cm, then r = 5 cm and A = π × 25 ≈ 78.5 cm². If you double the radius, the circumference doubles. But the area is 2 × 2 = 4 times as big. For a shape with a round end, add up the edges on the outside. The line where a semicircle meets a rectangle is inside, so leave it out."
+  ],
+  "adult": [
+   "Ages 12 to 14. This is KS3 geometry (DfE 2013: calculate the perimeter and area of circles, with formulae) and CCSS 7.G.4 (know the formulas for circumference and area, and give an informal derivation of how they are related). Key words: circumference, diameter, radius, π, semicircle, composite shape, perimeter, square units.",
+   "C ÷ d is the same for every circle; that constant is π ≈ 3.14159. The slices argument gives A = πr²: n equal sectors laid top to tail form a shape whose base tends to half the circumference, πr, and whose height tends to r as n grows. Area scales with the square of length, so doubling r multiplies A by 4. A semicircle of diameter d has perimeter ½πd + d.",
+   "Common mistakes: using the radius in C = πd, or the diameter in A = πr² (giving 4 times the area). Mixing up 2πr and πr². Treating doubling r as doubling A. Forgetting the straight edge of a semicircle, or counting a joining line that is inside a composite shape. Giving an area in cm. Multiplying by π when you should divide (d = C ÷ π). Be careful with rounding: keep π on the calculator and round only at the end.",
+   "In the lab your student rolls wheels 2, 3 and 4 cm across and reads C ÷ d ≈ 3.14 from each. They drag a radius to hit circumferences of 31.4 cm and 18.8 cm, with a named reply for a radius-for-diameter slip. They cut a circle into 4 to 32 slices and choose the base of the near-rectangle. They watch C and A as r goes from 2 to 4. Then they tap the outside edges of a rectangle with a semicircle end and pick its area."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "How do you find the circumference and the area of a circle from its radius?",
+   "choices": [
+    "C = 2πr and A = πr²",
+    "C = πr and A = 2πr",
+    "C = πr² and A = 2πr"
+   ],
+   "answer": 0,
+   "hint": "The circumference is π times the diameter, and the diameter is 2r. The area squares the radius.",
+   "explain": "C = πd = 2πr is a length round the circle. A = πr² is the space inside, in square units."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "A wheel has diameter {d} cm. Using π ≈ 3.14, how far does it roll in one full turn, in cm?",
+   "answer": "314*d/100",
+   "tolerance": 0.01,
+   "params": {
+    "d": [
+     10,
+     80
+    ]
+   },
+   "hint": "One turn rolls out the circumference: C = π × d.",
+   "explain": "C = 3.14 × {d} = {=314*d/100} cm."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "A circle has radius {r} cm. Its area is kπ cm². What is k?",
+   "answer": "r*r",
+   "params": {
+    "r": [
+     2,
+     12
+    ]
+   },
+   "hint": "A = πr². Square the radius.",
+   "explain": "A = π × {r}² = {=r*r}π cm², so k = {=r*r}."
+  },
+  {
+   "type": "mc",
+   "id": "p4",
+   "prompt": "A circle has diameter 12 cm. What is its area?",
+   "choices": [
+    "36π cm²",
+    "144π cm²",
+    "12π cm²"
+   ],
+   "answer": 0,
+   "hint": "Halve the diameter first to get the radius.",
+   "explain": "r = 6, so A = π × 6² = 36π ≈ 113 cm². 144π squares the diameter, and 12π is the circumference."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "The radius of a circle is doubled. What happens to its area?",
+   "choices": [
+    "It is 4 times as big",
+    "It doubles",
+    "It stays the same"
+   ],
+   "answer": 0,
+   "hint": "The radius is used twice in r × r.",
+   "explain": "Doubling r gives (2r)² = 4r², so the area is 4 times as big. The circumference only doubles."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "numeric",
+    "id": "m1",
+    "prompt": "A circle has radius {r} cm. Its circumference is kπ cm. What is k?",
+    "answer": "2*r",
+    "params": {
+     "r": [
+      3,
+      15
+     ]
+    },
+    "hint": "C = 2πr: double the radius.",
+    "explain": "C = 2 × π × {r} = {=2*r}π cm, so k = {=2*r}."
+   },
+   {
+    "type": "numeric",
+    "id": "m2",
+    "prompt": "A circle has circumference {c}π cm. What is its diameter, in cm?",
+    "answer": "c",
+    "params": {
+     "c": [
+      4,
+      30
+     ]
+    },
+    "hint": "C = π × d, so divide the circumference by π.",
+    "explain": "{c}π ÷ π = {c}, so the diameter is {c} cm and the radius is {=c/2} cm."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "A semicircle has diameter 10 cm. Which is its perimeter?",
+    "choices": [
+     "5π + 10 cm",
+     "5π cm",
+     "10π + 10 cm"
+    ],
+    "answer": 0,
+    "hint": "Half the curve, plus the straight edge across.",
+    "explain": "The curve is ½ × π × 10 = 5π ≈ 15.7 cm. Add the straight edge, 10 cm, so about 25.7 cm."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "A circle is cut into many thin slices laid top to tail. The shape is close to a rectangle. How long is its base?",
+    "choices": [
+     "πr, half the circumference",
+     "2πr, the whole circumference",
+     "r, one radius"
+    ],
+    "answer": 0,
+    "hint": "Half the crust is along the bottom and half along the top.",
+    "explain": "The base is half of 2πr, so πr. The height is r, so the area is πr × r = πr²."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "A rectangle 8 cm by 4 cm has a semicircle on one 4 cm end. What should the perimeter include?",
+    "choices": [
+     "8 + 8 + 4 + half of π × 4",
+     "8 + 8 + 4 + 4 + half of π × 4",
+     "8 + 4 + π × 4"
+    ],
+    "answer": 0,
+    "hint": "Only edges on the outside count. Is the line where the semicircle joins on the outside?",
+    "explain": "The joining line is inside the shape, so it is left out: 8 + 8 + 4 + 2π ≈ 26.3 cm."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Which unit can the area of a circle be measured in?",
+    "choices": [
+     "m²",
+     "m",
+     "m³"
+    ],
+    "answer": 0,
+    "hint": "Area counts how many squares cover the inside.",
+    "explain": "Area is in square units, like m² or cm². Circumference is a length, in m or cm."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "For every circle, the circumference divided by the diameter is…",
+    "choices": [
+     "π, about 3.14",
+     "2, because d = 2r",
+     "It depends on the size of the circle"
+    ],
+    "answer": 0,
+    "hint": "Think of the wheels in the lab: small and big.",
+    "explain": "C ÷ d is the same for every circle. That number is π ≈ 3.14."
+   },
+   {
+    "type": "numeric",
+    "id": "m8",
+    "prompt": "A round pond has diameter {d} m. Its area is kπ m². What is k?",
+    "answer": "d*d/4",
+    "params": {
+     "d": [
+      2,
+      20
+     ]
+    },
+    "where": "d%2==0",
+    "hint": "Halve the diameter to get the radius, then square it.",
+    "explain": "r = {=d/2} m, so A = π × {=d/2}² = {=d*d/4}π m²."
+   },
+   {
+    "type": "mc",
+    "id": "m9",
+    "prompt": "Ali says a circle of radius 3 cm has area 6π cm². What did he do?",
+    "choices": [
+     "He found 2πr, the circumference",
+     "He squared the diameter",
+     "He used π = 3"
+    ],
+    "answer": 0,
+    "hint": "Work out 2 × π × 3 and π × 3².",
+    "explain": "2π × 3 = 6π is the circumference. The area is π × 3² = 9π ≈ 28.3 cm²."
+   }
+  ]
+ }
+}

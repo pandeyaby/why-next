@@ -1,0 +1,49 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Every number was recomputed: π × 2, 3, 4 = 6.28, 9.42, 12.57 (C ÷ d = 3.14 each); target 31.4 cm needs r = 5 and 18.8 cm needs r = 3 with π ≈ 3.14 (the slip r = 10 gives π × r = 31.4); r = 2 gives C 12.6 cm and A 12.6 cm², r = 4 gives C 25.1 cm and A 50.3 cm² (4 times); the composite 10 by 6 with a d = 6 semicircle has perimeter 26 + 3π = 35.4 cm and area 60 + 4.5π = 74.1 cm² (slips 88.3 for a whole circle, 116.5 for ½π6²). Formulas C = πd = 2πr and A = πr² and the sector-rearrangement derivation match KS3 (DfE 2013) and CCSS 7.G.4. Practice p2 uses 3.14 × d exactly as the prompt states."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Targets the documented circle slips: radius used in C = πd (radius scene names it when π × r hits the target; challenge tag 'radius'), diameter squared in πr² (tags 'dsq', p4, m8), 2πr confused with πr² (tag 'twopir', m9 Ali), area assumed to double when r doubles (scale prediction, tag 'double', p5), multiplying by π instead of dividing to get d (tag 'times'), a semicircle's straight edge forgotten (tag 'nodiam', m3), the inner joining line counted in a composite perimeter (shape scene reply, m5), and area given in cm (tag 'units', m6)."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "flagcircum is built on this topic's own mechanisms: a wheel that rolls along a measured track and unrolls its rim into 3 diameters and a bit, a radius handle checked against target circumferences, a circle cut into 4 to 32 sectors re-laid top to tail into a near-rectangle πr by r, live C and A bars as r changes, and hit-testing of the outside edges of a rectangle-plus-semicircle. None of this could be relabelled for another topic; lab_distinct passes under 30% against every flagship lab including flagcircp (parts of a circle) and flagarc (sectors)."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "The learner discovers π by rolling three different wheels and reading C ÷ d ≈ 3.14 each time before the text names it; finds that the diameter, not the radius, goes into πd by missing the target with r = 10; sees the near-rectangle appear as the slice count rises and chooses its base (πr) before the area formula is stated; watches the area bar grow four times when r doubles; and builds a composite perimeter edge by edge, where the dashed join line is refused with a reason."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Four predictions each with a tempting wrong option that the lab then disproves: '20 cm: twice across' (the track shows just over 3 diameters), 'π × 5' for r = 5 (the radius scene shows π × 10), 'Triangle' for slices laid top to tail (32 slices form a near-rectangle), and 'It doubles' for the area when r doubles (bars show 12.6 to 50.3 cm²)."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Seven rotating challenge questions; every wrong option has its own tag and reply: twice, radius, twopir, dsq, halved, times, nodiam, half, double, units and circ, each naming the slip and giving the corrected working (for example 'Square the radius, not the diameter ... 5² = 25, not 10² = 100'). In-lab scenes add specific replies for the π × r slip, too small or too big a radius, the whole-crust base, the r base, the joining line, a whole circle added and the diameter squared."
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Kid paragraphs use short sentences, define circumference, diameter, radius and π with a wheel example, show one worked number each (3.14 × 50 = 157 cm; π × 25 ≈ 78.5 cm²) and keep the slice argument to four steps; validate_lessons passes the learner and adult readability limits. Lab banners are two lines or fewer at 360 px."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Each kid sentence gives a definition, the C rule, the A derivation, the square-the-radius rule, the scaling fact or the composite-perimeter rule; adult paragraphs give the curriculum codes and key words, the derivation and scaling, the eight common mistakes and the lab walkthrough. The content gate finds no filler phrases and the explanation is under 12% shared with any other lesson, including Parts of a circle and Arc length and sector area."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked on 360 px screenshots in light and dark and on a 1200 px desktop: wheel chips are 44 px high and full width in thirds, the largest wheel now stops inside the track after one turn, d bars sit above the tick numbers, the slice row keeps its r label inside the canvas, area chips are full-width thirds, and banners wrap to two or three lines. walk.cjs passes on iPhone 13."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every canvas action has a button twin (wheel picks and Roll one full turn, Radius − 1 / + 1 and Check, slice counts and base choices, r = 1 to 6, Tick or Untick each edge including the dashed line, and area choices); each result is spoken through the live region and set as the canvas aria-label; axe is clean in both themes on desktop and iPhone 13. Canvas text colour pairs measure 4.57:1 or better in light and 6.49:1 or better in dark."
+  }
+ },
+ "sources": [
+  "Department for Education (2013). Mathematics programmes of study: key stage 3 (geometry and measures: calculate and solve problems involving perimeters and areas of circles)",
+  "Common Core State Standards for Mathematics, 7.G.4: know the formulas for the area and circumference of a circle and use them to solve problems; give an informal derivation of the relationship between the circumference and area of a circle",
+  "Hart, K. M. (ed.) (1981). Children's Understanding of Mathematics: 11-16 (CSMS), on length and area confusions and scaling errors"
+ ]
+}
