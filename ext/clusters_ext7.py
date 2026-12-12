@@ -88,3 +88,5 @@ def extend(CLUSTERS):
     CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to make a word from a clue instead of just reading it, because words you make yourself stick better, then check the answer straight away."
     # wave 74
     CLUSTERS[("Responsible Decision-Making", 8)] = CLUSTERS[("Responsible Decision-Making", 8)][:-1] + ", and how to make a strong password from three random words, keep it secret from everyone but a parent or carer, and use a different one for important accounts."
+    # wave 75
+    CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and keeping a chat going for many turns: waiting for their turn, talking about the same thing, and asking a question back."

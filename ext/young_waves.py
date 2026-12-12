@@ -66,3 +66,4 @@ import src_young71  # noqa: F401  (wave 71: young PSD, stop and ask before you t
 import src_young72  # noqa: F401  (wave 72: English riddles and jokes, one word, two meanings, ages 8-9)
 import src_young73  # noqa: F401  (wave 73: young Science bird beaks, Learning to Learn the generation effect)
 import src_young74  # noqa: F401  (wave 74: young PSD, strong passwords: three random words, ages 8-9)
+import src_young75  # noqa: F401  (wave 75: young English, keeping a chat going: my turn, your turn, ages 3-4)
