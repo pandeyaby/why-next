@@ -1,0 +1,259 @@
+{
+ "topicId": "mt_esFFrRsdZE",
+ "title": "Keeping a chat going: my turn, your turn",
+ "audience": "family",
+ "keyIdea": "A chat goes back and forth, like passing a ball: one friend talks, then the other, so wait until your friend stops. A good turn is about the same thing your friend just said. Just 'Yes' or a jump to something else stops the chat. Say a bit more, and ask a question back, and your friend gets another turn. To start a chat, go close, say hi and your friend's name, then ask about what they are doing.",
+ "familyTip": "At tea time, play 'keep the chat going': say one thing about your day, then ask your child a question. Count the turns on your fingers together. If your child just says 'yes', smile and ask, 'And what about you?' so they hear how to hand the turn back.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Bea says: I lost my tooth! Is each reply about the same thing or something else? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Same thing",
+    "Something else"
+   ],
+   "items": [
+    [
+     "Did it hurt?",
+     0
+    ],
+    [
+     "I like pizza.",
+     1
+    ],
+    [
+     "Can I see the gap?",
+     0
+    ],
+    [
+     "Look, a plane!",
+     1
+    ],
+    [
+     "My tooth is wobbly too!",
+     0
+    ],
+    [
+     "Where is my car?",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagchat",
+  "caption": "Flagship lab: pass the chat ball, sort same thing from something else, say a bit more, ask one back and start a chat.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "A chat is like passing a ball. Bea talks. Then Pip talks. Then Bea talks again. That is my turn, your turn. Wait until your friend stops. If you both talk at once, no one can hear.",
+   "Talk about the same thing. Bea says, \"I have a puppy!\" Pip says, \"What is your puppy called?\" That is the same thing. \"I like trains\" is not. It stops the chat.",
+   "Say a bit more. Bea asks, \"Do you like cake?\" Just \"Yes\" stops the chat. \"Yes! I like jam cake\" keeps it going.",
+   "Ask one back. Bea says, \"I made a sandcastle.\" Pip asks, \"How big was it?\" Now Bea has a turn again. To start a chat, go close and say, \"Hi, Bea!\" Then ask, \"What are you making?\""
+  ],
+  "adult": [
+   "Ages 3 to 4. DfE Development Matters (2021) says 3 and 4 year olds can start a conversation with an adult or a friend and continue it for many turns. The EYFS Early Learning Goal for Listening, Attention and Understanding asks children to hold a conversation in back-and-forth exchanges. Key words: conversation, turn, turn-taking, staying on topic, reply, question.",
+   "Back-and-forth talk matters more than the number of words a child hears. Romeo and colleagues (2018) counted adult and child conversational turns at home. A turn is each time the talker changes. More turns went with better language scores and more activity in Broca's area, a language region of the brain, in 4 to 6 year olds. Harvard's Center on the Developing Child calls this serve and return.",
+   "Common mistakes are normal at this age: talking over someone who has paused to think, jumping to their own topic, one-word answers, never asking a question back, and starting a chat by shouting from across the room. Be careful not to turn it into a drill. Make a comment, ask a real question, then wait without jumping in. The Hanen Centre calls this Observe, Wait and Listen.",
+   "In the lab your child passes a chat ball to whoever talks next and waits while Bea finishes. They sort Pip's replies to 'I have a puppy!' into the same thing or something else. They pick replies that keep Bea's questions going while a chain counts the turns, then pick a question back so Bea gets a turn. Last, they put the steps for starting a chat in order."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Bea says: I have a puppy! What is a good turn for Pip?",
+   "choices": [
+    "What is your puppy called?",
+    "I like trains.",
+    "Look, a bus!"
+   ],
+   "answer": 0,
+   "hint": "Which one is about the puppy?",
+   "explain": "What is your puppy called? is about the puppy, so the chat keeps going. Trains and a bus are something else."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "Pip and Bea have had {n} turns. Pip asks a question back, and Bea answers it. How many turns now?",
+   "answer": "n+2",
+   "params": {
+    "n": [
+     2,
+     8
+    ]
+   },
+   "hint": "Pip's question is one more turn. Bea's answer is one more.",
+   "explain": "{n} + 1 + 1 = {=n+2} turns. Asking a question back gave Bea another turn."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "Bea asks: Do you like cake? Which reply keeps the chat going?",
+   "choices": [
+    "Yes! I like jam cake.",
+    "Yes.",
+    "I like cars."
+   ],
+   "answer": 0,
+   "hint": "Which one says yes and then a bit more?",
+   "explain": "Yes! I like jam cake. says a bit more, so Bea has something to talk about. Just Yes stops the chat, and cars is something else."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "Pip counts the turns on his fingers. He has {a} fingers up. Then Bea talks. How many turns is that?",
+   "answer": "a+1",
+   "params": {
+    "a": [
+     2,
+     8
+    ]
+   },
+   "hint": "Bea talking is one more turn.",
+   "explain": "{a} and 1 more is {=a+1} turns."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Pip wants to talk to Bea. She is far away, building. What does he do first?",
+   "choices": [
+    "Go close to Bea",
+    "Shout: LOOK AT ME!",
+    "Talk to her back"
+   ],
+   "answer": 0,
+   "hint": "How can Bea see and hear him?",
+   "explain": "Go close first. Then say hi and her name, and ask what she is making."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Bea is still talking. What does Pip do?",
+    "choices": [
+     "Wait until Bea stops",
+     "Talk now, so he does not forget",
+     "Talk louder than Bea"
+    ],
+    "answer": 0,
+    "hint": "Can anyone hear if two friends talk at once?",
+    "explain": "Wait until Bea stops. If two friends talk at once, no one can hear."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Pip has just talked. Whose turn is it now?",
+    "choices": [
+     "Bea's turn",
+     "Pip's turn again",
+     "No one's turn"
+    ],
+    "answer": 0,
+    "hint": "Turns go back and forth, like a ball. Who did not just talk?",
+    "explain": "Pip talked, so now it is Bea's turn. My turn, your turn."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Bea says: I made a sandcastle. Which reply gives Bea a turn?",
+    "choices": [
+     "Wow! How big was it?",
+     "Wow.",
+     "OK."
+    ],
+    "answer": 0,
+    "hint": "Which one asks Bea something?",
+    "explain": "How big was it? is a question, so Bea gets to answer. Wow or OK on its own stops the chat."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Bea says: I lost my tooth! Which reply is about something else?",
+    "choices": [
+     "Look, a plane!",
+     "Did it hurt?",
+     "Can I see the gap?"
+    ],
+    "answer": 0,
+    "hint": "Which one is not about the tooth?",
+    "explain": "A plane is something else. Did it hurt? and Can I see the gap? are about the tooth."
+   },
+   {
+    "type": "numeric",
+    "id": "m5",
+    "prompt": "Bea talks {n} times. Pip talks {n} times too. How many turns is that in all?",
+    "answer": "2*n",
+    "params": {
+     "n": [
+      2,
+      6
+     ]
+    },
+    "hint": "Add Bea's turns and Pip's turns.",
+    "explain": "{n} + {n} = {=2*n} turns."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Bea asks: What did you play today? Which reply keeps the chat going?",
+    "choices": [
+     "I played on the slide. It was fast!",
+     "Nothing.",
+     "My shoes are red."
+    ],
+    "answer": 0,
+    "hint": "Which one answers and says a bit more?",
+    "explain": "The slide answer tells Bea about Pip's day, so she can ask more. Nothing stops the chat, and red shoes are something else."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "Pip and Bea have had {n} turns. Then Pip just says Yes, and the chat stops. How many turns did the chat have?",
+    "answer": "n+1",
+    "params": {
+     "n": [
+      2,
+      8
+     ]
+    },
+    "hint": "Yes is one more turn, and then no more.",
+    "explain": "{n} and 1 more is {=n+1} turns. Just Yes stopped the chat."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "How does Pip start a chat with Bea?",
+    "choices": [
+     "Go close, say Hi, Bea!, then ask what she is making",
+     "Shout from far away",
+     "Start talking about his own toys"
+    ],
+    "answer": 0,
+    "hint": "Think: go close, hi and her name, then ask.",
+    "explain": "Going close and saying her name shows Bea that Pip is talking to her. Then a question gives her a turn."
+   },
+   {
+    "type": "mc",
+    "id": "m9",
+    "prompt": "Why does Pip ask Bea a question back?",
+    "choices": [
+     "So Bea gets a turn to talk",
+     "So the chat can stop",
+     "So he can talk again straight away"
+    ],
+    "answer": 0,
+    "hint": "What does Bea do when Pip asks her something?",
+    "explain": "A question hands the turn back. Bea answers, and the chat keeps going."
+   }
+  ]
+ }
+}
