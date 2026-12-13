@@ -1,0 +1,267 @@
+{
+ "topicId": "mt_oPBgGaJfoN",
+ "title": "The chain rule",
+ "audience": "learner",
+ "keyIdea": "A composite function puts one function inside another: in y = (3x + 2)⁵ the inner function is u = 3x + 2 and the outer is u⁵. To differentiate it, use the chain rule: dy/dx = dy/du × du/dx. Differentiate the outer function and leave the inside alone, then multiply by the derivative of the inside: 5(3x + 2)⁴ × 3 = 15(3x + 2)⁴. Rates in a chain multiply, they do not add.",
+ "familyTip": "Use gears or a bike: if the pedal turns once and the back wheel turns 3 times, and the wheel moves the bike 2 metres a turn, ask how far one pedal turn moves the bike. 3 × 2 = 6 metres is the chain rule. Then ask for the derivative of (2x + 1)³ and check they multiply by 2 at the end.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Which of these need the chain rule? A function needs it when another function sits inside it. Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Needs the chain rule",
+    "Does not"
+   ],
+   "items": [
+    [
+     "(3x + 2)⁵",
+     0
+    ],
+    [
+     "x⁵",
+     1
+    ],
+    [
+     "e^(x²)",
+     0
+    ],
+    [
+     "eˣ",
+     1
+    ],
+    [
+     "sin(4x)",
+     0
+    ],
+    [
+     "3x² + 2",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagchainr",
+  "caption": "Flagship lab: drag x along linked number lines, tap inner functions, build derivatives from cards, check the tangent on a graph and run the rule backwards.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Some functions have one function inside another. In (3x + 2)⁵, first you work out 3x + 2. Then you raise it to the power 5. The inside part, 3x + 2, is the inner function. Call it u. The power 5 is the outer function.",
+   "Think of a chain of rates. Say u grows 3 times as fast as x. Say y grows 4 times as fast as u. Then y grows 3 × 4 = 12 times as fast as x. The rates multiply. In symbols, dy/dx = dy/du × du/dx.",
+   "So to differentiate (3x + 2)⁵, do two steps. First treat the bracket as one thing: the power rule gives 5(3x + 2)⁴. Do not touch the inside. Then times by the derivative of the inside, which is 3. That gives 15(3x + 2)⁴.",
+   "It works for any outer function. The derivative of e^(x²) is e^(x²) × 2x. The derivative of sin(4x) is cos(4x) × 4. Check by eye: a wrong answer usually has no factor from the inside."
+  ],
+  "adult": [
+   "Ages 17 to 18, A-level Mathematics pure content (Edexcel 9MA0, AQA 7357 and OCR H240): differentiate using the chain rule, including with eˣ, sin x, cos x and powers. If y = f(u) and u = g(x), then dy/dx = dy/du × du/dx, or f′(g(x)) × g′(x). Key words: composite function, inner function, outer function, chain rule. The chain rule then feeds connected rates of change, implicit and parametric differentiation, and integration by substitution.",
+   "Why it holds: a small change δx gives a change δu in u, which gives a change δy in y. Then δy/δx = (δy/δu)(δu/δx), and the limit gives the rule when g is differentiable. For straight-line links the rates are constant. For curves they change from point to point, but at each point they still multiply.",
+   "Common mistakes: forgetting the inner derivative, so (3x + 2)⁵ gives 5(3x + 2)⁴; replacing the bracket with x, so it gives 5x⁴; differentiating inside the outer function, so e^(x²) gives e^(2x); treating eᵘ as a power, so it gives x²e^(x² − 1); and sign slips with cos. Be careful to keep the inside unchanged in the outer derivative. Checking an answer by differentiating (x²)³ = x⁶ both ways catches most slips.",
+   "In the lab the learner drags x along linked number lines and sees u and y move 3 and 12 times as far. They tap the inner function in five composites and build three derivatives from cards, where each wrong card names its slip. They then combine an outer and an inner function on a graph, where only f′(g(x)) × g′(x) gives the tangent and matches a measured slope. Last, they work back from four derivatives to the functions they came from."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "What is the derivative of (2x + 1)⁴?",
+   "choices": [
+    "8(2x + 1)³",
+    "4(2x + 1)³",
+    "8x³"
+   ],
+   "answer": 0,
+   "hint": "Outer: power rule on the bracket. Then times the derivative of 2x + 1.",
+   "explain": "4(2x + 1)³ × 2 = 8(2x + 1)³. 4(2x + 1)³ forgets the inner derivative, and 8x³ replaces the bracket with x."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "u changes {a} times as fast as x, and y changes {b} times as fast as u. What is dy/dx?",
+   "answer": "a*b",
+   "params": {
+    "a": [
+     2,
+     6
+    ],
+    "b": [
+     2,
+     6
+    ]
+   },
+   "hint": "dy/dx = dy/du × du/dx. Rates in a chain multiply.",
+   "explain": "dy/dx = {b} × {a} = {=a*b}. Adding the rates would give {=a+b}, which is wrong."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "What is the derivative of e^(5x)?",
+   "choices": [
+    "5e^(5x)",
+    "e^(5x)",
+    "5xe^(5x − 1)"
+   ],
+   "answer": 0,
+   "hint": "The outer function is eᵘ, whose derivative is eᵘ. The inner is 5x.",
+   "explain": "e^(5x) × 5 = 5e^(5x). e^(5x) alone forgets the inner derivative; 5xe^(5x − 1) treats eᵘ as a power."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "y = ({k}x + 1)². Find dy/dx at x = 0.",
+   "answer": "2*k",
+   "params": {
+    "k": [
+     2,
+     9
+    ]
+   },
+   "hint": "dy/dx = 2({k}x + 1) × {k}. Then put x = 0.",
+   "explain": "dy/dx = 2({k}x + 1) × {k}. At x = 0 the bracket is 1, so dy/dx = 2 × {k} = {=2*k}."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "In y = sin(x³), which is the inner function?",
+   "choices": [
+    "x³",
+    "sin u",
+    "3x²"
+   ],
+   "answer": 0,
+   "hint": "What is sin applied to? That bracket is the inner function.",
+   "explain": "sin is applied to x³, so u = x³ is the inner function and sin u is the outer. 3x² is du/dx, not u."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "What is the derivative of (4x − 3)⁶?",
+    "choices": [
+     "24(4x − 3)⁵",
+     "6(4x − 3)⁵",
+     "24x⁵"
+    ],
+    "answer": 0,
+    "hint": "Power rule on the bracket, then times the derivative of 4x − 3.",
+    "explain": "6(4x − 3)⁵ × 4 = 24(4x − 3)⁵. Keep the bracket; the 4 comes from the inside."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "What is the derivative of e^(x²)?",
+    "choices": [
+     "2xe^(x²)",
+     "e^(2x)",
+     "x²e^(x² − 1)"
+    ],
+    "answer": 0,
+    "hint": "Outer eᵘ stays as it is. Inner x² has derivative 2x.",
+    "explain": "e^(x²) × 2x = 2xe^(x²). e^(2x) differentiates inside the exponent; x²e^(x² − 1) wrongly uses the power rule."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "What is the derivative of cos(3x)?",
+    "choices": [
+     "−3sin(3x)",
+     "3sin(3x)",
+     "−sin(3x)"
+    ],
+    "answer": 0,
+    "hint": "The derivative of cos u is −sin u. The inner 3x gives a factor 3.",
+    "explain": "−sin(3x) × 3 = −3sin(3x). Watch the minus sign, and multiply by the inner derivative."
+   },
+   {
+    "type": "numeric",
+    "id": "m4",
+    "prompt": "y = ({a}x + 2)³. Find dy/dx at x = 0.",
+    "answer": "12*a",
+    "params": {
+     "a": [
+      1,
+      5
+     ]
+    },
+    "hint": "dy/dx = 3({a}x + 2)² × {a}. At x = 0 the bracket is 2.",
+    "explain": "dy/dx = 3 × 2² × {a} = 12 × {a} = {=12*a}."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "What is the derivative of √(1 + x²)?",
+    "choices": [
+     "x ÷ √(1 + x²)",
+     "1 ÷ (2√(1 + x²))",
+     "½(2x)^(−½)"
+    ],
+    "answer": 0,
+    "hint": "Write it as (1 + x²)^½. Power rule on the bracket, then times 2x.",
+    "explain": "½(1 + x²)^(−½) × 2x = x ÷ √(1 + x²). The second choice forgets the 2x; the third changes the inside."
+   },
+   {
+    "type": "numeric",
+    "id": "m6",
+    "prompt": "u = {a}x and y = {b}u. By how much does y change when x goes up by 1?",
+    "answer": "a*b",
+    "params": {
+     "a": [
+      2,
+      7
+     ],
+     "b": [
+      2,
+      7
+     ]
+    },
+    "hint": "x up by 1 moves u by {a}. Each unit of u moves y by {b}.",
+    "explain": "y changes by {b} × {a} = {=a*b}, so dy/dx = {=a*b}. The rates multiply."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Which function has derivative 6x(x² + 1)²?",
+    "choices": [
+     "(x² + 1)³",
+     "(x² + 1)²",
+     "2x(x² + 1)³"
+    ],
+    "answer": 0,
+    "hint": "Differentiate each choice. Which one gives 3(x² + 1)² × 2x?",
+    "explain": "d/dx (x² + 1)³ = 3(x² + 1)² × 2x = 6x(x² + 1)². The 2x is the inner derivative."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Why is the derivative of (3x + 2)⁵ not just 5(3x + 2)⁴?",
+    "choices": [
+     "It must be multiplied by du/dx = 3",
+     "The power should go up to 6",
+     "The bracket should become x"
+    ],
+    "answer": 0,
+    "hint": "dy/dx = dy/du × du/dx. Which part is missing?",
+    "explain": "5(3x + 2)⁴ is only dy/du. Multiplying by du/dx = 3 gives 15(3x + 2)⁴."
+   },
+   {
+    "type": "mc",
+    "id": "m9",
+    "prompt": "Check by expanding: (x²)³ = x⁶. What is its derivative at x = 1?",
+    "choices": [
+     "6",
+     "3",
+     "12"
+    ],
+    "answer": 0,
+    "hint": "6x⁵ at x = 1. The chain rule gives 3(x²)² × 2x, which must agree.",
+    "explain": "6x⁵ = 6 at x = 1, and 3(1)² × 2(1) = 6 too. Forgetting the 2x would give 3."
+   }
+  ]
+ }
+}
