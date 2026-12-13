@@ -98,3 +98,6 @@ def extend(CLUSTERS):
     # wave 78
     CLUSTERS[("Waves, Light & Sound", 4)] = CLUSTERS[("Waves, Light & Sound", 4)][:-1] + ", and when a rainbow appears: sunshine and rain at the same time, with the sun behind them and the rain in front, and the colours always in the same order, red at the top."
     CLUSTERS[("Responsible Decision-Making", 8)] = CLUSTERS[("Responsible Decision-Making", 8)][:-1] + ", and how to spot an advert online: look for a label such as Ad, Sponsored or #ad, know that the top search results are often paid for, and ask who paid and what it wants them to do."
+    # wave 79
+    CLUSTERS[("Organisms & Life Processes", 4)] = CLUSTERS[("Organisms & Life Processes", 4)][:-1] + ", and how to read animal footprints: count the toes, look for claw marks, webs and hooves, and see which way the toes point."
+    CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and, when they are stuck after a real try, to take an easy break and come back at a set time, so a wrong idea that keeps popping back can fade."

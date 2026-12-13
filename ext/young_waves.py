@@ -70,3 +70,4 @@ import src_young75  # noqa: F401  (wave 75: young English, keeping a chat going:
 import src_young76  # noqa: F401  (wave 76: young PSD reversing cars and driveways, Learning to Learn varied practice)
 import src_young77  # noqa: F401  (wave 77: young English, c or k? spelling the k sound: cat, kit and duck)
 import src_young78  # noqa: F401  (wave 78: young Science rainbows, PSD spotting adverts online)
+import src_young79  # noqa: F401  (wave 79: young Science, whose footprints? Learning to Learn incubation)
