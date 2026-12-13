@@ -95,3 +95,6 @@ def extend(CLUSTERS):
     CLUSTERS[("Learning to Learn", 7)] = CLUSTERS[("Learning to Learn", 7)][:-1] + ", and to practise a skill in a few different ways, a bit nearer and a bit further, so they can do it in new ways too, even though it feels harder while they practise."
     # wave 77
     CLUSTERS[("Phonics & Word Reading", 4)] = CLUSTERS[("Phonics & Word Reading", 4)][:-1] + ", and to choose c, k or ck for the k sound: c before a, o and u (cat, cup), k before e and i (kit, kettle), and ck after one short vowel at the end (duck)."
+    # wave 78
+    CLUSTERS[("Waves, Light & Sound", 4)] = CLUSTERS[("Waves, Light & Sound", 4)][:-1] + ", and when a rainbow appears: sunshine and rain at the same time, with the sun behind them and the rain in front, and the colours always in the same order, red at the top."
+    CLUSTERS[("Responsible Decision-Making", 8)] = CLUSTERS[("Responsible Decision-Making", 8)][:-1] + ", and how to spot an advert online: look for a label such as Ad, Sponsored or #ad, know that the top search results are often paid for, and ask who paid and what it wants them to do."
