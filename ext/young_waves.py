@@ -68,3 +68,4 @@ import src_young73  # noqa: F401  (wave 73: young Science bird beaks, Learning t
 import src_young74  # noqa: F401  (wave 74: young PSD, strong passwords: three random words, ages 8-9)
 import src_young75  # noqa: F401  (wave 75: young English, keeping a chat going: my turn, your turn, ages 3-4)
 import src_young76  # noqa: F401  (wave 76: young PSD reversing cars and driveways, Learning to Learn varied practice)
+import src_young77  # noqa: F401  (wave 77: young English, c or k? spelling the k sound: cat, kit and duck)

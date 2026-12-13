@@ -93,3 +93,5 @@ def extend(CLUSTERS):
     # wave 76
     CLUSTERS[("Responsible Decision-Making", 6)] = CLUSTERS[("Responsible Decision-Making", 6)][:-1] + ", and how to stay safe around cars backing out: white lights at the back mean a car may move backwards, a driver cannot see a small child behind it, and driveways and car parks are not places to play."
     CLUSTERS[("Learning to Learn", 7)] = CLUSTERS[("Learning to Learn", 7)][:-1] + ", and to practise a skill in a few different ways, a bit nearer and a bit further, so they can do it in new ways too, even though it feels harder while they practise."
+    # wave 77
+    CLUSTERS[("Phonics & Word Reading", 4)] = CLUSTERS[("Phonics & Word Reading", 4)][:-1] + ", and to choose c, k or ck for the k sound: c before a, o and u (cat, cup), k before e and i (kit, kettle), and ck after one short vowel at the end (duck)."
