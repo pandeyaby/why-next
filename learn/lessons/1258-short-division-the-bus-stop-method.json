@@ -1,0 +1,267 @@
+{
+ "topicId": "mt_MCu_SNg_OW",
+ "title": "Short division: the bus stop method",
+ "audience": "learner",
+ "keyIdea": "Short division shares a number one place at a time, starting with the biggest place on the left. Share the thousands, then the hundreds, tens and ones, and write each answer digit above its own digit in the bus stop. If some are left over in a place, swap them for ten of the next place down and share those too: the small carried digit shows the swap. If a place has too few to share, write 0 in the answer. What is left after the ones is the remainder, and it must be smaller than the divisor. Check by multiplying: answer × divisor + remainder = the number you started with.",
+ "familyTip": "Make 74p with seven 10p coins and four 1p coins, and share it between 3 people. Hand out the 10p coins first. Swap the left-over 10p for ten 1p coins, then share the pennies. Ask: how much does each person get, and how much is left? (24p each, 2p left.) Then write it as a bus stop together.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Is the first digit big enough to share? Sort each division by how many digits its answer has. Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "2-digit answer",
+    "3-digit answer"
+   ],
+   "items": [
+    [
+     "636 ÷ 6",
+     1
+    ],
+    [
+     "248 ÷ 4",
+     0
+    ],
+    [
+     "512 ÷ 8",
+     0
+    ],
+    [
+     "945 ÷ 5",
+     1
+    ],
+    [
+     "315 ÷ 7",
+     0
+    ],
+    [
+     "728 ÷ 2",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagbusstop",
+  "caption": "Flagship lab: share counters column by column, swap left-overs for the next place, find the zero in 618 ÷ 6 and check 125 ÷ 8 by multiplying.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Short division is a quick way to divide by a one-digit number. Write the number inside the bus stop and the number you divide by outside it. Then share one place at a time. Always start with the biggest place, on the left. For 639 ÷ 3, share the 6 hundreds first: 2 hundreds each. Then 3 tens: 1 ten each. Then 9 ones: 3 ones each. The answer is 213.",
+   "Sometimes a place does not share out exactly. For 856 ÷ 4, 5 tens shared by 4 gives 1 ten each, with 1 ten left over. Do not throw it away. Swap it for 10 ones. Now there are 16 ones to share, and 16 ÷ 4 = 4. Write a small 1 before the 6 to show the swap. 856 ÷ 4 = 214.",
+   "If a place has fewer than you are sharing between, that place gets 0. For 618 ÷ 6, 1 ten cannot be shared by 6, so write 0 in the tens place and swap the ten for ones: 18 ÷ 6 = 3. The answer is 103, not 13. The 0 holds the 3 in the ones place. If the very first digit is too small, write nothing there and swap: 2457 ÷ 6 starts with 24 hundreds, so the answer has 3 digits.",
+   "What is left after the ones is the remainder. It must be smaller than the number you divide by, or another share would fit. 125 ÷ 8 = 15 r 5. With sweets in bags of 8, that means 15 full bags and 5 sweets over. Check by multiplying back: 15 × 8 = 120, and 120 + 5 = 125."
+  ],
+  "adult": [
+   "Ages 9 to 10. The English national curriculum (DfE 2013) asks Year 5 pupils to divide numbers up to 4 digits by a one-digit number using the formal written method of short division and to interpret remainders appropriately for the context. Common Core 4.NBT.B.6 asks for the same quotients and remainders using strategies based on place value. Key words: dividend, divisor, quotient, remainder, exchange and place value.",
+   "Why it works: each digit stands for a number of thousands, hundreds, tens or ones. Sharing each place equally and then exchanging what is left for ten of the next place down is the same as dividing the whole number, because every exchange keeps the value the same. Starting with the largest place means every exchange moves down, never up. The written digits are a record of that sharing, which is why place value counters or coins are the best way in.",
+   "Common mistakes: dropping the zero when a place cannot be shared (618 ÷ 6 written as 13); not exchanging the left-over and treating each digit on its own; starting from the ones as in column addition; leaving a remainder bigger than the divisor; and giving 18 r 6 minibuses when the context needs 19. Be careful to line each quotient digit up above its own digit.",
+   "In the lab, pupils share 639 ÷ 3 with no exchange, swap a left-over ten in 856 ÷ 4, find the zero in 618 ÷ 6, see why 2457 ÷ 6 starts in the hundreds and gives 409 r 3, and pack 125 sweets into bags of 8, then check 15 × 8 + 5 = 125. Every tap and drag has a button twin."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Using short division (the bus stop method), what is 856 ÷ 4?",
+   "choices": [
+    "214",
+    "211 r 2",
+    "2014"
+   ],
+   "answer": 0,
+   "hint": "Share the 8 hundreds, then the 5 tens. Swap the left-over ten for 10 ones before you share the ones.",
+   "explain": "8 hundreds ÷ 4 = 2. 5 tens ÷ 4 = 1 with 1 ten left over, which becomes 10 ones. 16 ones ÷ 4 = 4. So 856 ÷ 4 = 214."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "Work out {=d*q} ÷ {d} using short division.",
+   "answer": "q",
+   "params": {
+    "d": [
+     3,
+     9
+    ],
+    "q": [
+     112,
+     987
+    ]
+   },
+   "hint": "Start with the biggest place on the left. Swap anything left over for ten of the next place.",
+   "explain": "{=d*q} ÷ {d} = {q}. Check by multiplying back: {q} × {d} = {=d*q}."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "{=8*k+5} sweets are packed into bags of 8. How many bags are full?",
+   "answer": "k",
+   "params": {
+    "k": [
+     11,
+     60
+    ]
+   },
+   "hint": "Divide {=8*k+5} by 8. The answer is the number of full bags; the remainder is what is left over.",
+   "explain": "{=8*k+5} ÷ 8 = {k} r 5, so {k} bags are full and 5 sweets are left over. Check: {k} × 8 + 5 = {=8*k+5}."
+  },
+  {
+   "type": "mc",
+   "id": "p4",
+   "prompt": "Work out 824 ÷ 4.",
+   "choices": [
+    "206",
+    "26",
+    "260"
+   ],
+   "answer": 0,
+   "hint": "How many tens does each group get when 2 tens are shared between 4?",
+   "explain": "8 hundreds ÷ 4 = 2. 2 tens cannot be shared by 4, so write 0 and swap them for 20 ones. 24 ones ÷ 4 = 6. So 824 ÷ 4 = 206."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Mia writes 47 ÷ 5 = 8 r 7. What should she notice?",
+   "choices": [
+    "7 is bigger than 5, so one more 5 fits: 9 r 2",
+    "Nothing, it is right",
+    "The remainder should be written first"
+   ],
+   "answer": 0,
+   "hint": "Compare the remainder with the number she divided by.",
+   "explain": "A remainder must be smaller than the divisor. 7 is more than 5, so another 5 fits: 47 ÷ 5 = 9 r 2. Check: 9 × 5 + 2 = 47."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "In short division, which place do you share first?",
+    "choices": [
+     "The biggest place, on the left",
+     "The ones, on the right",
+     "Any place you like"
+    ],
+    "answer": 0,
+    "hint": "Left-overs are swapped for the next place down, so where must you start?",
+    "explain": "Start with the biggest place on the left, so that anything left over can be swapped for the smaller place next to it."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "What is 721 ÷ 7?",
+    "choices": [
+     "103",
+     "13",
+     "130"
+    ],
+    "answer": 0,
+    "hint": "2 tens cannot be shared between 7. What goes in the tens place?",
+    "explain": "7 hundreds ÷ 7 = 1. 2 tens cannot be shared, so write 0 and swap them for 20 ones. 21 ones ÷ 7 = 3. 721 ÷ 7 = 103."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "What is 96 ÷ 4?",
+    "choices": [
+     "24",
+     "21 r 2",
+     "2 r 16"
+    ],
+    "answer": 0,
+    "hint": "9 tens ÷ 4 leaves 1 ten. Swap it for ones before you share the 6.",
+    "explain": "9 tens ÷ 4 = 2 with 1 ten left. Swap it for 10 ones: 16 ones ÷ 4 = 4. So 96 ÷ 4 = 24."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "How many digits does the answer to 3528 ÷ 7 have?",
+    "choices": [
+     "3",
+     "4",
+     "2"
+    ],
+    "answer": 0,
+    "hint": "Can 3 thousands be shared between 7 groups?",
+    "explain": "3 thousands cannot be shared by 7, so they become 35 hundreds. The answer starts in the hundreds: 3528 ÷ 7 = 504, which has 3 digits."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "150 children go on minibuses that seat 8 each. How many minibuses are needed?",
+    "choices": [
+     "19",
+     "18",
+     "18 r 6"
+    ],
+    "answer": 0,
+    "hint": "Work out 150 ÷ 8, then think about the 6 children left over.",
+    "explain": "150 ÷ 8 = 18 r 6. The 6 left-over children still need seats, so round up: 19 minibuses."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Which calculation checks that 4932 ÷ 6 = 822?",
+    "choices": [
+     "822 × 6",
+     "4932 × 6",
+     "822 + 6"
+    ],
+    "answer": 0,
+    "hint": "Multiplying undoes dividing. Which number do you multiply by 6?",
+    "explain": "Multiply the answer by the divisor: 822 × 6 = 4932, so the division is right."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "Work out {=6*q+3} ÷ 6 using short division. What is the remainder?",
+    "answer": "3",
+    "hint": "Share from the biggest place on the left, swapping what is left over. What is left after the ones?",
+    "explain": "{=6*q+3} ÷ 6 = {q} r 3. Check: {q} × 6 = {=6*q}, and {=6*q} + 3 = {=6*q+3}.",
+    "params": {
+     "q": [
+      101,
+      999
+     ]
+    }
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "In 856 ÷ 4, a small 1 is written next to the 6. What does it show?",
+    "choices": [
+     "1 ten was swapped for 10 ones, making 16 ones",
+     "1 is the remainder",
+     "The answer has a 1 in it"
+    ],
+    "answer": 0,
+    "hint": "Look at what was left over after sharing the tens.",
+    "explain": "5 tens ÷ 4 leaves 1 ten. It is swapped for 10 ones, so the small 1 next to the 6 shows there are 16 ones to share."
+   },
+   {
+    "type": "numeric",
+    "id": "m9",
+    "prompt": "Share {=d*q} counters equally between {d} groups. How many counters does each group get?",
+    "answer": "q",
+    "params": {
+     "d": [
+      2,
+      9
+     ],
+     "q": [
+      21,
+      99
+     ]
+    },
+    "hint": "Write {=d*q} inside the bus stop and {d} outside. Share from the biggest place on the left.",
+    "explain": "{=d*q} ÷ {d} = {q}, so each group gets {q}. Check: {q} × {d} = {=d*q}."
+   }
+  ]
+ }
+}
