@@ -1,0 +1,301 @@
+{
+ "topicId": "mt_8ePz3Ws_2y",
+ "title": "Venn and Carroll diagrams: sorting by two rules",
+ "audience": "family",
+ "keyIdea": "A Venn diagram sorts things by two rules at once. Draw a box with two circles that overlap. Each circle holds everything that fits one rule. The overlap holds things that fit both rules, like 6 for even and in the 3 times table. Things that fit neither rule still go in the box, outside both circles. A Carroll diagram sorts the same things in a grid, with a rule and its opposite on each side, such as even and not even. Each of its four boxes matches one part of the Venn diagram. Every thing has exactly one place.",
+ "familyTip": "Lay two hoops, scarves or loops of string on the floor so they overlap. Call one 'red' and the other 'has wheels'. Sort toys together: a red car goes in the middle, a blue car in the wheels hoop only, and a teddy that fits neither goes outside both hoops. Then ask: how many toys are red? Count the middle too.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Rules: even, and in the 3 times table. Put each number where it belongs. Drag each card, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Even only",
+    "Both: even and in the 3s",
+    "In the 3s only",
+    "Neither"
+   ],
+   "items": [
+    [
+     "4",
+     0
+    ],
+    [
+     "6",
+     1
+    ],
+    [
+     "9",
+     2
+    ],
+    [
+     "7",
+     3
+    ],
+    [
+     "12",
+     1
+    ],
+    [
+     "10",
+     0
+    ],
+    [
+     "3",
+     2
+    ],
+    [
+     "5",
+     3
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagvenn",
+  "caption": "Flagship lab: sort numbers and shapes on Venn and Carroll diagrams, match their parts, read a full diagram and crack two hidden rules.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Some things fit two rules at once. 6 is even. 6 is also in the 3 times table. A Venn diagram shows both rules in one picture. Draw a box with two circles that overlap. Put even numbers in one circle. Put numbers in the 3s in the other. 6 fits both rules, so it goes in the middle, where the circles overlap.",
+   "Some things fit no rule. 7 is not even and not in the 3s. It still goes in the box, but outside both circles. Every number has one place, and only one.",
+   "A Carroll diagram is a grid. Across the top it says Even and Not even. Down the side it says In the 3s and Not in the 3s. Each number goes in the box that fits both labels.",
+   "When you count a circle, count the middle part too. If the Even circle has 3 numbers on its own and 4 in the middle, then 7 numbers are even."
+  ],
+  "adult": [
+   "Ages 7 to 9. The primary National Curriculum for England (2013) does not name Venn or Carroll diagrams. Still, they are the usual tool for its sorting goals. In Year 2, pupils sort objects and shapes into groups. NCETM's Year 3 guidance asks children to sort numbers or shapes by two rules on Venn and Carroll diagrams. Venn diagrams become statutory at Key Stage 3, where they lead to set notation and probability.",
+   "A Venn diagram with two circles has four parts. There is rule A only, rule B only, and both, which is the overlap. The fourth part is neither: inside the box but outside both circles. The box stands for everything being sorted. A Carroll diagram, named after Lewis Carroll, splits the same things by a rule and its opposite on each side. So its four boxes match the four Venn parts one to one.",
+   "Common mistakes: putting a number that fits both rules in one circle only. Leaving off things that fit neither rule, or putting them outside the box. Counting only the outer part of a circle when asked how many fit a rule, though the overlap belongs to both circles. And thinking an empty part means the diagram is wrong, when it shows that nothing fits both rules.",
+   "In the lab your child drags numbers onto a Venn diagram for even and in the 3s. Then they sort shapes by 4 sides and a right angle, where two shapes fit neither rule. Next they sort numbers on a Carroll grid and match each box to its Venn part. Last they answer counting questions about a full diagram, and test rules until they find two hidden ones."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "The circles are Even and In the 3s. Where does 12 go on the Venn diagram?",
+   "choices": [
+    "In the overlap of the two circles",
+    "In the Even circle only",
+    "Outside both circles"
+   ],
+   "answer": 0,
+   "hint": "Test each rule on 12. Is it even? Is it in the 3 times table?",
+   "explain": "12 is even and 12 is in the 3s, so it fits both rules and goes in the overlap."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "The Even circle has {a} numbers on its own and {b} numbers in the overlap. How many numbers are even?",
+   "answer": "a+b",
+   "params": {
+    "a": [
+     2,
+     6
+    ],
+    "b": [
+     1,
+     4
+    ]
+   },
+   "hint": "The overlap is part of the Even circle too. Add both parts.",
+   "explain": "{a} + {b} = {=a+b}. The numbers in the overlap are even as well, so count them too."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "The circles are 4 sides and Right angle. A triangle has no right angle. Where does it go?",
+   "choices": [
+    "Inside the box, outside both circles",
+    "It is left off the diagram",
+    "In the overlap"
+   ],
+   "answer": 0,
+   "hint": "Does a triangle have 4 sides? Does this one have a right angle?",
+   "explain": "It fits neither rule, so it goes inside the box but outside both circles. Nothing is left off."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "There are {n} children. {a} like apples only, {b} like bananas only and {c} like both. How many like neither?",
+   "answer": "n-a-b-c",
+   "params": {
+    "n": [
+     20,
+     30
+    ],
+    "a": [
+     3,
+     6
+    ],
+    "b": [
+     2,
+     5
+    ],
+    "c": [
+     1,
+     4
+    ]
+   },
+   "hint": "Add up everyone who is inside a circle, then take that from all the children.",
+   "explain": "{a} + {b} + {c} = {=a+b+c} children are in a circle, so {n} - {=a+b+c} = {=n-a-b-c} like neither."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "A Carroll diagram has Even and Not even across the top. Where does 9 go?",
+   "choices": [
+    "In the Not even column",
+    "In the Even column",
+    "In both columns"
+   ],
+   "answer": 0,
+   "hint": "Is 9 even? A number goes in one column only.",
+   "explain": "9 is odd, so it is not even. It goes in the Not even column, and only there."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "The circles are Even and Less than 10. Where does 8 go?",
+    "choices": [
+     "In the overlap",
+     "In the Even circle only",
+     "In the Less than 10 circle only"
+    ],
+    "answer": 0,
+    "hint": "Check both rules: is 8 even, and is 8 less than 10?",
+    "explain": "8 is even and less than 10, so it fits both rules and sits in the overlap."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "The circles are Even and Less than 10. Where does 15 go?",
+    "choices": [
+     "Inside the box, outside both circles",
+     "In the Even circle only",
+     "Off the diagram"
+    ],
+    "answer": 0,
+    "hint": "15 is odd and it is not less than 10. How many rules does it fit?",
+    "explain": "15 fits neither rule, so it goes in the box but outside both circles."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Which Carroll box matches the overlap of a Venn diagram for Even and In the 3s?",
+    "choices": [
+     "The box for Even and In the 3s",
+     "The box for Not even and Not in the 3s",
+     "No box matches the overlap"
+    ],
+    "answer": 0,
+    "hint": "The overlap is for numbers that fit both rules.",
+    "explain": "The overlap fits both rules, and so does the Even and In the 3s box. Each Carroll box matches one Venn part."
+   },
+   {
+    "type": "numeric",
+    "id": "m4",
+    "prompt": "The In the 3s circle has {a} numbers on its own and {b} in the overlap. How many numbers are in the 3s?",
+    "answer": "a+b",
+    "params": {
+     "a": [
+      2,
+      5
+     ],
+     "b": [
+      1,
+      3
+     ]
+    },
+    "hint": "A whole circle includes its part of the overlap.",
+    "explain": "{a} + {b} = {=a+b}. The overlap numbers are in the 3s too, so they count."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "A circle holds 10, 20, 5 and 15. Which rule fits every number in it?",
+    "choices": [
+     "In the 5 times table",
+     "Even",
+     "Odd"
+    ],
+    "answer": 0,
+    "hint": "Test each rule on all four numbers, not just one.",
+    "explain": "All four are in the 5 times table. Even fails for 5 and 15, and odd fails for 10 and 20."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Nothing is in the overlap of a Venn diagram. What does that tell you?",
+    "choices": [
+     "No thing fits both rules",
+     "The diagram is wrong",
+     "Every thing fits both rules"
+    ],
+    "answer": 0,
+    "hint": "What sort of thing would go in the overlap?",
+    "explain": "An empty part still gives information: none of the things sorted fits both rules."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "A Venn diagram has {a} in one circle only, {b} in the other circle only, {c} in the overlap and {d} outside both. How many things are sorted?",
+    "answer": "a+b+c+d",
+    "params": {
+     "a": [
+      1,
+      5
+     ],
+     "b": [
+      2,
+      6
+     ],
+     "c": [
+      1,
+      3
+     ],
+     "d": [
+      0,
+      4
+     ]
+    },
+    "hint": "Every thing has one place, so add all four parts once each.",
+    "explain": "{a} + {b} + {c} + {d} = {=a+b+c+d}. Each thing is counted once, in its one place."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "The circles are 4 sides and Right angle. Where does a square go?",
+    "choices": [
+     "In the overlap",
+     "In the 4 sides circle only",
+     "In the Right angle circle only"
+    ],
+    "answer": 0,
+    "hint": "Count the sides of a square, then look at its corners.",
+    "explain": "A square has 4 sides and right angles, so it fits both rules and goes in the overlap."
+   },
+   {
+    "type": "mc",
+    "id": "m9",
+    "prompt": "Can one number go in two places on a Venn diagram?",
+    "choices": [
+     "No, each thing has exactly one place",
+     "Yes, once in each circle",
+     "Yes, if it fits neither rule"
+    ],
+    "answer": 0,
+    "hint": "Where do things go if they fit both rules?",
+    "explain": "A thing that fits both rules goes in the overlap, once. Every thing has exactly one place."
+   }
+  ]
+ }
+}

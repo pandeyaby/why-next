@@ -1,0 +1,50 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Every placement was checked by running the lab's own codeFor against the rules: 1 to 16 for even and in the 3s puts 6 and 12 (and only those of the cards) in the overlap; the shapes scene gives square and rectangle both, the right-angled triangle right angle only, the rhombus 4 sides only, and the equilateral-style triangle and regular hexagon neither. The read-the-diagram counts (4 even and less than 10, 7 even, 3 neither) were recounted by hand. Curriculum claims match the NCETM Year 3 statistics guidance (sort by two criteria on Venn and Carroll diagrams), DfE 2013 Year 2 sorting objectives and the statement that Venn diagrams become statutory at KS3; the Carroll diagram is correctly attributed to Lewis Carroll."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Targets the documented slips: a both-rules item put in one circle (prediction 1, place() message 'It fits both rules, so it goes in the overlap', challenge tag onecircle), neither items left off or dropped outside the box (prediction 2, the 'Everything goes inside the box' drop message, tags leaveout and outside), counting only the crescent of a circle (prediction 4, answer tips for 3 and 4, tags crescent and overlaponly), Carroll boxes thought to be a different sort (match scene, tags neitherbox and nomatch), a rule tested on one number only (guess scene counterexamples, tags oddrule and evenrule) and an empty region read as an error (tag emptybad)."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "flagvenn is built around a two-circle region model: regionAt() turns any drop point into A, B, overlap, neither or outside the box with circle tests, the same items are re-sorted on a Carroll grid whose four cells are mapped one to one onto Venn regions, regions are shaded with evenodd clipping, and the hidden-rule scene tests a chosen rule against every item inside and outside a circle. The gate measured it under 30% similar to every other flagship lab, and it could not be relabelled into another topic without rewriting the region logic."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "Each idea is found by doing: dragging 6 into the Even circle is refused with the reason, so the child discovers the overlap; the triangle with no right angle has nowhere to go until they drop it inside the box but outside the circles; sorting the same eight numbers on the Carroll grid and then matching boxes to Venn parts shows the two pictures are one sort; counting by tapping regions shows a circle includes its overlap; and picking Odd for the 5s circle is refuted by '10 is in this circle, but 10 is not odd'. The DONE text then confirms what was found."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Four predictions, each with a tempting wrong option the next task disproves: 'In the Even circle' for 6 (the drop is refused), 'Leave it off the diagram' for a triangle with no right angle (it must go in the box), 'Outside the grid' for 7 in a Carroll diagram (it has its own box), and '3' for how many are even (the task shows 3 + 4 = 7). A.reveal() names the child's locked-in choice and the right one when the task is done."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Eight challenge questions rotate their answer order, redraw a filled Venn or Carroll diagram, and each wrong option has its own message naming the slip (13 tags), e.g. 'The overlap is part of the Even circle too. Add them: 3 + 4 = 7.' and '10 and 20 are in the circle, and they are not odd. The rule must fit every number.' Three messages live in the lab and the rest in venn_art.js SLIP."
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "learn/readability.py gives the kid text Flesch-Kincaid 2.4 (family limit 5.0) and the adult text 5.5 (limit 10.0). Kid sentences are short and concrete ('7 is not even and not in the 3s.'), canvas messages are one or two sentences built from the rule phrases ('Yes: 4 is even and is not in the 3s, so it goes in the 'Even' circle only.'), and buttons are a few words (Even only, Both: the overlap, Neither: outside the circles)."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "No filler phrases (the content gate passes). Every paragraph teaches a rule or a slip: the kid text moves from two rules to the overlap, neither, the Carroll grid and counting a whole circle; the adult text gives the curriculum place, the four regions and the common mistakes; item hints say what to test and explanations give the worked count. Step texts are one or two short sentences."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked on iPhone 13 screenshots (390 px) in dark and light themes at every step before and after Show me: the box, both circles, labels and up to 15 number chips fit without overlap; the card tray, sorted count and banner text are readable; the match scene stacks the Carroll grid above the Venn diagram on phones and sits side by side on desktop (checked at 1200 px); answer and place buttons wrap below the canvas at 44 px tall."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Everything on the canvas has a button twin: four place buttons (or four Carroll box buttons), box and region buttons for matching, number buttons for the counting questions, circle and rule buttons for the hidden rules, and Start again. The canvas aria-label is rewritten after every action with describe(), which lists the card to sort or every region's numbers; messages go to the live region via c.say(). The pipeline walkthrough ran axe (WCAG 2.1 AA) in both themes on desktop and iPhone 13 with no violations and no console errors."
+  }
+ },
+ "sources": [
+  "NCETM National Curriculum Resource Tool, Statistics Year 3: children sort and classify objects, numbers or shapes according to two criteria, and display this work on Venn and Carroll diagrams",
+  "Department for Education (2013) National curriculum in England: mathematics programmes of study, Year 2 statistics and geometry (sorting by category and by shape properties); Key Stage 3 (Venn diagrams)",
+  "Department for Education (2020) Mathematics guidance: key stages 1 and 2 (non-statutory), Year 5 task placing 1 to 30 on a Venn diagram about factors and multiples",
+  "Shape properties: a square and a rectangle have four right angles; a rhombus that is not a square has no right angle; an equilateral triangle and a regular hexagon have no right angle"
+ ]
+}
