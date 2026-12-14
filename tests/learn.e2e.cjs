@@ -164,7 +164,7 @@ async function axe(p, label) {
     for (let i = 0; i < 8; i++) { await p.evaluate(() => select('mt_BXj4pfdhxO')); (await p.evaluate(() => LEARN_PANEL.cur().m)).filter(x => x.type === 'mc').forEach(x => pos.add(x.answer)) }
     assert.ok(pos.size >= 2, 'answer position never varies');
   });
-  await test('auto-drafted starters are hidden: an unwritten topic shows Coming soon with what to learn first', async () => {
+  await test('starter lessons stay hidden: an unwritten topic shows Coming soon with what to learn first', async () => {
     assert.strictEqual(await p.evaluate(() => DATA.nodes.filter(n => WN.flag(n.id)).length), 0);
     await p.evaluate(() => select(DATA.nodes.find(n => n.n === 'The Kekulé model of benzene').id));
     await p.waitForSelector('#learn.soon', { timeout: 10000 });
