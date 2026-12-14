@@ -41,9 +41,9 @@ EH = "Ecosystems & Habitats"
 
 # ---------------------------------------------------------------- English, ages 4-6 (pseudo-words)
 T("y81_alien", P, PW, "Real or alien? Reading made-up words", "4-6",
-  "Read made-up words (pseudo-words, which a phonics book or the Year 1 phonics screening check shows next to an alien) the same way as real words: say the sound for each letter or letter group from left to right and blend them, so vop is v-o-p and blim is b-l-i-m; spot two letters that make one sound in a made-up word too (shum is sh-u-m, 3 sounds, and cheet is ch-ee-t); never change a made-up word into a real word that looks like it (frop is not frog, and bist is not best), because every letter counts; and tell a real word from an alien word by asking whether it means something, not by how it looks",
+  "Read made-up words (pseudo-words, which a phonics book or the Year 1 phonics screening check shows next to an alien) the same way as real words: say the sound for each letter or letter group from left to right and blend them, so vop is v-o-p and blim is b-l-i-m; spot two letters that make one sound in a made-up word too (shum is sh-u-m, 3 sounds, and cheem is ch-ee-m); never change a made-up word into a real word that looks like it (frop is not frog, and bist is not best), because every letter counts; and tell a real word from an alien word by asking whether it means something, not by how it looks",
   ["Reads a made-up word such as vop or zid by saying each sound and blending, without guessing",
-   "Reads a digraph as one sound in a made-up word, such as sh in shum and ee in cheet",
+   "Reads a digraph as one sound in a made-up word, such as sh in shum and ee in cheem",
    "Reads frop as frop, not frog: does not change a made-up word into a real word that looks like it",
    "Sorts real words from alien words by asking whether the word means something"],
   "Write a few made-up words on paper, like vop, shum and blim, and draw a little alien next to each. Ask {{name}} to read the alien's name sound by sound. If they say a real word instead (frog for frop), point to the letter that changed and read it together.",
