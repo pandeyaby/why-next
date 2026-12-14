@@ -101,3 +101,5 @@ def extend(CLUSTERS):
     # wave 79
     CLUSTERS[("Organisms & Life Processes", 4)] = CLUSTERS[("Organisms & Life Processes", 4)][:-1] + ", and how to read animal footprints: count the toes, look for claw marks, webs and hooves, and see which way the toes point."
     CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and, when they are stuck after a real try, to take an easy break and come back at a set time, so a wrong idea that keeps popping back can fade."
+    # wave 80
+    CLUSTERS[("Friendship & Cooperation", 2)] = CLUSTERS[("Friendship & Cooperation", 2)][:-1] + ", and to say hello when someone comes and goodbye when they go, with a wave, a smile or their name."

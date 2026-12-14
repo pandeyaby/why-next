@@ -71,3 +71,4 @@ import src_young76  # noqa: F401  (wave 76: young PSD reversing cars and drivewa
 import src_young77  # noqa: F401  (wave 77: young English, c or k? spelling the k sound: cat, kit and duck)
 import src_young78  # noqa: F401  (wave 78: young Science rainbows, PSD spotting adverts online)
 import src_young79  # noqa: F401  (wave 79: young Science, whose footprints? Learning to Learn incubation)
+import src_young80  # noqa: F401  (wave 80: young PSD, saying hello and goodbye)
