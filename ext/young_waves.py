@@ -73,3 +73,4 @@ import src_young78  # noqa: F401  (wave 78: young Science rainbows, PSD spotting
 import src_young79  # noqa: F401  (wave 79: young Science, whose footprints? Learning to Learn incubation)
 import src_young80  # noqa: F401  (wave 80: young PSD, saying hello and goodbye)
 import src_young81  # noqa: F401  (wave 81: young English alien words, young Science eye position)
+import src_young82  # noqa: F401  (wave 82: young Maths, Venn and Carroll diagrams)

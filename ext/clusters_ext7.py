@@ -106,3 +106,5 @@ def extend(CLUSTERS):
     # wave 81
     CLUSTERS[("Phonics & Word Reading", 4)] = CLUSTERS[("Phonics & Word Reading", 4)][:-1] + ", and to read made-up alien words the same way as real ones, sound by sound, without changing them into a real word that looks like them (frop is not frog)."
     CLUSTERS[("Ecosystems & Habitats", 5)] = CLUSTERS[("Ecosystems & Habitats", 5)][:-1] + ", and why hunted animals such as rabbits have eyes on the sides to see all round, while hunters such as cats have eyes at the front to judge how far to pounce."
+    # wave 82
+    CLUSTERS[("Probability", 7)] = "Your child is learning to sort numbers, shapes and things by two rules at once on Venn and Carroll diagrams: the overlap holds what fits both rules, what fits neither goes outside the circles, and each Carroll box matches one Venn region."
