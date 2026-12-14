@@ -103,3 +103,6 @@ def extend(CLUSTERS):
     CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and, when they are stuck after a real try, to take an easy break and come back at a set time, so a wrong idea that keeps popping back can fade."
     # wave 80
     CLUSTERS[("Friendship & Cooperation", 2)] = CLUSTERS[("Friendship & Cooperation", 2)][:-1] + ", and to say hello when someone comes and goodbye when they go, with a wave, a smile or their name."
+    # wave 81
+    CLUSTERS[("Phonics & Word Reading", 4)] = CLUSTERS[("Phonics & Word Reading", 4)][:-1] + ", and to read made-up alien words the same way as real ones, sound by sound, without changing them into a real word that looks like them (frop is not frog)."
+    CLUSTERS[("Ecosystems & Habitats", 5)] = CLUSTERS[("Ecosystems & Habitats", 5)][:-1] + ", and why hunted animals such as rabbits have eyes on the sides to see all round, while hunters such as cats have eyes at the front to judge how far to pounce."
