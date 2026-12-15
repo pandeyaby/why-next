@@ -108,3 +108,6 @@ def extend(CLUSTERS):
     CLUSTERS[("Ecosystems & Habitats", 5)] = CLUSTERS[("Ecosystems & Habitats", 5)][:-1] + ", and why hunted animals such as rabbits have eyes on the sides to see all round, while hunters such as cats have eyes at the front to judge how far to pounce."
     # wave 82
     CLUSTERS[("Probability", 7)] = "Your child is learning to sort numbers, shapes and things by two rules at once on Venn and Carroll diagrams: the overlap holds what fits both rules, what fits neither goes outside the circles, and each Carroll box matches one Venn region."
+    # wave 83
+    CLUSTERS[("Learning to Learn", 8)] = CLUSTERS[("Learning to Learn", 8)][:-1] + ", and what practice does in the brain: the connections you use get stronger, unused ones fade until a review brings them back, and effort works best with a good strategy."
+    CLUSTERS[("Responsible Decision-Making", 8)] = CLUSTERS[("Responsible Decision-Making", 8)][:-1] + ", and how to stay safe near frozen ponds and lakes: never go onto the ice, call a dog to the bank instead of following it, and if someone falls in, stay off, call 999 and slide them something that floats."
