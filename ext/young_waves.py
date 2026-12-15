@@ -77,3 +77,4 @@ import src_young82  # noqa: F401  (wave 82: young Maths, Venn and Carroll diagra
 import src_young83  # noqa: F401  (wave 83: young PSD ice safety, Learning to Learn neuroplasticity)
 import src_young84  # noqa: F401  (wave 84: young English, he, she and they)
 import src_young85  # noqa: F401  (wave 85: young Maths conservation of number, young PSD fairness)
+import src_young86  # noqa: F401  (wave 86: young Science, let go and it falls down)
