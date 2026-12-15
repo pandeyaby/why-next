@@ -19,7 +19,7 @@ Hooke's Law' (12-14), which needs no new topic. Checked against lesson titles, k
   Approximate ages of acquisition: he and she around 31-34 months, they, them, his and her around 35-40 months,
   him and their around 41-46 months (Haas and Owens 1985, adapted in clinical tables with Huxley 1970, Morehead and
   Ingram 1973, Waterman and Schatz 1982, Wells 1985). Using the object form as the subject ('her did it', 'him is
-  my friend') is a common, typical case error at 3 (Rispoli 1998, JSLHR 41: 385-393, on her-for-she errors).
+  my friend') is a common, typical case error at 3 (Rispoli 1998, 'Patterns of pronoun case error', Journal of Child Language, 1998, which found her-for-she errors especially frequent; Rispoli 1994, Journal of Child Language 21: 157-172, 12 children recorded monthly from 1;0 to 3;0).
   English personal pronouns carry four features: person, number, gender and case (Fitzgerald 2020, Perspectives
   of the ASHA Special Interest Groups 5(1): 55-66). DfE Development Matters 2021, 3 and 4 year olds,
   Communication and Language: use longer sentences of four to six words; may still have problems with grammar.
