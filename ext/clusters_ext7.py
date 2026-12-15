@@ -113,3 +113,6 @@ def extend(CLUSTERS):
     CLUSTERS[("Responsible Decision-Making", 8)] = CLUSTERS[("Responsible Decision-Making", 8)][:-1] + ", and how to stay safe near frozen ponds and lakes: never go onto the ice, call a dog to the bank instead of following it, and if someone falls in, stay off, call 999 and slide them something that floats."
     # wave 84
     CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and saying he, she and they about other people the right way round: she did it, give it to him, their kite."
+    # wave 85
+    CLUSTERS[("Counting & Cardinality", 4)] = CLUSTERS[("Counting & Cardinality", 4)][:-1] + ", and that moving things does not change how many there are: a row spread out, pushed together or piled up is still the same number unless some are added or taken away."
+    CLUSTERS[("Friendship & Cooperation", 6)] = CLUSTERS[("Friendship & Cooperation", 6)][:-1] + ", and what fair means: equal shares, equal turns with a thing that cannot be split, and giving a needed thing to the person who needs it."
