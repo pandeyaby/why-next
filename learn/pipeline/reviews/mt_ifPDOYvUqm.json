@@ -1,0 +1,51 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Every quotient was recomputed: 1/3 ÷ 2 = 1/6, 1/2 ÷ 4 = 1/8, 1/4 ÷ 3 = 1/12, 1/2 ÷ 3 = 1/6, 1/5 ÷ 2 = 1/10, 1/3 ÷ 4 = 1/12, 1/2 ÷ 5 = 1/10, 1/4 ÷ 2 = 1/8, and the distractor values in m4 (1/9 ÷ 3 = 1/27, 1/24 ÷ 2 = 1/48) and the sort answers (3 ÷ 1/2 = 6, 2 ÷ 1/4 = 8, 4 ÷ 1/5 = 20, 2 ÷ 1/3 = 6). The rule 1/b ÷ n = 1/(b × n) and the inverse check n × 1/(b × n) = 1/b match DfE (2013) Year 6 ('1/3 ÷ 2 = 1/6') and CCSS 5.NF.B.7a ('(1/3) ÷ 4 = 1/12 because (1/12) × 4 = 1/3'). The number-line marks snap to sixtieths, and every target (10/60, 6/60, 5/60) is exact."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Targets the documented errors: the referent-whole slip, naming the share as 1/n of the piece (Lamon 2012), in the step 0 prediction ('1/4 of the pizza'), the scene 0 answer option 1/n, the number-line check at 1/n of the whole line, and the challenge 'piece' tag; dividing the denominator (1/8 ÷ 2 = 1/4) in the step 3 prediction and the 'divbottom' tag; multiplying instead (4/3, 2/4) and adding (1/7, 1/8, 1/5) as Tirosh (2000) lists; and reversing the order (8 for half a melon shared by 4, and the whole-number ÷ fraction sort) against the earlier lesson 1088."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "The lab is built round this operation: a bar whose shaded unit fraction is cut by taps into n shares, after which the cuts sweep across every other part so the learner sees b × n pieces; a number line where the 0 to 1/b segment is highlighted and a draggable mark must land on 1/(b × n); a fill scene that stacks copies of 1/(b × n) into a dashed 1/b and spills red when overfilled; and a b and n stepper whose bar and stacked-fraction equation update live while the learner hunts for factor pairs of 12. The pipeline's 6-token shingle check passes against every other flagship lab, including flagdivfrac (whole ÷ unit fraction)."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "The learner makes each result before the text names it: they cut the piece and must name the share only after the whole is cut the same way, place the quotient themselves on the line (with feedback for 1/b itself, past 1/b, and 1/n of the whole), and check by building n copies back into 1/b. In the rule scene they discover from their own settings that the bottom number is b × n and that 1/2 ÷ 6, 1/3 ÷ 4, 1/4 ÷ 3 and 1/6 ÷ 2 all give 1/12, before the done text states 1/b ÷ n = 1/(b × n). The sort scene then separates sharing a fraction from counting fraction pieces."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Three predictions, each with a tempting wrong option that the lab then disproves: '1/4 of the pizza' for half shared by 4 (the sweep shows 8 pieces in the whole), 'At 1/3' for 1/2 ÷ 3 (the mark at 1/3 gets the referent-whole feedback; the right place is 1/6), and '1/4' for 1/8 ÷ 2 (the stepper shows the bottom number multiplied, never divided). A.reveal adds the locked-in guess to each done message."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Eight questions, each with two wrong options tagged to a slip, and feedback that names it: piece ('1/n is the share as a fraction of the piece, not of the whole...'), add (with the learner's own b and n), divbottom, times, flip ('8 answers 4 ÷ 1/2...'), bigger, same and checkwrong. Answer order rotates per question, and the canvas shows the whole bar with the starting fraction shaded for every question."
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Kid text uses short sentences and the precise terms the curriculum expects (unit fraction, whole number, bottom number) with each one explained the first time it appears; the formal words numerator, denominator, divisor and quotient are kept for the adult text. validate_lessons.py passes the kid (target 6.5) and adult (target 9.5) Flesch-Kincaid limits. Lab messages are one or two sentences and always use the numbers on screen."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Each kid paragraph does one job (what the division means, the cake bar worked example, the rule, the check with a named slip), and each adult paragraph carries the curriculum link, the model, named mistakes with sources, or what the lab does. The content gate finds no filler phrase and the explanation is under the 12% overlap limit with every lesson, including 1088 'Dividing by a unit fraction'."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked screenshots at 360 px Android (light) and iPhone 13 (dark) for every step before, during and after Show me: after the first round the line counter labels were moved onto their own rows because 'Shaded...' and 'pieces in the whole' collided, the narrow canvas was made taller (1.4) so the third label clears the answer row, the feedback note was allowed four lines so the next-round instruction is not cut, and the b and n steppers were spaced apart. Answer boxes are 54 px tall, steppers are 48 px squares, the Check target is 140 by 52 px, and every action is also a full-size button."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every canvas action has a button twin (Add a cut, Remove a cut, each answer, Move left, Move right, Check, Add a piece, Take one away, b −, b +, n −, n +, both sort bins, Start again); every result goes to the live region and the canvas aria-label, including the mark position as sixtieths and the challenge picture; fractions are always written as text as well as drawn; canvas colours come in light and dark pairs. axe (WCAG 2.1 AA, including colour contrast) is clean in both themes on desktop and iPhone 13."
+  }
+ },
+ "sources": [
+  "DfE (2013) The National Curriculum in England: Mathematics programmes of study, Year 6 Fractions: 'divide proper fractions by whole numbers [for example, 1/3 ÷ 2 = 1/6]'",
+  "Common Core State Standards for Mathematics (2010), 5.NF.B.7a: interpret division of a unit fraction by a non-zero whole number, e.g. (1/3) ÷ 4 = 1/12 because (1/12) × 4 = 1/3",
+  "Tirosh, D. (2000) Enhancing prospective teachers' knowledge of children's conceptions: the case of division of fractions, Journal for Research in Mathematics Education 31(1): 5-25",
+  "Ma, L. (1999) Knowing and Teaching Elementary Mathematics, Lawrence Erlbaum, chapter 3 (division by fractions)",
+  "Lamon, S. J. (2012) Teaching Fractions and Ratios for Understanding, 3rd edition, Routledge (unitizing and the referent whole)"
+ ]
+}
