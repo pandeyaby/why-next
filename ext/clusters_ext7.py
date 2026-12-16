@@ -118,3 +118,5 @@ def extend(CLUSTERS):
     CLUSTERS[("Friendship & Cooperation", 6)] = CLUSTERS[("Friendship & Cooperation", 6)][:-1] + ", and what fair means: equal shares, equal turns with a thing that cannot be split, and giving a needed thing to the person who needs it."
     # wave 86
     CLUSTERS[("Forces & Motion", 3)] = CLUSTERS[("Forces & Motion", 3)][:-1] + ", and that things fall down when you let go unless something holds them up, while flat, light things like paper and feathers float down slowly."
+    # wave 87
+    CLUSTERS[("English Thinking", 6)] = "Your child is learning to pick the joining word that fits the meaning: and when the second part goes along with the first, but when it is a surprise or the opposite, and or when there is a choice and only one will happen."

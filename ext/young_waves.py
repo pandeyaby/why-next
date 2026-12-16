@@ -78,3 +78,4 @@ import src_young83  # noqa: F401  (wave 83: young PSD ice safety, Learning to Le
 import src_young84  # noqa: F401  (wave 84: young English, he, she and they)
 import src_young85  # noqa: F401  (wave 85: young Maths conservation of number, young PSD fairness)
 import src_young86  # noqa: F401  (wave 86: young Science, let go and it falls down)
+import src_young87  # noqa: F401  (wave 87: young English, and, but or or: picking the joining word)
