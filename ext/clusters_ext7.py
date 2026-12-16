@@ -122,3 +122,6 @@ def extend(CLUSTERS):
     CLUSTERS[("English Thinking", 6)] = "Your child is learning to pick the joining word that fits the meaning: and when the second part goes along with the first, but when it is a surprise or the opposite, and or when there is a choice and only one will happen."
     # wave 88
     CLUSTERS[("Matter & Materials", 3)] = CLUSTERS[("Matter & Materials", 3)][:-1] + ", and watching wet things dry: the water goes into the air, faster in the sun, in the wind and spread out flat, and not at all shut in a bag."
+    # wave 89
+    CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and saying no inside a sentence: the cat is not on the bed, I don't like it, I can't reach."
+    CLUSTERS[("Responsible Decision-Making", 6)] = CLUSTERS[("Responsible Decision-Making", 6)][:-1] + ", and how a group can choose fairly by voting: one vote each, counted, the most votes wins, a secret vote, and going along with the result."
