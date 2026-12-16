@@ -120,3 +120,5 @@ def extend(CLUSTERS):
     CLUSTERS[("Forces & Motion", 3)] = CLUSTERS[("Forces & Motion", 3)][:-1] + ", and that things fall down when you let go unless something holds them up, while flat, light things like paper and feathers float down slowly."
     # wave 87
     CLUSTERS[("English Thinking", 6)] = "Your child is learning to pick the joining word that fits the meaning: and when the second part goes along with the first, but when it is a surprise or the opposite, and or when there is a choice and only one will happen."
+    # wave 88
+    CLUSTERS[("Matter & Materials", 3)] = CLUSTERS[("Matter & Materials", 3)][:-1] + ", and watching wet things dry: the water goes into the air, faster in the sun, in the wind and spread out flat, and not at all shut in a bag."
