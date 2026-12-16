@@ -1,0 +1,271 @@
+{
+ "topicId": "mt_xhoOWnhtHq",
+ "title": "Prime factors: factor trees, HCF and LCM",
+ "audience": "learner",
+ "keyIdea": "Every whole number above 1 can be written as a product of primes in exactly one way: 60 = 2 × 2 × 3 × 5. A factor tree finds it: split into factor pairs (never 1 × n) until every branch ends in a prime. Any tree gives the same primes. Index form writes repeats as powers: 60 = 2² × 3 × 5, and 2³ means 2 × 2 × 2 = 8. For two numbers, multiply the primes they share to get the highest common factor (HCF), and multiply every prime, counting shared ones once, to get the lowest common multiple (LCM).",
+ "familyTip": "Pick a number from a house, a bus or a page number, and race to break it into primes: one of you draws a factor tree starting one way, the other starts a different way, and you check that you both end with the same primes. Then try timing puzzles at home, such as two taps dripping every 4 and every 6 seconds, and ask when they next drip together (the LCM, 12 seconds).",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Prime or not? Drag each number into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Prime",
+    "Not prime"
+   ],
+   "items": [
+    [
+     "2",
+     0
+    ],
+    [
+     "1",
+     1
+    ],
+    [
+     "9",
+     1
+    ],
+    [
+     "17",
+     0
+    ],
+    [
+     "21",
+     1
+    ],
+    [
+     "29",
+     0
+    ],
+    [
+     "51",
+     1
+    ],
+    [
+     "31",
+     0
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagpftree",
+  "caption": "Flagship lab: build factor trees, start 72 three ways, write index form, find the HCF and LCM in a Venn diagram, and sort HCF and LCM stories.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "A prime number has exactly two factors: 1 and itself. 2, 3, 5, 7 and 11 are prime. 1 is not prime, because it has only one factor. Every whole number above 1 is either prime or can be made by multiplying primes. Writing a number that way is called its prime factorisation.",
+   "To find it, draw a factor tree. Write the number at the top. Split it into a factor pair, but never 1 times the number. Ring each prime. Keep splitting until every branch ends in a ring. For 60: 60 = 6 × 10, 6 = 2 × 3 and 10 = 2 × 5. So 60 = 2 × 2 × 3 × 5.",
+   "Start another way and you still get the same primes: 60 = 2 × 30, 30 = 2 × 15, 15 = 3 × 5. A number has only one prime factorisation. Write repeats as powers, called index form: 60 = 2² × 3 × 5. The small number counts the repeats. So 2³ = 2 × 2 × 2 = 8. It is not 2 × 3.",
+   "Prime factors help with the HCF and the LCM. 12 = 2 × 2 × 3 and 18 = 2 × 3 × 3. They share one 2 and one 3, so the highest common factor (HCF) is 2 × 3 = 6. The lowest common multiple (LCM) uses every prime, but shared ones only once: 2 × 2 × 3 × 3 = 36. That is far less than 12 × 18 = 216."
+  ],
+  "adult": [
+   "Ages 11 to 12. This is Key Stage 3 number in England. Pupils use primes, factors, multiples, the highest common factor (HCF), the lowest common multiple (LCM) and prime factorisation, with product notation and the unique factorisation property. In the US it is Grade 6 (CCSS 6.NS.B.4), which asks for the greatest common factor and least common multiple. Key words: prime, factor pair, factor tree, product of primes, index form, HCF, LCM.",
+   "The unique factorisation property, also called the fundamental theorem of arithmetic, says each whole number above 1 is a product of primes in one way only, apart from order. That is why any factor tree works. In the Venn method, a prime goes in the overlap once for each time it is in both lists. The HCF is the product of the overlap. The LCM is the product of every prime in the diagram. A good check: HCF × LCM = the two numbers multiplied, so 6 × 36 = 12 × 18 = 216.",
+   "Common mistakes: splitting as 1 × n, or counting 1 as prime; stopping at a factor that is not prime, such as 4 or 10; reading 2³ as 2 × 3; thinking a different tree gives different primes (Zazkis and Campbell, 1996, found many trainee teachers unsure of this); mixing up the HCF and the LCM; taking the smallest shared prime as the HCF; and multiplying the two numbers to get the LCM, which counts shared primes twice.",
+   "In the lab, pupils build factor trees for 60 and 84 and start 72 three different ways to see the same primes. They set powers to write 360, 200 and 196 in index form. They place the primes of 12 and 18, then 24 and 60, in a Venn diagram to read off the HCF and LCM, and sort six word problems into HCF and LCM stories."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Which is 84 written as a product of prime factors?",
+   "choices": [
+    "2 × 2 × 3 × 7",
+    "2 × 6 × 7",
+    "4 × 21"
+   ],
+   "answer": 0,
+   "hint": "Keep splitting until every factor is prime. Are 6, 4 and 21 prime?",
+   "explain": "2 × 2 × 3 × 7. Check: 2 × 2 = 4, 4 × 3 = 12, 12 × 7 = 84. The other two still contain factors that are not prime (6, 4 and 21)."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "What is the highest common factor of {=2*a} and {=3*a}?",
+   "answer": "a",
+   "params": {
+    "a": [
+     2,
+     9
+    ]
+   },
+   "hint": "Write {=2*a} as 2 × {a} and {=3*a} as 3 × {a}. What do they share?",
+   "explain": "The HCF is {a}. {=2*a} = 2 × {a} and {=3*a} = 3 × {a}, and 2 and 3 share no factor, so the biggest number that divides both is {a}."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "Is 2³ the same as 2 × 3?",
+   "choices": [
+    "No: 2³ = 2 × 2 × 2 = 8",
+    "Yes: both are 6",
+    "Yes: both are 5"
+   ],
+   "answer": 0,
+   "hint": "The small number counts how many 2s are multiplied together.",
+   "explain": "No. 2³ means three 2s multiplied: 2 × 2 × 2 = 8. 2 × 3 is 6."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "What is the lowest common multiple of {=2*a} and {=3*a}?",
+   "answer": "6*a",
+   "params": {
+    "a": [
+     2,
+     9
+    ]
+   },
+   "hint": "{=2*a} = 2 × {a} and {=3*a} = 3 × {a}. Use the shared {a} only once.",
+   "explain": "The LCM is {=6*a}: 2 × 3 × {a} = {=6*a}. Multiplying the two numbers gives {=6*a*a}, which counts the shared {a} twice."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Two lights flash together, then every 6 seconds and every 8 seconds. When do they next flash together?",
+   "choices": [
+    "After 24 seconds",
+    "After 48 seconds",
+    "After 2 seconds"
+   ],
+   "answer": 0,
+   "hint": "You want the smallest number that both 6 and 8 divide into.",
+   "explain": "After 24 seconds, the LCM. 6 = 2 × 3 and 8 = 2 × 2 × 2, so the LCM is 2 × 2 × 2 × 3 = 24. 48 = 6 × 8 is a common multiple but not the lowest, and 2 is the HCF."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Which is 90 in index form?",
+    "choices": [
+     "2 × 3² × 5",
+     "2 × 9 × 5",
+     "2² × 3 × 5"
+    ],
+    "answer": 0,
+    "hint": "90 = 2 × 45, 45 = 3 × 15, 15 = 3 × 5. Count the 3s.",
+    "explain": "2 × 3² × 5, because 90 = 2 × 3 × 3 × 5. 9 is not prime, and 2² × 3 × 5 is 60."
+   },
+   {
+    "type": "numeric",
+    "id": "m2",
+    "prompt": "{a}² × {b} means {a} × {a} × {b}. What number is it?",
+    "answer": "a*a*b",
+    "params": {
+     "a": [
+      2,
+      6
+     ],
+     "b": [
+      3,
+      9
+     ]
+    },
+    "hint": "Square {a} first: {a} × {a} = {=a*a}. Then multiply by {b}.",
+    "explain": "{a} × {a} × {b} = {=a*a} × {b} = {=a*a*b}."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "24 = 2³ × 3 and 36 = 2² × 3². What is their highest common factor?",
+    "choices": [
+     "2² × 3 = 12",
+     "2³ × 3² = 72",
+     "2 × 3 = 6"
+    ],
+    "answer": 0,
+    "hint": "How many 2s do both numbers have? How many 3s?",
+    "explain": "2² × 3 = 12. Both have at least two 2s and one 3. 72 is the LCM, and 6 divides both but is not the highest."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "24 = 2³ × 3 and 36 = 2² × 3². What is their lowest common multiple?",
+    "choices": [
+     "2³ × 3² = 72",
+     "24 × 36 = 864",
+     "2² × 3 = 12"
+    ],
+    "answer": 0,
+    "hint": "Take every prime, with the most times it appears in either number.",
+    "explain": "2³ × 3² = 8 × 9 = 72. 864 is a common multiple but counts the shared primes twice, and 12 is the HCF."
+   },
+   {
+    "type": "numeric",
+    "id": "m5",
+    "prompt": "One bus leaves every {a} minutes and another every {=2*a} minutes. They both leave now. After how many minutes do they next leave together?",
+    "answer": "2*a",
+    "params": {
+     "a": [
+      3,
+      10
+     ]
+    },
+    "hint": "Is {=2*a} already a multiple of {a}?",
+    "explain": "After {=2*a} minutes. {=2*a} is a multiple of {a}, so the LCM of {a} and {=2*a} is {=2*a} itself."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Sam's factor tree for 72 starts with 8 × 9. Ana's starts with 2 × 36. What do they find?",
+    "choices": [
+     "Both end with 2 × 2 × 2 × 3 × 3",
+     "Sam ends with more primes",
+     "They end with different primes"
+    ],
+    "answer": 0,
+    "hint": "Can a number have two different prime factorisations?",
+    "explain": "Both end with 2 × 2 × 2 × 3 × 3 = 2³ × 3². A number has only one prime factorisation, so the first split does not matter."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Which of these is a prime number?",
+    "choices": [
+     "31",
+     "1",
+     "51"
+    ],
+    "answer": 0,
+    "hint": "A prime has exactly two factors. Try dividing 51 by 3.",
+    "explain": "31: its only factors are 1 and 31. 1 has only one factor, and 51 = 3 × 17."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Ribbons of 24 cm and 36 cm are cut into equal pieces, as long as possible, with none left over. How long is each piece?",
+    "choices": [
+     "12 cm",
+     "6 cm",
+     "72 cm"
+    ],
+    "answer": 0,
+    "hint": "You want the biggest length that divides both 24 and 36.",
+    "explain": "12 cm, the HCF of 24 and 36. 6 cm pieces work but are not the longest, and 72 cm is the LCM, longer than both ribbons."
+   },
+   {
+    "type": "mc",
+    "id": "m9",
+    "prompt": "Why is 1 never written in a prime factorisation?",
+    "choices": [
+     "1 is not a prime number",
+     "1 is too small to count",
+     "1 is not a factor of the number"
+    ],
+    "answer": 0,
+    "hint": "How many factors does a prime number have?",
+    "explain": "1 is not prime: a prime has exactly two factors, and 1 has only one. Also, multiplying by 1 changes nothing, so it never helps to split."
+   }
+  ]
+ }
+}
