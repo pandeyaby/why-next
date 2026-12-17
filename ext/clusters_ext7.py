@@ -133,3 +133,6 @@ def extend(CLUSTERS):
     # wave 92
     CLUSTERS[("Counting & Cardinality", 4)] = CLUSTERS[("Counting & Cardinality", 4)][:-1] + ", and how to count things that cannot be moved: start at one end of a row, mark the first one in a circle, and tick each one in a scatter."
     CLUSTERS[("Responsible Decision-Making", 8)] = CLUSTERS[("Responsible Decision-Making", 8)][:-1] + ", and how to ride a bike on the road: ride with the traffic about a metre out from the kerb, look behind before moving out, signal, then both hands to turn."
+    # wave 93
+    CLUSTERS[("Learning to Learn", 3)] = CLUSTERS[("Learning to Learn", 3)][:-1] + ", and using a tool to reach a toy: checking that it is long enough, stiff and has a hook before trying it."
+    CLUSTERS[("Matter & Materials", 3)] = CLUSTERS[("Matter & Materials", 3)][:-1] + ", and noticing how cooking changes food: melted chocolate goes hard again when it cools, but a cooked egg and toast stay changed."
