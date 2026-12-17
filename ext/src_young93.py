@@ -28,9 +28,9 @@ Checked against lesson titles, key ideas, kid text and labs on 17 Dec 2026:
   popcorn): putting cooked food in the fridge makes it cold, not raw again; and a grown-up does the cooking, because
   pans, ovens and steam are hot. DfE (2021) Development Matters, Understanding the World, 3 and 4 year olds: 'Talk about
   the differences between materials and changes they notice'; DfE (2013) National Curriculum Science Year 5 Properties
-  and changes of materials (reversible and not usually reversible changes, the later formal version); Stavy and
-  Stachel (1985) and Driver, Squires, Rushworth and Wood-Robinson (1994) Making Sense of Secondary Science, Routledge
-  (children expect that cooling or waiting undoes any change)."""
+  and changes of materials (reversible and not usually reversible changes, the later formal version); Driver,
+  Squires, Rushworth and Wood-Robinson (1994) Making Sense of Secondary Science, Routledge (children's ideas about
+  chemical change, including that cooling or waiting undoes a change)."""
 from dsl import T, U, M, C
 
 LL, MM = "Learning to Learn", "Matter & Materials"
