@@ -130,3 +130,6 @@ def extend(CLUSTERS):
     # wave 91
     CLUSTERS[("Waves, Light & Sound", 5)] = "Your child is learning what an echo is: a sound that bounces off a big hard surface, like a cliff, a tunnel or an empty hall, and comes back a moment later, that soft things like curtains and snow soak sound up, and that bats and dolphins find their way with echoes."
     CLUSTERS[("English Thinking", 8)] = CLUSTERS[("English Thinking", 8)][:-1] + ", and to read and write limericks: five lines that rhyme AABBA, three strong beats in the long lines and two in the short ones, and a funny last line."
+    # wave 92
+    CLUSTERS[("Counting & Cardinality", 4)] = CLUSTERS[("Counting & Cardinality", 4)][:-1] + ", and how to count things that cannot be moved: start at one end of a row, mark the first one in a circle, and tick each one in a scatter."
+    CLUSTERS[("Responsible Decision-Making", 8)] = CLUSTERS[("Responsible Decision-Making", 8)][:-1] + ", and how to ride a bike on the road: ride with the traffic about a metre out from the kerb, look behind before moving out, signal, then both hands to turn."

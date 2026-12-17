@@ -83,3 +83,4 @@ import src_young88  # noqa: F401  (wave 88: young Science, wet things dry: where
 import src_young89  # noqa: F401  (wave 89: young English, saying no in a sentence; young PSD, taking a vote)
 import src_young90  # noqa: F401  (wave 90: young Learning to Learn, finding the same link: picture analogies)
 import src_young91  # noqa: F401  (wave 91: young Science, echoes; English, limericks)
+import src_young92  # noqa: F401  (wave 92: young Maths, counting things you cannot move; PSD, riding a bike on the road)
