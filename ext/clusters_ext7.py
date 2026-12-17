@@ -127,3 +127,6 @@ def extend(CLUSTERS):
     CLUSTERS[("Responsible Decision-Making", 6)] = CLUSTERS[("Responsible Decision-Making", 6)][:-1] + ", and how a group can choose fairly by voting: one vote each, counted, the most votes wins, a secret vote, and going along with the result."
     # wave 90
     CLUSTERS[("Learning to Learn", 4)] = CLUSTERS[("Learning to Learn", 4)][:-1] + ", and finding the same link: a bird lives in a nest, so a dog lives in a kennel, not a bone."
+    # wave 91
+    CLUSTERS[("Waves, Light & Sound", 5)] = "Your child is learning what an echo is: a sound that bounces off a big hard surface, like a cliff, a tunnel or an empty hall, and comes back a moment later, that soft things like curtains and snow soak sound up, and that bats and dolphins find their way with echoes."
+    CLUSTERS[("English Thinking", 8)] = CLUSTERS[("English Thinking", 8)][:-1] + ", and to read and write limericks: five lines that rhyme AABBA, three strong beats in the long lines and two in the short ones, and a funny last line."
