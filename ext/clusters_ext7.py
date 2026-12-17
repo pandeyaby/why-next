@@ -125,3 +125,5 @@ def extend(CLUSTERS):
     # wave 89
     CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and saying no inside a sentence: the cat is not on the bed, I don't like it, I can't reach."
     CLUSTERS[("Responsible Decision-Making", 6)] = CLUSTERS[("Responsible Decision-Making", 6)][:-1] + ", and how a group can choose fairly by voting: one vote each, counted, the most votes wins, a secret vote, and going along with the result."
+    # wave 90
+    CLUSTERS[("Learning to Learn", 4)] = CLUSTERS[("Learning to Learn", 4)][:-1] + ", and finding the same link: a bird lives in a nest, so a dog lives in a kennel, not a bone."
