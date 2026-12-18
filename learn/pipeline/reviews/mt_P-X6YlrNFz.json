@@ -1,0 +1,49 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Content follows learn-to-ride guidance (Bikeability Balance): balance before pedals, on a balance bike or a bike with the pedals off; sit with feet flat, push with the feet, glide with both feet up; look ahead not down; small steering moves; pedals on when gliding is easy, one pedal up to start; learn the brake; helmet; away from roads and car parks with a grown-up. Numeric items are plain multiplication and addition (3n, 2n, 4n)."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Targets pedals first (step 2 'Pedal' button and the shuffled order cards; Bo: 'Put the pedals on first'), looking down at the wheel (step 3, prediction), big turns or stiff bars (step 3 steer choices), car park or road as a place to learn (step 1, sorter, Bo), and stopping without the brake (challenge). Each wrong choice gets a message naming the slip."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "The mechanism is specific to learning to ride: drag the helmet onto the rider, move the bike along a path by choosing push or glide so the feet change from down to up, pick look and steer, reorder four learning-step cards, drag the brake lever to stop before a cone, judge Bo. No other lab teaches balance before pedals."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "Six task steps: get ready (helmet and safe place), push push glide glide with the feet shown down or up, look ahead and steer a little, order sit/push/glide/pedal, brake before the cone, judge five statements from Bo including two correct ones."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Three predictions with tempting wrong options: 'In the car park' (flat but cars move), 'Pedal as fast as you can' (pedals feel like the point of a bike), 'Down at the front wheel' (children look at the wheel)."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "slip() has separate messages for pedals, down, place, road, helmet, brake and steer, e.g. 'Balance comes first. Push and glide with no pedals, then add the pedals.'"
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Kid text uses short sentences and everyday words (push, glide, balance, pedal, brake). Checked by learn/validate_lessons.py readability limits."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Each kid paragraph adds one idea: balance first, push and glide and look ahead, steer and pedal, brake and safety. No filler phrases."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Screenshots at 360 px, light and dark, and desktop: the banner, helmet card, place buttons, move buttons, order cards and Bo's speech bubble fit without clipping. Found and fixed before commit: the rider was drawn standing beside the bike (now seated on the saddle, leaning to the handlebars, feet down to push or lifted to glide), and the back wheel was clipped at the left edge of the push-and-glide scene (start moved right). Phone sweep found 0 issues."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every canvas action has a button twin: 'Put the helmet on', the three places, 'Push with feet' / 'Feet up: glide' / 'Pedal', look and steer buttons, 'Move up: ...' and 'Check the order', 'Squeeze the brake', 'Bo is right' / 'Bo is not right', Start again. Helmet, cards and brake lever can be dragged or tapped. Feedback updates the live region and canvas aria-label. Walk passed on desktop and iPhone 13 (7 steps, 6 tasks, challenge shown), axe WCAG 2.1 AA clean in light and dark, no console or page errors."
+  }
+ },
+ "sources": [
+  "Bikeability Trust, Bikeability Balance: learn-to-ride guidance (balance before pedals; balance bikes or bikes without pedals)",
+  "Department for Education (2013) National curriculum in England: physical education programmes of study, Key Stage 1",
+  "Department for Transport (2019) National Standard for Cycle Training"
+ ]
+}
