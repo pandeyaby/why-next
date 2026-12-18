@@ -50,6 +50,7 @@ T("y92_bike_road", P, RDM, "Riding a bike on the road: look behind, ride out fro
    "Puts the steps for a turn in order: look behind, position, signal if needed, both hands back, last look, turn",
    "Gives the right arm signal for a turn and says why you do not ride alongside a lorry at a junction"],
   "On a quiet road or in the park, ride behind {{name}} and ask them to talk you through a left turn out loud: 'Look behind, move out, signal, both hands, last look, turn.' Check they look behind before they move out, not after.",
-  [], [("y34_helmet", "h", "Wearing a helmet that fits comes before riding a bike on the road"),
+  [], [("y95_learn_ride", "h", "Learning to balance, pedal and brake comes before riding a bike on the road"),
+       ("y34_helmet", "h", "Wearing a helmet that fits comes before riding a bike on the road"),
        ("y13_road", "s", "Stopping, looking and listening for traffic on foot comes before looking behind for traffic on a bike"),
        ("y41_be_seen", "s", "Being bright by day and reflective at night so drivers can see you comes before choosing a road position where drivers can see you")])

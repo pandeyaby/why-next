@@ -139,3 +139,5 @@ def extend(CLUSTERS):
     # wave 94
     CLUSTERS[("Measurement", 3)] = CLUSTERS[("Measurement", 3)][:-1] + ", and finding which container holds more by pouring one into the other, because the taller one does not always hold more."
     CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and saying what is happening now: the dog is jumping, the birds are flying."
+    from clusters_ext8 import extend8
+    extend8(CLUSTERS)

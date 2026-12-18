@@ -1,0 +1,8 @@
+"""Wave 95 onwards: extensions to the cluster summaries (clusters_ext7.py is at the 20 KB limit).
+clusters_ext7.py calls extend8() once, after its own waves."""
+
+
+def extend8(CLUSTERS):
+    # wave 95
+    CLUSTERS[("Responsible Decision-Making", 6)] = CLUSTERS[("Responsible Decision-Making", 6)][:-1] + ", and learning to ride a bike: push, glide and balance before pedalling."
+    CLUSTERS[("Learning to Learn", 5)] = CLUSTERS[("Learning to Learn", 5)][:-1] + ", and putting the steps of a job in an order that works, with first, next, then and last."

@@ -86,3 +86,4 @@ import src_young91  # noqa: F401  (wave 91: young Science, echoes; English, lime
 import src_young92  # noqa: F401  (wave 92: young Maths, counting things you cannot move; PSD, riding a bike on the road)
 import src_young93  # noqa: F401  (wave 93: young Learning to Learn, using a tool to reach it; Science, cooking changes food)
 import src_young94  # noqa: F401  (wave 94: young Maths, which holds more; English, what is happening now)
+import src_young95  # noqa: F401  (wave 95: young PSD, learning to ride a bike; Learning to Learn, putting steps in order)
