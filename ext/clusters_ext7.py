@@ -136,3 +136,6 @@ def extend(CLUSTERS):
     # wave 93
     CLUSTERS[("Learning to Learn", 3)] = CLUSTERS[("Learning to Learn", 3)][:-1] + ", and using a tool to reach a toy: checking that it is long enough, stiff and has a hook before trying it."
     CLUSTERS[("Matter & Materials", 3)] = CLUSTERS[("Matter & Materials", 3)][:-1] + ", and noticing how cooking changes food: melted chocolate goes hard again when it cools, but a cooked egg and toast stay changed."
+    # wave 94
+    CLUSTERS[("Measurement", 3)] = CLUSTERS[("Measurement", 3)][:-1] + ", and finding which container holds more by pouring one into the other, because the taller one does not always hold more."
+    CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and saying what is happening now: the dog is jumping, the birds are flying."
