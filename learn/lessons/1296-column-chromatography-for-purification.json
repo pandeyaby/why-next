@@ -1,0 +1,247 @@
+{
+ "topicId": "mt_L8NZydqHCs",
+ "title": "Column chromatography for purification",
+ "audience": "learner",
+ "keyIdea": "Column chromatography purifies a mixture on a gram scale. You pack a vertical glass tube with polar silica gel (the stationary phase), load a thin band of crude mixture on top, and run a liquid solvent (the eluent or mobile phase) down through it. Less polar compounds stick less tightly to silica and elute first; more polar compounds stick tightly and come out later. Collect small numbered fractions, check each tube by TLC, pool only the tubes with one pure spot, and evaporate the solvent.",
+ "familyTip": "Think of a column like a busy hallway coated in sticky tape for polar molecules. Ask your learner why a chemist uses tiny numbered test tubes instead of one big beaker, and why letting the solvent run dry cracks the packed bed.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Which happens with a polar silica column? Sort each effect into the right box.",
+  "opts": {
+   "bins": [
+    "Elutes earlier / faster",
+    "Elutes later / ruins separation"
+   ],
+   "items": [
+    [
+     "Less polar compound",
+     0
+    ],
+    [
+     "More polar compound",
+     1
+    ],
+    [
+     "High-Rf spot on TLC",
+     0
+    ],
+    [
+     "Letting the silica run dry",
+     1
+    ],
+    [
+     "Very polar eluent causing co-elution",
+     1
+    ],
+    [
+     "Weakly adsorbed hydrocarbon",
+     0
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagcolchrom",
+  "caption": "Flagship lab: pack a wet silica column, predict elution order, tune eluent polarity, collect 6 fractions, and check purity by TLC before pooling.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Paper and TLC only test a tiny drop. To purify grams of a real reaction product, chemists use column chromatography. You pack a tall glass tube with silica gel, which is the polar stationary phase.",
+   "Keep the silica wet with solvent (the eluent) at all times. If the level drops below the silica, air enters and cracks the bed. Load a thin band of your crude mixture on top so the bands stay sharp.",
+   "Open the tap and let the eluent carry the mixture down. Silica has polar Si-OH groups. Less polar molecules stick less tightly and exit first. More polar molecules stick tightly and exit later.",
+   "Catch the drips in small numbered test tubes, called fractions. Test each tube on a TLC plate. Pool only the tubes that show one single spot for your product, then evaporate the solvent."
+  ],
+  "adult": [
+   "Ages 17 to 18 (A-Level and AP Chemistry). TLC tests a drop of a mix. A glass column lets you purify grams of a real product. Key terms: stationary phase (polar silica gel), mobile phase (eluent), adsorption, polarity, co-elution, fraction, Rf and gradient.",
+   "Test solvent mixes on TLC first. Pick a mix where the target spot has an Rf near 0.2 to 0.3. A non-polar eluent stalls both bands at the top. A very polar eluent pushes both bands out at once (co-elution). Once the first band exits, step up solvent polarity to flush out the slower polar band.",
+   "Common mistakes: thinking the polar compound exits first on polar silica (it sticks tighter and exits last); letting the eluent drop below the silica bed so air cracks the bed; loading a wide wet band; catching all drips in one flask; or pooling a mixed two-spot tube to raise yield.",
+   "In the lab, learners pack a wet column in order, pick which band exits first in two mixes, test three solvents, collect six numbered tubes, and read a TLC plate to pool only pure A."
+  ]
+ },
+ "practice": [
+  {
+   "id": "p1",
+   "type": "mc",
+   "prompt": "A mixture of a non-polar alkane and a polar ketone is run through a polar silica column. Which compound elutes first?",
+   "choices": [
+    "The non-polar alkane, because it adsorbs less strongly to polar silica",
+    "The polar ketone, because polar silica pushes polar molecules down",
+    "Both elute at the exact same rate regardless of polarity",
+    "Neither elutes unless the silica bed is allowed to dry out first"
+   ],
+   "answer": 0,
+   "hint": "Polar silica (Si-OH) attracts polar molecules strongly, slowing them down.",
+   "explain": "The non-polar alkane interacts weakly with polar silica, so it spends more time in the mobile phase and elutes first."
+  },
+  {
+   "id": "p2",
+   "type": "mc",
+   "prompt": "During a column run, both coloured bands race down together as one overlapping stripe. What is the best fix for the next run?",
+   "choices": [
+    "Use a less polar eluent so the bands move more slowly and separate",
+    "Use a more polar eluent to speed up the faster band",
+    "Let the top of the silica bed dry out before adding more solvent",
+    "Collect the entire run into a single large conical flask"
+   ],
+   "answer": 0,
+   "hint": "Co-elution happens when the eluent is too polar and displaces both compounds from silica.",
+   "explain": "Lowering eluent polarity increases retention on silica, allowing the less polar and more polar bands to separate cleanly."
+  },
+  {
+   "id": "p3",
+   "type": "numeric",
+   "prompt": "You collect {n} pure product fractions of {v} mL each before the mixed overlap starts. What total volume (in mL) of pure product solution do you pool?",
+   "params": {
+    "n": [
+     3,
+     7
+    ],
+    "v": [
+     5,
+     15
+    ]
+   },
+   "answer": "n * v",
+   "hint": "Multiply the number of pure fractions by the volume of each fraction.",
+   "explain": "Pooling {n} pure tubes of {v} mL each gives {n} × {v} = {=n*v} mL of pure product solution to evaporate."
+  },
+  {
+   "id": "p4",
+   "type": "numeric",
+   "prompt": "A crude sample has mass {m} g. Pure product A elutes in fractions 3 to {k} (inclusive). How many fractions contain pure product A?",
+   "params": {
+    "m": [
+     2,
+     5
+    ],
+    "k": [
+     6,
+     10
+    ]
+   },
+   "answer": "k - 3 + 1",
+   "hint": "Count inclusively from tube 3 up to tube k: k - 3 + 1.",
+   "explain": "From fraction 3 to fraction {k} inclusive there are {k} - 3 + 1 = {=k-3+1} pure fractions."
+  }
+ ],
+ "mastery": {
+  "draw": 4,
+  "passMark": 3,
+  "pool": [
+   {
+    "id": "m1",
+    "type": "mc",
+    "prompt": "Why must the eluent level always stay above the top of the silica bed?",
+    "choices": [
+     "To prevent air from entering and cracking the bed, which causes channelling",
+     "Because dry silica dissolves into the organic product",
+     "To make the polar compound elute faster than the non-polar compound",
+     "Because glass columns shatter if silica touches air"
+    ],
+    "answer": 0,
+    "hint": "Think about what happens to solvent flow if cracks open in the packed silica.",
+    "explain": "If the bed runs dry, air pockets crack the silica. Solvent channels unevenly through cracks, ruining band separation."
+   },
+   {
+    "id": "m2",
+    "type": "mc",
+    "prompt": "On a TLC check of fractions, Tube 5 shows two spots: one at Rf 0.72 and one at Rf 0.28. What should you do with Tube 5?",
+    "choices": [
+     "Keep it separate from the pure fractions, because it is a mixed overlap",
+     "Pool it with the Rf 0.72 tubes to increase yield",
+     "Pool it with the Rf 0.28 tubes because both spots are visible",
+     "Evaporate it and label it pure product A"
+    ],
+    "answer": 0,
+    "hint": "One pure compound gives one spot on TLC; two spots mean a mixture.",
+    "explain": "Two spots prove Tube 5 contains both compounds. Pooling it would contaminate your purified product."
+   },
+   {
+    "id": "m3",
+    "type": "mc",
+    "prompt": "Why should the crude mixture be loaded in the smallest possible volume of solvent at the top of the column?",
+    "choices": [
+     "To start as a thin, tight band so components do not overlap before separation begins",
+     "So the eluent cannot wash the mixture down the column",
+     "To make the stationary phase less polar",
+     "Because silica gel only adsorbs solid powders"
+    ],
+    "answer": 0,
+    "hint": "Compare a narrow starting band with a wide, smeared starting band.",
+    "explain": "A wide starting band smears the compounds across the column from the start, causing bands to overlap at the exit."
+   },
+   {
+    "id": "m4",
+    "type": "mc",
+    "prompt": "Which compound on a normal-phase silica TLC plate (same eluent) will elute FIRST from a silica column?",
+    "choices": [
+     "The compound with the higher Rf value",
+     "The compound with the lower Rf value",
+     "The compound with the darker colour",
+     "The compound with the higher molar mass"
+    ],
+    "answer": 0,
+    "hint": "Both silica TLC and a silica column use the same polar stationary phase.",
+    "explain": "Higher Rf on silica TLC means weaker adsorption to silica and faster travel in the eluent, so that compound elutes first."
+   },
+   {
+    "id": "m5",
+    "type": "mc",
+    "prompt": "After the first band has eluted cleanly in 10% ethyl acetate/hexane, the second polar band is stuck near the top. What is a standard next step?",
+    "choices": [
+     "Increase the eluent polarity (gradient elution) to flush out the second band",
+     "Switch to a less polar eluent like pure hexane",
+     "Let the column dry out and scoop the silica out dry",
+     "Pour the first fractions back into the top of the column"
+    ],
+    "answer": 0,
+    "hint": "Now that the first band is already collected, you want the polar band to move faster.",
+    "explain": "Stepping up eluent polarity (gradient elution) displaces the strongly adsorbed polar band once the first band is safely collected."
+   },
+   {
+    "id": "m6",
+    "type": "numeric",
+    "prompt": "A column uses {s} mL of solvent per fraction. You collect {a} fractions of pure A and {b} fractions of pure B, skipping 1 mixed tube. What total volume (in mL) is in the pure A and B tubes combined?",
+    "params": {
+     "s": [
+      5,
+      10
+     ],
+     "a": [
+      2,
+      4
+     ],
+     "b": [
+      2,
+      4
+     ]
+    },
+    "answer": "s * (a + b)",
+    "hint": "Add the number of pure A and pure B tubes, then multiply by the volume per tube.",
+    "explain": "There are {a} + {b} = {=a+b} pure tubes at {s} mL each, giving {s} × {=a+b} = {=s*(a+b)} mL."
+   },
+   {
+    "id": "m7",
+    "type": "numeric",
+    "prompt": "On a TLC check of fraction 3, the solvent front moved {f} mm and the single product spot moved {d} mm. What is Rf × 100 ?",
+    "params": {
+     "f": [
+      50,
+      50
+     ],
+     "d": [
+      15,
+      35
+     ]
+    },
+    "answer": "d * 100 / f",
+    "hint": "Rf = distance moved by spot ÷ distance moved by solvent front, then multiply by 100.",
+    "explain": "Rf = {d} ÷ {f}, so Rf × 100 = {=d*100/f}."
+   }
+  ]
+ }
+}
