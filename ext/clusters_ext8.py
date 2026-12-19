@@ -6,3 +6,6 @@ def extend8(CLUSTERS):
     # wave 95
     CLUSTERS[("Responsible Decision-Making", 6)] = CLUSTERS[("Responsible Decision-Making", 6)][:-1] + ", and learning to ride a bike: push, glide and balance before pedalling."
     CLUSTERS[("Learning to Learn", 5)] = CLUSTERS[("Learning to Learn", 5)][:-1] + ", and putting the steps of a job in an order that works, with first, next, then and last."
+    # wave 96
+    CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and hearing the separate words in what you say: one clap for each word."
+    CLUSTERS[("Responsible Decision-Making", 4)] = CLUSTERS[("Responsible Decision-Making", 4)][:-1] + ", and using the stairs safely: hold the rail, one step at a time."

@@ -87,3 +87,4 @@ import src_young92  # noqa: F401  (wave 92: young Maths, counting things you can
 import src_young93  # noqa: F401  (wave 93: young Learning to Learn, using a tool to reach it; Science, cooking changes food)
 import src_young94  # noqa: F401  (wave 94: young Maths, which holds more; English, what is happening now)
 import src_young95  # noqa: F401  (wave 95: young PSD, learning to ride a bike; Learning to Learn, putting steps in order)
+import src_young96  # noqa: F401  (wave 96: young English, how many words: one clap for each word; PSD, on the stairs)
