@@ -1,0 +1,49 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Halving is taught as sharing a set into two equal groups: share 6 gives 3 and 3, share 8 gives 4 and 4, share 10 gives 5 and 5. Even numbers split with none left over; odd 5, 7 and 9 leave one over, matching NC Year 1 odd and even and Reception sharing. Half of a double returns the number doubled (double 3 is 6, half of 6 is 3), and two halves make the whole. Parameterised items keep n even with where n%2==0, so halves stay whole numbers."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Wrong choices and lab feedback target the usual slips: half means take away 2 (half of 8 is 6; feedback 'Half is not take away 2'), half is 2 because there are two plates ('2 is the number of plates. Count how many are on one plate'), half is the whole number, unequal shares 3 and 4 called halves of 7, and thinking 7 and 7 are the share. Ted says 'Half of 6 is 4' and 'Half of 10 is 2' and the child judges each statement."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "Mechanism specific to halving: a pile of grapes or strawberries above two drawn plates. The child drags fruit onto a plate or taps Share one, and each share goes to the plate with fewer so the plates stay equal; dropping on the fuller plate says that plate already has more. Later steps show two equal plates and ask how many is half, share odd and even sets and choose Two equal groups or One left over, read a double card and pick half, then judge Ted. lab_distinct gate passed at or under 30% shingle overlap."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "Five tasks: share 3 sets (6, 8 and 4) one at a time; find 4 halves (10, 6, 12, 2) from the equal plates; check 5 numbers (7, 8, 5, 10, 9) as two equal groups or one left over; find 4 halves from doubles 3, 5, 4 and 6; check 5 things Ted says, 3 right and 2 wrong. Each action's feedback states the half and why, e.g. '6 shared one at a time: 3 on each plate. Half of 6 is 3.'"
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Three predictions with a tempting wrong option the task then disproves: '6 grapes shared one at a time onto 2 plates. Same on each?' offers 'No, one plate gets more'; 'Half of 10 is...' offers '8, ten take away 2'; 'Can 7 grapes go into two equal groups?' offers 'Yes'. Feedback after the prediction names the correct idea."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Challenge slip() names each slip: take2 'Half is not take away 2. Half means two equal groups: half of 6 is 3, because 3 and 3 make 6.'; plates '2 is the number of groups. Half is how many are in each group.'; uneven '3 and 4 are not equal. Two halves must be the same, and 7 leaves one over.'; double '7 and 7 would be double 7. Shared between two, 7 gives 3 and 3 with 1 left over.' Six challenge questions use these tags."
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Kid paragraphs use short sentences and everyday words (half, share, plates, grapes, left over, even, odd, double) for ages 4 to 6 with an adult. learn/validate_lessons.py passed, including the kid readability limit."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Each kid paragraph adds one idea: share one at a time so half of 6 is 3; half is not take away 2; even numbers split equally and odd numbers leave one over; doubles give halves and two halves make the whole. Adult paragraphs add the terms, the link to sharing division and doubles, the common mistakes, and what the lab asks."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Screenshots on iPhone 13 and 360px Android, light and dark, and desktop: pile, two plates, counts and big answer buttons fit the width, and the dark theme stays readable. Found and fixed before commit: the pile caption read '6 to shares' because it used the plural helper; it now reads '6 to share'. Phone sweep found 0 issues. The Show-me demo delay was shortened from 260 ms to 110 ms so each demo finishes inside the walkthrough timeout."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every canvas action has a button twin: Share one, Left plate, Right plate, All on one plate?, the number choices, Two equal groups / One left over, Ted is right / Ted is not right, and the challenge answers. Fruit can be dragged onto a plate or shared with the buttons. Feedback goes to the live region and the canvas aria-label. Walk passed on desktop and iPhone 13 (6 steps, 5 tasks, challenge shown), axe WCAG 2.1 AA clean in light and dark, no console or page errors. Class young gives big tap targets."
+  }
+ },
+ "sources": [
+  "Department for Education (2021) Development Matters: Mathematics, Reception (subitising, counting, sharing equally)",
+  "Department for Education (2013) National curriculum in England: mathematics programmes of study, Year 1 (solve one-step problems involving sharing; recognise odd and even numbers)",
+  "NCETM, Reception guidance on number: composition, doubling and halving through sharing"
+ ]
+}
