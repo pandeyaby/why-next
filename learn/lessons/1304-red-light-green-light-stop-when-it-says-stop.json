@@ -1,0 +1,256 @@
+{
+ "topicId": "mt_suK7XsLN1p",
+ "title": "Red light, green light: stop when it says stop",
+ "audience": "family",
+ "keyIdea": "Play a stop-and-go game. When the signal says go, like a green light or music playing, move, jump or dance. The moment it says stop, like a red light or the music stopping, freeze and hold still, like a statue, until it says go again. Listen for the signal yourself. Do not just copy the others, because they can get it wrong. Stopping your body when you want to keep going is hard, and you get better at it with practice.",
+ "explain": {
+  "kid": [
+   "Green light, go! Move, jump or dance. Red light, stop! Freeze and hold still, like a statue.",
+   "Stay frozen on red. Wait. When the light turns green again, you can move.",
+   "Musical statues is the same game. Dance while the music plays. When the music stops, freeze.",
+   "Listen for the signal yourself. If your friends keep moving on red, you still freeze. Stopping when you want to keep going is tricky. You get better with practice."
+  ],
+  "adult": [
+   "Ages 3 to 4. Stop-and-go games such as red light, green light and musical statues practise response inhibition: stopping an action you have started, or want to do, when a signal says stop. Key words: stop, go, freeze, statue, signal, self-regulation.",
+   "Self-regulation grows quickly between 3 and 5. Young children can follow a go signal easily, but holding back on a stop signal is harder, because the fun action is already under way. Short, playful games with a clear signal give safe practice, and children improve with repetition.",
+   "Common mistakes: keeping going on red because moving is fun; starting again before the signal says go; copying friends who keep moving instead of listening to the signal; and mixing up the signals, so red is treated as go. Name the signal out loud, 'Red light, stop!', and praise a good freeze.",
+   "In the lab your child taps the green and red lights to see what each says, plays 7 signals of red light, green light by dragging the figure or tapping Move or Freeze, holds still through 3 rounds, plays 6 turns of musical statues, chooses for 5 signals while friends get some wrong, and checks what Ted the teddy says."
+  ]
+ },
+ "familyTip": "Play red light, green light with your child: say 'Green light, go!' and 'Red light, stop!' and freeze together. Ask, 'What do you do when it says stop?'",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Go or stop? Drag each card, or tap it and then tap a box.",
+  "opts": {
+   "bins": [
+    "Go",
+    "Stop"
+   ],
+   "items": [
+    [
+     "Green light",
+     0
+    ],
+    [
+     "Red light",
+     1
+    ],
+    [
+     "Music playing",
+     0
+    ],
+    [
+     "Music stopped",
+     1
+    ],
+    [
+     "Green light again",
+     0
+    ],
+    [
+     "Red light again",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagfreeze",
+  "caption": "Flagship lab: try green and red lights, move on green and freeze on red, hold still, musical statues, listen to the light, check Ted.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "The light turns red. What do you do?",
+   "choices": [
+    "Freeze and hold still",
+    "Keep moving",
+    "Run faster"
+   ],
+   "answer": 0,
+   "hint": "Red means stop. Freeze like a statue.",
+   "explain": "Red means stop. Freeze and hold still, like a statue, until the light says go."
+  },
+  {
+   "type": "mc",
+   "id": "p2",
+   "prompt": "The music stops in musical statues. What do you do?",
+   "choices": [
+    "Freeze like a statue",
+    "Keep dancing",
+    "Spin around"
+   ],
+   "answer": 0,
+   "hint": "When the music stops, the signal says stop.",
+   "explain": "When the music stops, freeze and hold still, like a statue, until the music plays again."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "In a game the light says stop {n} times. You freeze every time. How many times do you freeze?",
+   "answer": "n",
+   "params": {
+    "n": [
+     2,
+     6
+    ]
+   },
+   "hint": "You freeze once for each stop.",
+   "explain": "The light says stop {n} times, and you freeze every time, so you freeze {n} times."
+  },
+  {
+   "type": "mc",
+   "id": "p4",
+   "prompt": "The light is red, but your friends keep moving. What do you do?",
+   "choices": [
+    "Freeze, because the light says stop",
+    "Keep moving, like my friends",
+    "Follow the fastest friend"
+   ],
+   "answer": 0,
+   "hint": "Look at the light, not your friends.",
+   "explain": "Freeze. The light is red, so it says stop. Your friends got it wrong, so do not copy them."
+  },
+  {
+   "type": "numeric",
+   "id": "p5",
+   "prompt": "A game has {n} signals. {k} of them say stop. How many signals say go?",
+   "answer": "n-k",
+   "params": {
+    "n": [
+     4,
+     8
+    ],
+    "k": [
+     1,
+     3
+    ]
+   },
+   "where": "n-k>=2",
+   "hint": "Take away the stop signals from all the signals.",
+   "explain": "{n} signals take away {k} stop signals is {=n-k}, so {=n-k} signals say go."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "The light is green. What do you do?",
+    "choices": [
+     "Move, jump or dance",
+     "Freeze and hold still",
+     "Stop and wait"
+    ],
+    "answer": 0,
+    "hint": "Green means go, so you can move, jump or dance.",
+    "explain": "Green means go. Move, jump or dance while the light is green."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "You froze on red. When can you move again?",
+    "choices": [
+     "When the light turns green",
+     "Whenever I want",
+     "After one second"
+    ],
+    "answer": 0,
+    "hint": "Stay frozen until the signal says go.",
+    "explain": "Stay frozen until the light turns green. Then you can move again."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Ted keeps dancing when the music stops. Is Ted right?",
+    "choices": [
+     "No, stop means freeze",
+     "Yes, dancing is fun",
+     "Yes, music does not matter"
+    ],
+    "answer": 0,
+    "hint": "When the music stops, the signal says stop.",
+    "explain": "No. When the music stops, freeze and hold still, even if dancing is fun."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "Why do we listen for the signal ourselves?",
+    "choices": [
+     "Friends can get it wrong",
+     "Friends always freeze",
+     "The signal is too quiet"
+    ],
+    "answer": 0,
+    "hint": "Look at the light, not your friends.",
+    "explain": "Friends can get it wrong and keep moving on stop. Listen for the signal yourself."
+   },
+   {
+    "type": "numeric",
+    "id": "m5",
+    "prompt": "The light says stop {n} times in a game. You freeze each time. How many freezes is that?",
+    "answer": "n",
+    "params": {
+     "n": [
+      2,
+      7
+     ]
+    },
+    "hint": "One freeze for each stop.",
+    "explain": "The light says stop {n} times, so you freeze {n} times."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Which signal means freeze?",
+    "choices": [
+     "Red light",
+     "Green light",
+     "Music playing"
+    ],
+    "answer": 0,
+    "hint": "Red means stop, so you freeze and hold still.",
+    "explain": "Red light means stop, so freeze. Green light and music playing mean go."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "A game has {n} signals. {k} say go. How many signals say stop?",
+    "answer": "n-k",
+    "params": {
+     "n": [
+      4,
+      8
+     ],
+     "k": [
+      1,
+      3
+     ]
+    },
+    "where": "n-k>=2",
+    "hint": "Take the go signals away from all the signals.",
+    "explain": "{n} signals take away {k} go signals is {=n-k}, so {=n-k} signals say stop."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Stopping when you want to keep going is hard. What helps?",
+    "choices": [
+     "Practice with stop-and-go games",
+     "Never playing games",
+     "Moving faster"
+    ],
+    "answer": 0,
+    "hint": "You get better at stopping with practice.",
+    "explain": "Practice with stop-and-go games helps. Stopping when you want to keep going gets easier with practice."
+   }
+  ]
+ }
+}
