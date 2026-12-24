@@ -9,3 +9,6 @@ def extend8(CLUSTERS):
     # wave 96
     CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and hearing the separate words in what you say: one clap for each word."
     CLUSTERS[("Responsible Decision-Making", 4)] = CLUSTERS[("Responsible Decision-Making", 4)][:-1] + ", and using the stairs safely: hold the rail, one step at a time."
+    # wave 97
+    CLUSTERS[("Addition & Subtraction", 4)] = CLUSTERS[("Addition & Subtraction", 4)][:-1] + ", and finding half of a number by sharing things into two equal groups."
+    CLUSTERS[("Matter & Materials", 4)] = CLUSTERS[("Matter & Materials", 4)][:-1] + ", and testing which materials soak water up and which keep it out."
