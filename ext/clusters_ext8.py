@@ -15,3 +15,6 @@ def extend8(CLUSTERS):
     # wave 98
     CLUSTERS[("Learning to Learn", 3)] = CLUSTERS[("Learning to Learn", 3)][:-1] + ", and playing the tray game: look, say, then remember what is missing."
     CLUSTERS[("Vocabulary", 3)] = CLUSTERS[("Vocabulary", 3)][:-1] + ", and using size and colour words to say which one."
+    # wave 99
+    CLUSTERS[("Self-Regulation & Resilience", 3)] = CLUSTERS[("Self-Regulation & Resilience", 3)][:-1] + ", and stopping your body when a game says stop, like red light, green light."
+    CLUSTERS[("Counting & Cardinality", 4)] = CLUSTERS[("Counting & Cardinality", 4)][:-1] + ", and finding how many more one group has by counting the ones left over."
