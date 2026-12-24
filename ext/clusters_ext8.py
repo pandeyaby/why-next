@@ -12,3 +12,6 @@ def extend8(CLUSTERS):
     # wave 97
     CLUSTERS[("Addition & Subtraction", 4)] = CLUSTERS[("Addition & Subtraction", 4)][:-1] + ", and finding half of a number by sharing things into two equal groups."
     CLUSTERS[("Matter & Materials", 4)] = CLUSTERS[("Matter & Materials", 4)][:-1] + ", and testing which materials soak water up and which keep it out."
+    # wave 98
+    CLUSTERS[("Learning to Learn", 3)] = CLUSTERS[("Learning to Learn", 3)][:-1] + ", and playing the tray game: look, say, then remember what is missing."
+    CLUSTERS[("Vocabulary", 3)] = CLUSTERS[("Vocabulary", 3)][:-1] + ", and using size and colour words to say which one."
