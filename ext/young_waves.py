@@ -94,3 +94,4 @@ import src_young99  # noqa: F401  (wave 99: young PSD, red light green light; Ma
 import src_young100  # noqa: F401  (wave 100: young Science, see-through or not; English, say the sounds: oral segmenting)
 import src_young101  # noqa: F401  (wave 101: young Learning to Learn, which one does not belong; PSD, ask with words)
 import src_young102  # noqa: F401  (wave 102: young Maths, will might or won't; English, nk words)
+import src_young103  # noqa: F401  (wave 103: young Science, high and low sounds; Learning to Learn, sure or not sure yet)

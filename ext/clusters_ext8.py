@@ -27,3 +27,6 @@ def extend8(CLUSTERS):
     # wave 102
     CLUSTERS[("Probability", 5)] = "Your child is learning to say whether something will happen, might happen or won't happen, by looking at what could come out of a bag or what usually happens in a day."
     CLUSTERS[("Phonics & Word Reading", 4)] = CLUSTERS[("Phonics & Word Reading", 4)][:-1] + ", and to read and spell nk words such as bank, pink and sunk, where n says ng and k says its own sound."
+    # wave 103
+    CLUSTERS[("Waves, Light & Sound", 4)] = CLUSTERS[("Waves, Light & Sound", 4)][:-1] + ", and hearing whether a sound is high and squeaky or low and deep."
+    CLUSTERS[("Learning to Learn", 5)] = CLUSTERS[("Learning to Learn", 5)][:-1] + ", and saying whether you are sure or not sure yet, then checking."
