@@ -85,7 +85,7 @@ else if(n===1){if(M.at>=SORT.length)over('All 6 sounds sorted!');else{const k=SO
  const cw=Math.min(150,W*.42),cx=(W-cw)/2,cy=y+10;const d=M.grab;card(d?d.x-cw/2:cx,d?d.y-50:cy,cw,104,!!d);thing(k,(d?d.x:cx+cw/2),(d?d.y-8:cy+46),70);type(THINGS[k][1],(d?d.x:cx+cw/2),(d?d.y+34:cy+88),18,c.soft);
  spots.push({x:cx,y:cy,w:cw,h:104,drag:k});
  const bw=(W-36)/2,by=H-118;[['high','High'],['low','Low']].forEach((b,j)=>{const x=12+j*(bw+12);card(x,by,bw,96);type(b[1],x+bw/2,by+28,22,b[0]==='high'?c.high:c.low);waves(x+bw/2,by+64,b[0]==='high');spots.push({x,y:by,w:bw,h:96,bin:b[0],run:()=>drop(b[0])})})}}
-else if(n===2){if(M.at>=LOUD.length)over('Loud is not the same as high!');else{const L=LOUD[M.at];y=para('Hit the '+THINGS[L[0]][2]+' '+L[1]+'. Then say high or low.',y,fs());
+else if(n===2){if(M.at>=LOUD.length)over('Loud is not the same as high!');else{const L=LOUD[M.at];y=para('Hit '+THINGS[L[0]][2]+' '+L[1]+'. Then say high or low.',y,fs());
  thing(L[0],W/2,y+62,110);if(M.hit)type(L[2],W/2,y+128,26,THINGS[L[0]][0]==='high'?c.high:c.low);
  const bw=(W-36)/2,hy=H-176;['soft','hard'].forEach((h,j)=>{const x=12+j*(bw+12);card(x,hy,bw,58,M.hit===h);type(h==='soft'?'Tap softly':'Hit hard',x+bw/2,hy+29,18);spots.push({x,y:hy,w:bw,h:58,run:()=>strike(h)})});
  ['high','low'].forEach((h,j)=>{const x=12+j*(bw+12),yy=H-104;card(x,yy,bw,62);type(h==='high'?'High':'Low',x+bw/2,yy+31,22,h==='high'?c.high:c.low);spots.push({x,y:yy,w:bw,h:62,run:()=>sayHL(h)})})}}
@@ -98,7 +98,7 @@ else if(n===4){if(M.placed.length>=4)over('High to low, shortest to longest!');e
  [3,1,4,2].forEach((num,j)=>{const h=46+num*22,bw=Math.min(58,(W-50)/4),x=18+j*((W-36)/4),base=H-36;const used=M.placed.includes(num);card(x,base-h,bw,h,used);type(String(num),x+bw/2,base-h/2,24);if(!used)spots.push({x,y:base-h,w:bw,h:h,run:()=>place(num)})})}}
 else if(n===5){if(M.at>=TED.length)over('You checked Ted!');else{type('Ted says:',W/2,y,16,c.soft,700);para(TED[M.at][0],y+34,fs());const bw=(W-30)/2;[['Ted is right',true],['Not right',false]].forEach((b,j)=>{const x=10+j*(bw+10);card(x,H-96,bw,70);type(b[0],x+bw/2,H-61,19);spots.push({x,y:H-96,w:bw,h:70,run:()=>judge(b[1])})})}}
 else para('High is squeaky. Low is deep.',H*.42,24);
-if(M.msg&&n<6){const at=n===1?H*.62:n===4?H*.46:H*.88;para(M.msg,Math.min(at,H-28),15,M.bad?c.bad:c.good)}
+if(M.msg&&n<6){const at=n===1?H*.62:n===2?H*.56:n===3?H*.30:n===4?H*.46:n===5?H*.58:H*.88;para(M.msg,at,15,M.bad?c.bad:c.good)}
 A.fx.draw(g)}
 const under=(p,z)=>p.x>=z.x&&p.x<=z.x+z.w&&p.y>=z.y&&p.y<=z.y+z.h;
 const hand={down(p){const z=spots.find(z=>under(p,z));if(!z)return false;M.fly=z;if(z.drag)M.grab={x:p.x,y:p.y,sx:p.x,sy:p.y};return true},
