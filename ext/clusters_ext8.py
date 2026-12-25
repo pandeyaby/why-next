@@ -24,3 +24,6 @@ def extend8(CLUSTERS):
     # wave 101
     CLUSTERS[("Learning to Learn", 4)] = CLUSTERS[("Learning to Learn", 4)][:-1] + ", and finding which one does not belong and saying why."
     CLUSTERS[("Friendship & Cooperation", 3)] = CLUSTERS[("Friendship & Cooperation", 3)][:-1] + ", and asking for what you want with words."
+    # wave 102
+    CLUSTERS[("Probability", 5)] = "Your child is learning to say whether something will happen, might happen or won't happen, by looking at what could come out of a bag or what usually happens in a day."
+    CLUSTERS[("Phonics & Word Reading", 4)] = CLUSTERS[("Phonics & Word Reading", 4)][:-1] + ", and to read and spell nk words such as bank, pink and sunk, where n says ng and k says its own sound."
