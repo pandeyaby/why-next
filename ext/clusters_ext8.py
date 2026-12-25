@@ -21,3 +21,6 @@ def extend8(CLUSTERS):
     # wave 100
     CLUSTERS[("Matter & Materials", 3)] = CLUSTERS[("Matter & Materials", 3)][:-1] + ", and holding a material up to see if it is see-through, a bit see-through or not see-through."
     CLUSTERS[("Phonics & Word Reading", 3)] = CLUSTERS[("Phonics & Word Reading", 3)][:-1] + ", and splitting a spoken word into its sounds, like c-a-t."
+    # wave 101
+    CLUSTERS[("Learning to Learn", 4)] = CLUSTERS[("Learning to Learn", 4)][:-1] + ", and finding which one does not belong and saying why."
+    CLUSTERS[("Friendship & Cooperation", 3)] = CLUSTERS[("Friendship & Cooperation", 3)][:-1] + ", and asking for what you want with words."
