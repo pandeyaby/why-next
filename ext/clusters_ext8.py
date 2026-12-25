@@ -18,3 +18,6 @@ def extend8(CLUSTERS):
     # wave 99
     CLUSTERS[("Self-Regulation & Resilience", 3)] = CLUSTERS[("Self-Regulation & Resilience", 3)][:-1] + ", and stopping your body when a game says stop, like red light, green light."
     CLUSTERS[("Counting & Cardinality", 4)] = CLUSTERS[("Counting & Cardinality", 4)][:-1] + ", and finding how many more one group has by counting the ones left over."
+    # wave 100
+    CLUSTERS[("Matter & Materials", 3)] = CLUSTERS[("Matter & Materials", 3)][:-1] + ", and holding a material up to see if it is see-through, a bit see-through or not see-through."
+    CLUSTERS[("Phonics & Word Reading", 3)] = CLUSTERS[("Phonics & Word Reading", 3)][:-1] + ", and splitting a spoken word into its sounds, like c-a-t."
