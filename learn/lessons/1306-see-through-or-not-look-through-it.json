@@ -1,0 +1,265 @@
+{
+  "topicId": "mt_PYR1WQqt8f",
+  "title": "See-through or not? Look through it",
+  "audience": "family",
+  "keyIdea": "Hold a material up and look through it. If you can see clearly through it, like clear glass, it is see-through. If you can see something but it looks blurry, like tracing paper, it is a bit see-through. If you cannot see through it at all, like card, it is not see-through. Find out by looking, not by touching: hard or soft does not tell you. Pick see-through for a window, so you can see out, and not see-through for a curtain or a box lid, to hide what is behind.",
+  "explain": {
+    "kid": [
+      "Hold a piece of clear glass up in front of a teddy. Look through it. You can see the teddy clearly. Clear glass is see-through.",
+      "Now hold up tracing paper. You can see the teddy, but it looks blurry. Tracing paper is a bit see-through.",
+      "Hold up card. The teddy is gone. You cannot see through card at all. Card is not see-through.",
+      "Do not guess from how it feels. Clear plastic is bendy and see-through. A thick curtain is soft and not see-through. Hold it up and look. A window is see-through, so you can see out. A curtain or a box lid is not see-through, so it hides what is behind."
+    ],
+    "adult": [
+      "Ages 3 to 4. Children explore materials by looking as well as touching. This lesson sorts materials by what light does: see-through (you see clearly, as through clear glass or clear plastic), a bit see-through (the view is blurry, as through tracing paper or frosted glass) and not see-through (nothing shows, as through card, wood, foil or a thick curtain). These are the everyday words for transparent, translucent and opaque, which come later.",
+      "The test is to hold the material up between your eyes and the object and look. Children often judge by other properties instead: they may think hard things, or shiny things, or things with a certain name can be seen through. A bendy clear plastic sheet and a soft curtain show that feel does not decide it.",
+      "Common mistakes: calling tracing paper see-through because something shows, or not see-through because it is not clear; judging by hard or soft; and picking a material by its name without looking. Ask, 'Can you see it clearly, is it blurry, or is it hidden?'",
+      "In the lab your child drags a material up in front of a teddy, or taps it, and sees the teddy clearly, blurry or hidden, then taps see-through, a bit see-through or not see-through. They sort materials into the three boxes, pick the see-through one from pairs where the feel is misleading, choose a material for a window or a box lid, and check what Ted the teddy says."
+    ]
+  },
+  "familyTip": "Hold a clear plastic cup, a sheet of tracing paper and a piece of card up in front of a toy with your child. Ask, 'Which one can you see the toy through? Which one hides it?'",
+  "status": "self-checked",
+  "visual": {
+    "type": "sorter",
+    "caption": "See-through or not? Drag each card, or tap it and then tap a box.",
+    "opts": {
+      "bins": [
+        "See-through",
+        "Not see-through"
+      ],
+      "items": [
+        [
+          "clear glass",
+          0
+        ],
+        [
+          "clear plastic",
+          0
+        ],
+        [
+          "card",
+          1
+        ],
+        [
+          "wood",
+          1
+        ],
+        [
+          "a thick curtain",
+          1
+        ],
+        [
+          "a clear plastic bottle",
+          0
+        ]
+      ]
+    }
+  },
+  "lab": {
+    "type": "flagseethru",
+    "caption": "Flagship lab: hold materials up, sort see-through, a bit and not, pick for the job.",
+    "opts": {
+      "step": 0
+    }
+  },
+  "practice": [
+    {
+      "type": "mc",
+      "id": "p1",
+      "prompt": "You hold clear glass up in front of a teddy and see the teddy clearly. What is clear glass?",
+      "choices": [
+        "See-through",
+        "Not see-through",
+        "A bit see-through"
+      ],
+      "answer": 0,
+      "hint": "Can you see the teddy clearly through it?",
+      "explain": "You see the teddy clearly through clear glass, so clear glass is see-through."
+    },
+    {
+      "type": "numeric",
+      "id": "p2",
+      "prompt": "You test {a} materials. {b} of them hide the teddy. How many can you see the teddy through, clearly or blurry?",
+      "answer": "a-b",
+      "params": {
+        "a": [
+          4,
+          8
+        ],
+        "b": [
+          1,
+          3
+        ]
+      },
+      "where": "a-b>=2",
+      "hint": "Take away the ones that hide the teddy.",
+      "explain": "{a} take away {b} is {=a-b}, so {=a-b} materials let you see the teddy, clearly or blurry."
+    },
+    {
+      "type": "mc",
+      "id": "p3",
+      "prompt": "Through tracing paper the teddy looks blurry. What is tracing paper?",
+      "choices": [
+        "A bit see-through",
+        "See-through",
+        "Not see-through"
+      ],
+      "answer": 0,
+      "hint": "You can see the teddy, but not clearly.",
+      "explain": "The teddy shows through tracing paper but looks blurry, so tracing paper is a bit see-through."
+    },
+    {
+      "type": "numeric",
+      "id": "p4",
+      "prompt": "A box holds {a} windows made of clear plastic and {b} lids made of card. How many of these can you see through clearly?",
+      "answer": "a",
+      "params": {
+        "a": [
+          2,
+          5
+        ],
+        "b": [
+          1,
+          4
+        ]
+      },
+      "hint": "Clear plastic is see-through. Card is not.",
+      "explain": "The {a} clear plastic windows are see-through. The {b} card lids are not, so {a} can be seen through clearly."
+    },
+    {
+      "type": "mc",
+      "id": "p5",
+      "prompt": "Ted says a thick curtain is see-through because it is soft. What should Ted do?",
+      "choices": [
+        "Hold it up and look through it",
+        "Feel it again",
+        "Guess from its colour"
+      ],
+      "answer": 0,
+      "hint": "Soft or hard does not tell you.",
+      "explain": "Feeling does not tell you. Hold the curtain up and look: it hides what is behind, so it is not see-through."
+    }
+  ],
+  "mastery": {
+    "passMark": 4,
+    "draw": 5,
+    "pool": [
+      {
+        "type": "mc",
+        "id": "m1",
+        "prompt": "Card hides the teddy behind it. What is card?",
+        "choices": [
+          "Not see-through",
+          "See-through",
+          "A bit see-through"
+        ],
+        "answer": 0,
+        "hint": "Can you see the teddy at all?",
+        "explain": "You cannot see the teddy through card, so card is not see-through."
+      },
+      {
+        "type": "mc",
+        "id": "m2",
+        "prompt": "Which material is a bit see-through, so things look blurry?",
+        "choices": [
+          "Frosted glass",
+          "Clear glass",
+          "Wood"
+        ],
+        "answer": 0,
+        "hint": "Look for the one where things show but look blurry.",
+        "explain": "Frosted glass lets you see something, but it looks blurry, so it is a bit see-through. Clear glass is see-through and wood is not."
+      },
+      {
+        "type": "numeric",
+        "id": "m3",
+        "prompt": "You look through {a} sheets. {b} of them are clear glass. The rest are card. How many sheets hide what is behind them?",
+        "answer": "a-b",
+        "params": {
+          "a": [
+            4,
+            9
+          ],
+          "b": [
+            1,
+            3
+          ]
+        },
+        "where": "a-b>=2",
+        "hint": "Card hides things. Take away the clear glass sheets.",
+        "explain": "{a} take away {b} is {=a-b}, so {=a-b} card sheets hide what is behind them."
+      },
+      {
+        "type": "mc",
+        "id": "m4",
+        "prompt": "Which material is best for a window, so you can see out?",
+        "choices": [
+          "Clear glass",
+          "Wood",
+          "Card"
+        ],
+        "answer": 0,
+        "hint": "You need to see clearly through it.",
+        "explain": "Clear glass is see-through, so you can see out of a window made of it. Wood and card are not see-through."
+      },
+      {
+        "type": "mc",
+        "id": "m5",
+        "prompt": "You want a box lid that hides the toy inside. Which lid do you pick?",
+        "choices": [
+          "A card lid",
+          "A clear plastic lid",
+          "A clear glass lid"
+        ],
+        "answer": 0,
+        "hint": "To hide the toy, you must not be able to see through the lid.",
+        "explain": "A card lid is not see-through, so it hides the toy. Clear plastic and clear glass lids let you see it."
+      },
+      {
+        "type": "numeric",
+        "id": "m6",
+        "prompt": "On a tray there are {b} see-through sheets and {a} sheets that are not see-through. How many more sheets are not see-through?",
+        "answer": "a-b",
+        "params": {
+          "a": [
+            4,
+            8
+          ],
+          "b": [
+            1,
+            3
+          ]
+        },
+        "where": "a-b>=2",
+        "hint": "Match them one to one, then count the ones left over.",
+        "explain": "{a} take away {b} is {=a-b}, so {=a-b} more sheets are not see-through."
+      },
+      {
+        "type": "mc",
+        "id": "m7",
+        "prompt": "Clear plastic is bendy. Wood is hard. Which one is see-through?",
+        "choices": [
+          "Clear plastic",
+          "Wood",
+          "Neither, because bendy things hide"
+        ],
+        "answer": 0,
+        "hint": "Hold each one up and look. Hard or bendy does not tell you.",
+        "explain": "You can see clearly through clear plastic, so it is see-through, even though it is bendy. Wood is hard but not see-through."
+      },
+      {
+        "type": "mc",
+        "id": "m8",
+        "prompt": "You hold tracing paper up and can see the teddy, but it looks blurry. Ted says it is not see-through. Is Ted right?",
+        "choices": [
+          "No, it is a bit see-through",
+          "Yes, blurry means not see-through",
+          "Yes, it is see-through"
+        ],
+        "answer": 0,
+        "hint": "Blurry is not the same as hidden.",
+        "explain": "The teddy shows through tracing paper, but it looks blurry, so tracing paper is a bit see-through."
+      }
+    ]
+  }
+}
