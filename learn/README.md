@@ -167,3 +167,11 @@ Temporary patch: rate limits are in memory per function instance; move them to a
 - **Search** matches every word in any order (ignores case, accents, punctuation, plural "s") across all topics. It announces a result count and offers "Clear search" when nothing matches. `/` focuses search; Escape clears it.
 - Touch: 44px search, filters and buttons. On phones a picked topic scrolls to its lesson, and the topic list gets a taller pane.
 - Stored keys `wn_last`, `wn_onboard`, `wn_pred` are validated on read. Tests: `tests/ux.e2e.cjs`.
+
+## Start page and lab finder (`finder.js`, `finder.css`, boot in `ext/viewer_app.js`)
+- **Start page** (`html.wn-home`): welcome question, then the finder, then progress, then a suggested topic. Once a topic is chosen (`html.wn-lesson`) its lesson comes first in the DOM, so reading order matches what is on screen. "Find a lab" in the header goes back.
+- **Finder:** age → subject → lab cards. Each card says what the topic leads to and opens the lesson with the lab in view. Age groups come from `goals.json` → `ageGroups`, which the website reads too. A topic belongs to the group in which it starts. Nothing the finder does is stored.
+- **Links into the viewer:** `#age=5-7`, `#age=5-7&subject=<subject>`, `#t=<topic id>` and `#t=<topic id>&go=lab`. Unknown values fall back to the start page.
+- **"Why this matters"** on a lesson names two topics it opens the door to, with the reason for each; the rest are folded.
+- `select(id, user)`: `true` = the learner chose it, `'again'` = redraw after a profile change, `'suggested'` = the start page's own pick. Only a chosen lesson, or an answered question, becomes "continue where you left off" (`wn_last`).
+- Tests: `node tests/finder.e2e.cjs`.

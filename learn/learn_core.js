@@ -83,8 +83,8 @@ function home(){refreshNext();const el=document.getElementById('learnHome');if(!
  document.getElementById('pDet').ontoggle=e=>{formOpen=e.target.open};
  if(typeof LEARN_PANEL!=='undefined'){const R=window.WN_REELS||{},lz=(window.WN_REELS_LAZY||{}).ids||Object.keys(R),ids=[...nx.map(n=>n.id),...lz.filter(t=>N.get(t)&&N.get(t).new)];LEARN_PANEL.reelsFor([...new Set(ids)],3,document.getElementById('homeReels'))}
  const on=(i,f)=>{document.getElementById(i).onchange=f};
- on('pName',e=>{P.name=e.target.value.trim();save();home()});on('pAge',e=>{P.age=e.target.value;save();update();if(sel)select(sel)});
- on('pGoal',e=>{P.goal=e.target.value;save();update()});on('pLevel',e=>{P.level=e.target.value;save();if(sel)select(sel)});
+ on('pName',e=>{P.name=e.target.value.trim();save();home()});on('pAge',e=>{P.age=e.target.value;save();update();if(sel)select(sel,'again')});
+ on('pGoal',e=>{P.goal=e.target.value;save();update()});on('pLevel',e=>{P.level=e.target.value;save();if(sel)select(sel,'again')});
  on('pKnown',e=>{P.knownUpTo=e.target.value==='auto'?'auto':+e.target.value;save();update()});
  document.getElementById('pReset').onclick=()=>{if(confirm('Clear your name and all progress on this device?')){P=blank();save();update()}};
  el.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{select(b.dataset.go,true);const l=document.getElementById('learn');if(l)l.focus()})}

@@ -1,0 +1,49 @@
+/* finder.js (lab finder), the "Why this matters" block, the age filter and the start-page button. Loaded last. */
+.fd-row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.fd-row .lbtn.sm{min-height:44px;padding:6px 14px}
+.fd-count{margin:12px 0 8px}
+.fd-cards{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.fd-cards li{display:flex}
+.fd-card{--fd-c:#5B6478;display:flex;flex-direction:column;gap:6px;width:100%;min-height:132px;padding:14px 16px;text-align:left;font:inherit;color:var(--wn-ink);background:#fff;border:1.5px solid var(--wn-line);border-radius:var(--wn-r2);cursor:pointer;transition:border-color .15s var(--wn-ease),transform .12s var(--wn-ease)}
+.fd-card[data-subj=maths]{--fd-c:var(--wn-cobalt)}.fd-card[data-subj=science]{--fd-c:var(--wn-moss)}.fd-card[data-subj=english]{--fd-c:var(--wn-tomato)}.fd-card[data-subj=people]{--fd-c:var(--wn-ochre)}
+.fd-card:active{transform:scale(.985)}
+@media (hover:hover) and (pointer:fine){.fd-card:hover{border-color:var(--fd-c)}.fd-card:hover .fd-go{text-decoration:underline}}
+.fd-meta{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--wn-muted)}.fd-meta i{flex:none;width:10px;height:10px;border-radius:50%;background:var(--fd-c)}
+.fd-title{font-family:var(--wn-serif);font-size:18px;line-height:1.25;font-weight:560;overflow-wrap:anywhere}
+.fd-why{font-size:14px;line-height:1.4;color:var(--wn-ink-2)}.fd-why b{font-weight:700}
+.fd-go{margin-top:auto;padding-top:4px;font-weight:700;font-size:14px;color:#24448F}
+html[data-theme="2052"] .fd-card{background:#12151C;border-color:#38415A;color:#F1F3F8}
+html[data-theme="2052"] .fd-meta,html[data-theme="2052"] .fd-why{color:#C3CAD9}html[data-theme="2052"] .fd-go{color:#A9C1FF}
+html[data-theme="2052"] .fd-card[data-subj=maths]{--fd-c:#8FADF5}html[data-theme="2052"] .fd-card[data-subj=science]{--fd-c:#A7D98A}html[data-theme="2052"] .fd-card[data-subj=english]{--fd-c:#F2A58F}html[data-theme="2052"] .fd-card[data-subj=people]{--fd-c:#EBC068}
+
+/* Why this matters: what the topic opens up, with the reason under each name */
+#dopens{margin-top:12px;padding-top:12px;border-top:1.5px solid var(--wn-line)}
+#dopens h3{margin:0 0 4px;font-family:var(--wn-serif);font-size:17px;font-weight:600}
+#dopens ul{list-style:none;margin:0;padding:0;display:grid;gap:4px 20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+#dopens .linkish{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-align:left}
+#dopens .why{display:block;margin-top:-6px;font-size:14px;color:var(--wn-ink-2)}
+#dopens summary{cursor:pointer;min-height:44px;display:flex;align-items:center}#dopens details p{margin:0;display:flex;flex-wrap:wrap;gap:0 18px}
+html[data-theme="2052"] #dopens{border-top-color:#38415A}html[data-theme="2052"] #dopens .why{color:#C3CAD9}
+
+#dopens summary::before,details.teach summary::before{content:"▸";margin-right:8px;color:var(--wn-muted)}#dopens details[open]>summary::before,details.teach[open]>summary::before{content:"▾"}
+html[data-theme="2052"] #dopens summary::before,html[data-theme="2052"] details.teach summary::before{color:#C3CAD9}
+
+/* Screen-reader-only text is absolutely placed: keep it inside the scrolling pane, or it makes the whole page scroll. */
+#main{position:relative}
+#side header small{display:block;margin-bottom:8px}
+
+/* sidebar: age filter and the way back to the start page */
+#filters .agepick{padding-right:4px}#ageSel{min-height:44px;border:0;background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+html[data-theme="2052"] #ageSel option{background:#161A22;color:#F1F3F8}
+#side header .themebtn{margin-right:6px}
+@media (max-width:760px){html.wn-lesson #side #homeBtn{display:none}html.wn-lesson.wn-sheet #side #homeBtn{display:inline-block}}
+
+/* The base rule svg{width:100%} is for maps and pictures; a progress ring keeps its own size and has no frame. */
+svg.pring{width:auto;flex:none;border:0;background:none}
+/* start-page headings lead their cards */
+#finder .lh,.ux-welcome .lh{font-size:22px;margin:0 0 6px}
+/* Night look: chosen chips must stand out, headings match the day look, and the phone topic bar is dark too */
+html[data-theme="2052"] .lh{font-family:var(--wn-serif)}
+html[data-theme="2052"] .lbtn.sm[aria-pressed=true],html[data-theme="2052"] .lbtn.sm.on{background:#E8ECF7;color:#12151C;border-color:#E8ECF7}
+@media (max-width:760px){html[data-theme="2052"].wn-lesson #side{background:#1A1F29;border-color:#38415A}html[data-theme="2052"].wn-lesson .sheetbtn{background:#12151C;color:#F1F3F8;border-color:#6B7694}}
+/* Fraunces sets small headings tightly: give words room */
+html[data-theme] :is(h1,h2,h3,.dom,.fd-title){word-spacing:.05em}

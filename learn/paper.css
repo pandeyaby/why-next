@@ -71,8 +71,6 @@ html[data-theme="2052"] .dom{background:#161A22;text-transform:none;letter-spaci
 /* art slots */
 .dtitle{display:flex;align-items:center;gap:12px}.subj-ic{width:44px;height:44px;flex:none}
 #detail[data-band=early] .subj-ic{width:64px;height:64px}
-/* a shared lesson link opens on the lesson; the welcome and how-to cards follow it */
-html.wn-deep #main{display:flex;flex-direction:column}html.wn-deep #detail{order:-1}
 
 /* approved mockups: headings in soft Fraunces, Nunito body, answers as calm full-width rows, a quiet tick when right */
 html[data-theme] h1,html[data-theme] h2,html[data-theme] h3{font-variation-settings:"SOFT" 50,"opsz" 72}
@@ -123,8 +121,6 @@ html[data-theme="classic"] .qi.ok .fb{animation:wnfb .4s ease-out both}
 .sheetbtn{display:none}
 @media (max-width:760px){
 html.wn-lesson body{padding-bottom:84px}
-html.wn-lesson #main{display:flex;flex-direction:column}
-html.wn-lesson #detail{order:-1}
 html.wn-lesson #side{position:fixed;left:0;right:0;bottom:0;z-index:40;height:auto;max-height:84px;border:1.5px solid var(--wn-line,#E6DCC6);border-bottom:0;border-radius:16px 16px 0 0;background:var(--wn-card,#FFFDF8);overflow:hidden;padding-bottom:env(safe-area-inset-bottom)}
 html.wn-lesson #side header>h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}html.wn-lesson #side header>small,html.wn-lesson #side .themebtn,html.wn-lesson #side #filters,html.wn-lesson #side #list{display:none}
 html.wn-lesson #side header{display:flex;gap:8px;align-items:center;padding:10px 12px}
