@@ -40,7 +40,7 @@ def soften(text, sentence=True):
     h = re.sub(r'\bYear ([1-9]|1[0-3])\b', lambda m: f'{m.group(0)} (age {int(m.group(1)) + 4}–{int(m.group(1)) + 5})', h)
     if sentence:
         h = re.sub(r'^((?:<span class="ks" title="[^"]*">)?)([a-z])', lambda m: m.group(1) + m.group(2).upper(), h)
-        if not re.search(r'[.!?)]$', s.strip()): h = h.rstrip() + '.'
+        if not re.search(r'[.!?)]$|</span>\)$', h.strip()) and not re.search(r'[.!?]$', s.strip()): h = h.rstrip() + '.'
     return h
 rich = soften
 personal = lambda q: soften(q).replace('{{name}}', '<span class="who">your child</span>').replace('<span class="who">your child', '<span class="who">Your child', 1 if soften(q).startswith('{{name}}') else 0)
