@@ -1,6 +1,6 @@
 # Agent rules for this repo
 
-These rules are for coding agents and people working on Why Next. Weekly tidy-up rules are in [JANITOR.md](JANITOR.md). The statecharts for on-device state are in [docs/STATECHART.md](docs/STATECHART.md).
+These rules are for coding agents and people working on Why Next. Weekly tidy-up rules are in [JANITOR.md](JANITOR.md). The product North Star (mental models, epistemic independence, agency) is in [docs/NORTH_STAR.md](docs/NORTH_STAR.md). The statecharts for on-device state are in [docs/STATECHART.md](docs/STATECHART.md).
 
 ## Do this, not that (Why Next patterns)
 
@@ -17,7 +17,17 @@ Why Next is not a generic web app. Prefer the left column when tempted by the ri
 | Serve reels from orphan `reels-part-N` branches + mirrors (T1/T5); keep media out of the code tree | Commit mp4s onto `main` |
 | Guide: offline KB first; live Gemini only via `/api/guide` (no key in the page) | Put API keys or model calls in browser-only code |
 
-Lesson-builder preflight/postflight: `python3 scripts/gather_and_check.py` (see `learn/README.md`). Holdout quality set (do not tune rubrics against it): `npm run eval:holdout`.
+## Lesson builder (topics and flagship labs)
+
+Before choosing a new topic or designing a flagship lab, read [docs/NORTH_STAR.md](docs/NORTH_STAR.md) and apply its North Star Test. Prefer work that builds reusable mental models, epistemic independence, or agency/taste/human friction over syllabus rote for its own sake. Keep every existing mechanical rule:
+
+- Age mix: at least 2 of every 3 picks ages 2–11 (`scripts/pipeline/rank.cjs`).
+- Contrast / overlap: new young topics document the check against existing titles, key ideas, kid text and labs.
+- Missing-vector cap: 30 (`scripts/gather_and_check.py`, Guide eval).
+- Preflight/postflight: `python3 scripts/gather_and_check.py` (see `learn/README.md`).
+- Holdout quality set (do not tune rubrics against it): `npm run eval:holdout`.
+- Graph / lesson invariants: `python3 scripts/check_invariants.py`.
+- Flagship bar: [learn/pipeline/RUBRIC.md](learn/pipeline/RUBRIC.md).
 
 ## Git
 - Work on a non-`main` branch. Do not push to `main` without the maintainer's explicit yes.

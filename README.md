@@ -17,6 +17,7 @@ Status: draft (`whynext-0.6`). Topics, age bands and links were written and self
 | [`out/viewer.html`](out/viewer.html) | Interactive viewer (fast split build: the page plus `out/wn/*.js`, detail text loaded on demand) |
 | [`out/viewer-offline.html`](out/viewer-offline.html) | The same viewer in one file that works offline; just open it in a browser |
 | [`out/README.md`](out/README.md) | Full documentation: scope, method, standards policy, validation, example chains, known gaps |
+| [`docs/NORTH_STAR.md`](docs/NORTH_STAR.md) | Product North Star: mental models, epistemic independence, agency; checklist for new topics and labs |
 | [`out/REVIEW.md`](out/REVIEW.md) | Review log, with every finding and fix |
 | `out/topics.ext.json`, `out/dependencies.ext.json`, `out/clusters.ext.json`, `out/standards.ext.json` | The Why Next? additions: 826 topics, 2031 prerequisite links, 61 parent-facing cluster summaries, and 24 NGSS high-school codes (codes only) |
 | [`out/id-map.json`](out/id-map.json) | Mapping back to the original upstream topic ids. All 1590 upstream ids are kept verbatim. For each Why Next? topic it lists the upstream topics it links to directly and all upstream topics among its prerequisites |
