@@ -130,6 +130,7 @@ level, tone and settings. None is wired: an LLM brain needs a server-side proxy 
 
 ## Continuous lesson pipeline
 `scripts/lesson_pipeline.py` is the gate for new flagship lessons (bar: `learn/pipeline/RUBRIC.md`; queue: `learn/pipeline/queue.json`).
+Before choosing a topic or designing a lab, read [`docs/NORTH_STAR.md`](../docs/NORTH_STAR.md) and apply its North Star Test (mental models, epistemic independence, agency). It does not replace the age-mix, contrast/overlap, vector-cap, gather-and-check, holdout or invariant rules below.
 ```
 python3 scripts/gather_and_check.py                # L1: queue/age-mix/vectors dump + validators + offline eval + invariants
 python3 scripts/lesson_pipeline.py next            # rank missing topics by how many later topics they unblock

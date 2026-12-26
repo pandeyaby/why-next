@@ -5,6 +5,11 @@ every criterion 9 or 10 with concrete evidence. Anything less is logged under `f
 Cheap or templated lessons fail by design: Abhinav rejected duplicate auto-generated lessons.
 Before changing prompts or this rubric, run the sealed holdout set: `npm run eval:holdout`.
 
+Product intent sits above this bar: read [`docs/NORTH_STAR.md`](../../docs/NORTH_STAR.md) before picking a topic or
+designing a lab. A lesson can clear every gate below and still miss the North Star Test (reusable mental model;
+lab that tests a mechanism; not rote syllabus for its own sake). When writing the brief or review evidence, note
+which pillar the lesson serves (mental models, epistemic independence, agency/taste/friction).
+
 ## Automatic gates
 | Gate | What fails it |
 |---|---|
@@ -21,8 +26,8 @@ Before changing prompts or this rubric, run the sealed holdout set: `npm run eva
 - **accuracy**: every number, definition and rule checked against a named source; no simplification that is wrong.
 - **misconceptions**: the predictions and challenge feedback target the real, documented mistakes for this topic.
 - **lab_distinct**: the lab is about this topic's own mechanism; it could not be reused for another topic by changing labels.
-- **lab_teaches**: doing the tasks teaches the key idea; the learner discovers, the text confirms.
-- **predictions**: each prediction has a tempting wrong option that the lab then disproves.
+- **lab_teaches**: doing the tasks teaches the key idea; the learner discovers, the text confirms. Prefer a mechanism the learner can change, break or verify (North Star rows 1–2) over a click-through sequence.
+- **predictions**: each prediction has a tempting wrong option that the lab then disproves. Fluent-but-wrong options count; they train epistemic independence.
 - **challenge_feedback**: wrong answers get feedback that names the specific slip.
 - **readability**: plain words, short sentences, age-appropriate; within the readability limits.
 - **no_filler**: every sentence teaches or checks; no throat-clearing, no repeated template text.
