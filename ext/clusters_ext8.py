@@ -30,3 +30,6 @@ def extend8(CLUSTERS):
     # wave 103
     CLUSTERS[("Waves, Light & Sound", 4)] = CLUSTERS[("Waves, Light & Sound", 4)][:-1] + ", and hearing whether a sound is high and squeaky or low and deep."
     CLUSTERS[("Learning to Learn", 5)] = CLUSTERS[("Learning to Learn", 5)][:-1] + ", and saying whether you are sure or not sure yet, then checking."
+    # wave 104
+    CLUSTERS[("Friendship & Cooperation", 4)] = CLUSTERS[("Friendship & Cooperation", 4)][:-1] + ", and to wait for a gap and say 'excuse me', but to speak up at once if someone is hurt or in danger."
+    CLUSTERS[("Scientific Inquiry", 10)] = "Your child is using a fair test to find out what makes iron rust, changing one thing at a time, and seeing how paint, oil or zinc keep water and air away."
