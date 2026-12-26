@@ -23,7 +23,7 @@ ul.tree{list-style:none;padding-left:18px;margin:2px 0;border-left:1px dashed #d
 .st.h{background:#111827;color:#fff}.st.s{border:1px solid #9ca3af;color:#4b5563}.st.b{background:var(--bridge);color:#fff}
 .tog{cursor:pointer;color:#9ca3af;width:14px;display:inline-block;user-select:none}
 svg{width:100%;background:#fff;border:1px solid #e5e7eb;border-radius:8px}
-.grp{content-visibility:auto;contain-intrinsic-size:auto 600px}.cv{content-visibility:auto;contain-intrinsic-size:auto 700px}
+.grp{content-visibility:auto;contain-intrinsic-size:auto 600px}/* .cv is for cards of a known height: the chain can run past the 700px stand-in, over whatever comes next */.cv{content-visibility:auto;contain-intrinsic-size:auto 700px}
 .mapwrap{overflow:auto;max-height:70vh;border-radius:8px}.mapwrap svg{display:block;max-height:none!important}.mapbar{display:flex;gap:6px;margin:6px 0}
 dfn.gl{font-style:normal;border-bottom:2px dotted currentColor;cursor:help}details.teach{margin-top:8px}details.teach summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
 .legend span{margin-right:12px;font-size:12px}.muted{color:#6b7280}
@@ -191878,7 +191878,7 @@ function showLesson(){document.documentElement.classList.remove('wn-home');const
 function select(id,user){const picked=user!=='again'&&user!=='suggested',moved=picked&&(sel!==id||onHome())&&(sel!=null||user===true);if(picked)showLesson();sel=id;try{const H=document.documentElement;H.classList.add('wn-lesson');if(H.classList.contains('wn-sheet')){H.classList.remove('wn-sheet');if(user===true)scrollTo(0,0)}}catch(e){}try{const bn=N.get(id),a0=bn&&bn.a?+bn.a[0]:99,band=a0<=4?'early':a0<=10?'primary':a0<=13?'middle':'senior',dt=document.getElementById('detail');if(dt)dt.dataset.band=band}catch(e){}renderList();if(!onHome())try{history.replaceState(null,'','#t='+encodeURIComponent(id))}catch(e){}
  if(moved&&window.matchMedia&&matchMedia('(max-width: 800px)').matches)setTimeout(()=>{const d=document.getElementById('detail');if(d)d.scrollIntoView({block:'start'});setTimeout(()=>{if(typeof UX!=='undefined'&&UX.revealHead)UX.revealHead();},80)},0);const lz=LEARN.L[id]&&LEARN.L[id]._lz;if(lz)WN.lbload(N.get(id).k).then(()=>{if(sel===id&&!LEARN.L[id]._lz)select(id,'again')},()=>{const b=document.getElementById('lzwait');if(b)b.textContent='This lesson could not load. Check your connection and pick it again.'});
  document.getElementById('detail').innerHTML=`<div class="card" id="dcard"></div>${lz?'<section class="learn card"><p class="muted" id="lzwait" role="status">Loading the lesson…</p></section>':LEARN_PANEL.panel(id)}<div id="dclu"></div><div class="card cv"><b>Hard-prerequisite graph</b><div id="dgraph"></div></div>
- <div class="card cv"><b>Prerequisite chain</b> <span class="muted">(click ▸ to expand)</span><div id="dtree"></div></div>`;
+ <div class="card"><b>Prerequisite chain</b> <span class="muted">(click ▸ to expand)</span><div id="dtree"></div></div>`;
  if(!lz)LEARN_PANEL.mount(id);if(!onHome()&&user!=='again')document.getElementById('main').scrollTop=0;fill(id,true);
  if(!LEARN.L[id]&&WN.flag(id))WN.lload(N.get(id).k).then(()=>{if(sel===id&&LEARN.L[id])select(id,'again')});
  const need=needFor(id);(WN.has(need)?Promise.resolve():WN.load(need).then(()=>{if(sel===id)fill(id)})).then(()=>loadReasons(id),()=>{})}

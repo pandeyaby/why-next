@@ -37,6 +37,13 @@ const SCREENS = [['desktop', { viewport: { width: 1280, height: 900 } }], ['iPho
       await p.click('#list .item >> nth=6'); await p.waitForFunction(() => { const y = document.querySelector('#dcard h2').getBoundingClientRect().top; return y > -5 && y < 200 }); await ctx.close();
     });
   }
+  await test('a long prerequisite chain stays inside its card, clear of what comes next', async () => {
+    const { ctx, p } = await openPage(SCREENS[0][1]); await p.waitForFunction('window.WN_WARM');
+    /* a skipped card keeps the height of the lesson before, so open a short chain first; two frames let the browser settle on a size */
+    for (const id of ['mt_yYs2sYPwjl', 'mt_x68PoRveI0']) { await p.evaluate(id => select(id, true), id); await p.waitForSelector('#dtree .tree'); await p.evaluate(() => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)))) }
+    const over = await p.evaluate(() => { const t = document.getElementById('dtree'); return Math.round(t.getBoundingClientRect().bottom - t.closest('.card').getBoundingClientRect().bottom) });
+    assert.ok(over <= 0, `the chain runs ${over}px past its card`); await ctx.close();
+  });
   if (process.env.WN_ROOT) { await browser.close(); server.close(); process.exit(failures ? 1 : 0) }
 
   for (const [vp, opts] of SCREENS) {
