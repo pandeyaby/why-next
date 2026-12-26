@@ -1,0 +1,250 @@
+{
+ "topicId": "mt_Kc4JTdFFP0",
+ "title": "Sure or not sure yet? Say how sure you are",
+ "audience": "family",
+ "keyIdea": "After you answer, say how sure you are: \"I'm sure\" or \"I'm not sure yet\". Then check. Being sure is not the same as being right. You can feel sure and still be wrong, so check even when you feel sure. \"Not sure yet\" is useful. It tells you to look again, count again, or ask.",
+ "explain": {
+  "kid": [
+   "Count the dots. Say your answer. Then say how sure you are.",
+   "You can say, \"I'm sure.\" Or you can say, \"I'm not sure yet.\"",
+   "Then check. Count again, slowly. Being sure is not the same as being right.",
+   "Not sure yet is OK. It means look again, count again, or ask."
+  ],
+  "adult": [
+   "Ages 5 to 6. Your child answers, says how sure they are, and then checks. This is a first step in monitoring their own thinking. Development Matters 2021 asks Reception children to check by counting again.",
+   "A common mistake is to treat feeling sure as proof. A child can feel sure and still miscount, especially after a quick look. Another slip is to see \"not sure yet\" as a failure, instead of a sign to check.",
+   "Ask \"Are you sure, or not sure yet?\" before you say if the answer is right. Praise an honest \"not sure yet\" and the check that follows.",
+   "In the lab your child counts dots, picks an answer, says sure or not sure yet, checks, sees sure answers that are wrong, and chooses to count again or ask."
+  ]
+ },
+ "familyTip": "Ask your child how many buttons are on a coat. Before you check, ask, \"Are you sure, or not sure yet?\" Then count together.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Sort each one: a good next step, or not?",
+  "opts": {
+   "bins": [
+    "helps",
+    "does not help"
+   ],
+   "items": [
+    [
+     "check, even if sure",
+     0
+    ],
+    [
+     "count again",
+     0
+    ],
+    [
+     "ask someone",
+     0
+    ],
+    [
+     "stop because I feel sure",
+     1
+    ],
+    [
+     "guess and stop",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagsureyet",
+  "caption": "Flagship lab: answer, say sure or not sure yet, then check.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "You feel sure about your answer. What should you do next?",
+   "choices": [
+    "Check it",
+    "Stop, because sure means right",
+    "Change it without looking"
+   ],
+   "answer": 0,
+   "hint": "Feeling sure is not the same as being right.",
+   "explain": "Check it. You can feel sure and still be wrong, so check even when you feel sure."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "You answer {a} questions. You check every answer, even the sure ones. How many answers do you check?",
+   "answer": "a",
+   "params": {
+    "a": [
+     2,
+     6
+    ]
+   },
+   "hint": "Check every answer, not only the ones you are not sure about.",
+   "explain": "You check all {a} answers, because a sure answer can still be wrong."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "You are not sure yet. What helps?",
+   "choices": [
+    "Count again or ask",
+    "Guess and stop",
+    "Say you are sure"
+   ],
+   "answer": 0,
+   "hint": "Not sure yet is a sign to check.",
+   "explain": "Count again or ask. Guessing and stopping does not check your answer."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "Ted felt sure on {a} answers. {b} of those sure answers were wrong. How many of his sure answers were right?",
+   "answer": "a-b",
+   "params": {
+    "a": [
+     4,
+     6
+    ],
+    "b": [
+     1,
+     2
+    ]
+   },
+   "hint": "Take away the sure answers that were wrong.",
+   "explain": "{a} sure answers take away {b} wrong ones leaves {=a-b} sure answers that were right."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "After you check, your answer is wrong. What now?",
+   "choices": [
+    "Fix it",
+    "Keep it, because you felt sure",
+    "Hide it"
+   ],
+   "answer": 0,
+   "hint": "A check can show a slip. Then fix it.",
+   "explain": "Fix it. If the check shows the answer is wrong, change it."
+  }
+ ],
+ "mastery": {
+  "passMark": 3,
+  "draw": 4,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "What can you say after you answer?",
+    "choices": [
+     "I'm sure, or not sure yet",
+     "Only the answer, never how sure",
+     "Nothing at all"
+    ],
+    "answer": 0,
+    "hint": "Say how sure you are, then check.",
+    "explain": "You can say \"I'm sure\" or \"I'm not sure yet\". Then you check."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Ted felt sure and said 4. There were 5 dots. Was Ted right?",
+    "choices": [
+     "No, he was sure and wrong",
+     "Yes, because he felt sure",
+     "Yes, because 4 is close"
+    ],
+    "answer": 0,
+    "hint": "Count the dots. Feeling sure does not change the count.",
+    "explain": "No. There were 5 dots. Ted felt sure, but his answer was wrong."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Mia says, \"I'm not sure yet.\" What does that tell her to do?",
+    "choices": [
+     "Look again, count again, or ask",
+     "Guess and stop",
+     "Say she is sure"
+    ],
+    "answer": 0,
+    "hint": "Not sure yet is a useful sign.",
+    "explain": "It tells her to look again, count again, or ask before she says the answer is done."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "When should you check an answer?",
+    "choices": [
+     "Even when you feel sure",
+     "Only when you feel wrong",
+     "Never, if you answered fast"
+    ],
+    "answer": 0,
+    "hint": "Sure answers can still have slips.",
+    "explain": "Check even when you feel sure. Being sure is not the same as being right."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "You counted every dot twice. How can you feel?",
+    "choices": [
+     "Sure, and then still check",
+     "Sure, so never check",
+     "Not allowed to say sure"
+    ],
+    "answer": 0,
+    "hint": "You can feel sure and still check.",
+    "explain": "You can say you are sure, and then still check by counting again."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Which is a good thing to say?",
+    "choices": [
+     "I'm not sure yet, so I will count again",
+     "I'm not sure yet, so I will stop",
+     "I'm sure, so I will not look"
+    ],
+    "answer": 0,
+    "hint": "Not sure yet means check.",
+    "explain": "\"I'm not sure yet, so I will count again\" uses not sure yet as a sign to check."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "Sam checks {a} answers. {b} checks show a slip. How many checks show the answer was right?",
+    "answer": "a-b",
+    "params": {
+     "a": [
+      4,
+      7
+     ],
+     "b": [
+      1,
+      3
+     ]
+    },
+    "hint": "Take the slips away from all the checks.",
+    "explain": "{a} checks take away {b} slips leaves {=a-b} checks that show the answer was right."
+   },
+   {
+    "type": "numeric",
+    "id": "m8",
+    "prompt": "There are {a} dots. You say {a}. You check and count {a}. How many dots are there?",
+    "answer": "a",
+    "params": {
+     "a": [
+      3,
+      6
+     ]
+    },
+    "hint": "The check matches your answer.",
+    "explain": "There are {a} dots. Your answer and the check both say {a}."
+   }
+  ]
+ }
+}

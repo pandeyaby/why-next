@@ -1,0 +1,50 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Every derivative was checked by hand and, in the graph scene, against a central difference with h = 0.0005: d/dx (3x + 2)^5 = 15(3x + 2)^4, e^(x^2) gives 2x e^(x^2), sin(4x) gives 4cos(4x), cos(3x) gives -3sin(3x), sqrt(1 + x^2) gives x / sqrt(1 + x^2), (x^2)^3 = x^6 gives 6 at x = 1 both ways, and the four backward items (6x(x^2 + 1)^2, 3e^(3x), 2cos(2x), 10(2x + 1)^4) each come from the stated function. The rule is stated as dy/dx = dy/du x du/dx = f'(g(x)) g'(x) as in the Edexcel 9MA0, AQA 7357 and OCR H240 pure specifications, the delta argument is labelled as the reason (with g differentiable), and trig is in radians."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Targets the documented chain rule errors (students' difficulty seeing the composition and multiplying by the inner derivative is documented by Clark et al. 1997): forgetting the inner derivative (5(3x + 2)^4, cos(x^2), e^(3x^2)), replacing the bracket with x (5x^4, 20x^3), differentiating inside the outer function (e^(2x), cos(4), cos(2x)), treating e^u as a power (x^2 e^(x^2 - 1)), integrating instead of differentiating (1/6(3x + 2)^6), adding rates instead of multiplying (3 + 4 = 7), keeping the inner function instead of its derivative (3x, x^2, 4x) and cos/sin sign slips."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "The lab is about composition itself: linked x, u and y number lines whose moves multiply, tappable inner and outer pieces, derivative cards split into dy/du and du/dx, an outer-by-inner function picker whose tangent is drawn twice (with and without g'(x)) against a measured slope, and a backward trace from derivative to function. It shares no scene with the power rule, first principles, e^x or sin/cos labs; gate_lab_distinct finds it under 30% similar to every other flagship lab."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "The learner discovers the rule before it is stated: moving x by 1 moves u by 3 and y by 12 (then 2 and 10 with the other links), so the product appears from the numbers; in the graph scene only the solid f'(g(x)) g'(x) line touches the curve while the dashed outer-only line cuts it, and the readout shows the chain value equal to the measured slope. The won banners then name the rule and the backward scene shows the inner derivative as a factor."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Four predictions each with a tempting wrong option that the lab then disproves: 3 + 4 = 7 for chained rates (the y line shows 12), 5(3x + 2)^4 for d/dx (3x + 2)^5 (the card is accepted only as dy/du and the product is 15(3x + 2)^4), slope 3 for (x^2)^3 at x = 1 (the dashed line misses and the measured slope is 6), and 3e^(3x) as its own antiderivative (rejected: it would give 9e^(3x))."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Seven rotating challenge questions with tagged distractors and ten distinct replies (forgot, swap, epow, inside, add, divide, outer, part, sign, plus the default), and in-lab card slips with their own messages for keep, const, half, integ, power, factor, same and divide, so each wrong card or option names the specific slip rather than just marking it wrong."
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Kid paragraphs use short sentences and one worked example each (the bracket, the rates, the two steps, three other outer functions) and pass the learner kid limit in validate_lessons; adult text passes the 9.5 limit. Lab banners are three lines or fewer at 360 px, card labels fit on one line, and only four terms are introduced: composite, inner, outer, chain rule."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Every kid sentence gives a step, a reason or an example of the rule; adult paragraphs give the specification wording and key words, the delta-argument reason, the named errors with a self-check, and the lab walkthrough. The content gate finds no filler phrases and the explanation is under 12% shared with any other lesson."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked on 360 px screenshots in light and dark after Show me in every scene: number lines span the width with 12 px tick labels, expression pieces are at least 30 px wide and 44 px tall, derivative cards are a third of the width and 50 px tall, the function picker tiles are 36 px tall with the graph below and the solid/dashed key under it, and nothing is clipped. The canvas is 1.7 times as tall as wide on phones; walk.cjs passes on iPhone 13 and desktop."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every canvas action has a button twin (x - 1, x + 1, Switch links; Row n pieces; dy/du and du/dx cards; f(u) and g(x) choices with Point left and Point right; From each candidate); the x marker and the graph point can be dragged or moved with buttons; every result is spoken through the live region and set as the canvas aria-label with the numbers; solid versus dashed lines and ticks mean state is never shown by colour alone. axe is clean in both themes on desktop and iPhone 13."
+  }
+ },
+ "sources": [
+  "Pearson Edexcel (2017). A level Mathematics specification 9MA0, Paper 1 and 2 content 7.4: differentiate using the product rule, the quotient rule and the chain rule",
+  "AQA (2017). A-level Mathematics 7357 specification, G7: differentiate using the product rule, the quotient rule and the chain rule, including problems involving connected rates of change",
+  "Clark, J. M., Cordero, F., Cottrill, J., Czarnocha, B., DeVries, D. J., St. John, D., Tolias, G. and Vidakovic, D. (1997). Constructing a schema: the case of the chain rule. Journal of Mathematical Behavior 16(4), 345-364",
+  "Stewart, J. (2016). Calculus: Early Transcendentals, 8th edition, section 3.4 The Chain Rule"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Checked on 9 Dec 2026. Szpunar, Khan and Schacter 2013 (PNAS 110(16):6313-6317), experiment 2: tested students mind-wandered on 19% of probes against 39% (restudy) and 41% (no tests), so 'about 40% to 19%' in the adult text is exact and the lab's checkpoint idea is framed as short checks between parts. Stothart, Mitchum and Yehnert 2015 (JEP: HPP 41(4):893-897): notifications disrupted a sustained-attention task even when participants did not touch the phone, with mind wandering as the proposed route, so the text says the buzz 'pulls your attention away' rather than claiming a measured mind-wandering rate. Reichle, Reineberg and Schooler 2010 (eyes keep moving in mindless reading), Schooler, Reichle and Halpern 2004 (readers zone out without noticing until probed), Smallwood, Fishman and Schooler 2007 (comprehension cost), Feng, D'Mello and Graesser 2013 (more for difficult texts), Unsworth and McMillan 2013 (interest) and Smallwood et al. 2009 (low mood) match the claims made. The adult text says most studies use older students and adults."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Targets the real beliefs: reaching the end of the page means it went in (scene 0 prediction, tag eyes, p1, m1); after catching it you carry on, or restart the page (scene 1 prediction and the three wrong-line messages, tags on and top, p3); one check at the end is enough (scene 2 prediction and test failure, tag end, p4, m2); a hard text makes you concentrate so the mind wanders less (scene 3 prediction, tag interest, m9); an ignored phone has no effect (tag phone, m5); and mind wandering means you are lazy or bad at reading (tags lazy and quit, m6)."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "The mechanisms are this topic's own: an eye marker that keeps moving down the lines while a thought cloud is open and greys each line it passes, a draggable bookmark on caught-it pages whose wrong positions each get a different reason, paragraph checkpoints tested against three readings that report how many paragraphs must be reread, a more-or-less sort of research-based conditions, and a slot routine with a trap card. It differs from the labs for Moving breaks (movement after sitting), Feeling of not understanding (the 'huh?' feeling) and Reading to study (skim, scan, question); gate_lab_distinct found no lab over 30% shingle overlap."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "The learner discovers each rule before the done line names it: pressing Next line while the 'What is for tea?' cloud is open moves the eye on but greys line 3 with 'Line 3 did not go in', and catching it jumps back to that line; testing the page with only the end check reports 'You reread 4 paragraphs', and adding a check after each paragraph brings every reading to 1; dropping the bookmark on the line where the eyes are explains which lines would be skipped."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Four predictions, each with a tempting wrong option the scene disproves: 'They stop on the page' (the eye marker keeps moving while the cloud is open), 'Carry on from where my eyes are' (the bookmark there is refused with the skipped lines named), 'Only at the end of the page' (the test reports rereading up to 4 paragraphs), and 'Yes, it wanders less' for a very hard text (the card goes in More wandering). walk.cjs picked the first option each time and the reveal named the right one."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Six challenge questions with eleven slip tags, each with its own reply in whyWrong: eyes, lazy, on, top, interest, check, end, teacher, phone, fast and quit (e.g. 'Reading on from line 9 skips lines 6, 7 and 8, which never went in.'). Inside the scenes, wrong moves get reasons tied to the page: catching with no thought open, a bookmark line that went in fine, a bookmark not far enough back, back to the top, a checkpoint test that names the reading and paragraph, and each wrong routine step."
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "validate_lessons.py passes: learner kid text FK 3.8 (limit 6.5) and adult text 7.3 (limit 9.5). Kid paragraphs use short sentences, name mind wandering and zoning out with an example, and give the self-check question word for word. Canvas passage lines are 15 to 18 px and shrink only to fit a 296 px canvas (never below 12 px); goals are one to three lines."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "No filler pattern matches. Each kid paragraph does one job: what mind wandering is, why it is normal and when it happens more, checks after paragraphs, and how to restart. Numeric items use the topic's own quantities: lines reread after a wander (k), paragraphs reread with only an end-of-page check (n − k + 1), checks made every s minutes, and checks in a chapter of p pages of q paragraphs."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked canvas-only screenshots on Android 360 px dark (296 px canvas) and iPhone 13 light for every step before and after Show me, plus desktop dark. Fixes made from them: page lines clipped at the right edge now shrink to fit and leave room for the eye marker; the eye scene lays out from the space left so the Next line button is no longer cut off; the 'mind away' note moved above the page and wraps; check pills fill the width and their text fits; the corner tag that covered sorted cards was removed; the routine cards sit in two columns on phones so slots and cards fit; and the bookmark moved left of the line numbers."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every canvas action has a button: Next line and 'Caught it! My mind wandered'; 'Start at line N' for each line; add or remove a check after each paragraph and 'Test on 3 readings'; one button per card plus 'Put in:' buttons; and one button per routine card. Each action updates the canvas aria-label and speaks through c.say, and each scene opens with a plain description. Greyed lines are also told in words. The challenge uses buttons and a polite live region. walk.cjs: axe clean in both themes on desktop and iPhone 13, no console errors."
+  }
+ },
+ "sources": [
+  "Schooler, J. W., Reichle, E. D. and Halpern, D. V. (2004) Zoning out while reading: Evidence for dissociations between experience and metaconsciousness. In Levin, D. T. (ed.) Thinking and Seeing, MIT Press",
+  "Reichle, E. D., Reineberg, A. E. and Schooler, J. W. (2010) Eye movements during mindless reading. Psychological Science 21(9), 1300-1310",
+  "Smallwood, J., Fishman, D. J. and Schooler, J. W. (2007) Counting the cost of an absent mind. Psychonomic Bulletin and Review 14(2), 230-236",
+  "Szpunar, K. K., Khan, N. Y. and Schacter, D. L. (2013) Interpolated memory tests reduce mind wandering and improve learning of online lectures. PNAS 110(16), 6313-6317",
+  "Feng, S., D'Mello, S. and Graesser, A. C. (2013) Mind wandering while reading easy and difficult texts. Psychonomic Bulletin and Review 20(3), 586-592",
+  "Unsworth, N. and McMillan, B. D. (2013) Mind wandering and reading comprehension: Examining the roles of working memory capacity, interest, motivation, and topic experience. JEP: Learning, Memory, and Cognition 39(3), 832-842",
+  "Smallwood, J., Fitzgerald, A., Miles, L. K. and Phillips, L. H. (2009) Shifting moods, wandering minds. Emotion 9(2), 271-276",
+  "Stothart, C., Mitchum, A. and Yehnert, C. (2015) The attentional cost of receiving a cell phone notification. JEP: Human Perception and Performance 41(4), 893-897",
+  "DfE (2013) National Curriculum in England: English programmes of study, Years 3-6 reading comprehension",
+  "EEF (2018) Metacognition and Self-regulated Learning guidance report"
+ ]
+}

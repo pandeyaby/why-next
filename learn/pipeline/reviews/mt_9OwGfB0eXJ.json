@@ -1,0 +1,49 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Safety rules match RoSPA and CAPT home-safety advice and the topic brief: hold the handrail, one step at a time, walk rather than run, jump or slide down the rail, no pushing or playing on the stairs, keep toys, bags and shoes off the steps, look at the steps going down, sit and bump down on your bottom if hands are full or you feel wobbly, and hold a grown-up's hand if there is no rail. Step 3 marks 'No rail. Hold a grown-up's hand' as walk down with a grown-up, not bump down. Parameterised answers {n}, 2*n and {n} trips match their prompts."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Targets the common slips: stepping before holding the rail ('Hold the handrail first'), running ('Do not run on the stairs. You can trip and fall'), jumping ('Do not jump down steps'), leaving things on steps ('Leave them there?' answers 'Things on the steps can trip someone'), sliding down the rail, pushing, and walking down with full hands ('Your hands cannot hold the rail now. Sit down and bump down'). Predictions offer 'A toy' to hold and 'Yes, it can stay' for a ball on a step."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "Mechanism specific to stair safety: a side-view staircase with a blue handrail; drag a hand onto the rail (or tap hand then rail), then tap One step up / One step down so a shoe climbs and returns one step at a time while the hand travels along the rail, with Run and Jump showing why they are unsafe; drag a ball, bag, shoe and toy block off the steps into a basket; judge six pictured ways as Safe or Not safe; choose Walk and hold the rail, Sit and bump down, or Jump down for five trips down; check five statements. Lab_distinct gate passed (<= 30% shingle overlap)."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "Five task steps: climb up and back down holding the rail, one step at a time; clear 3 staircases (3, 3 and 2 things); check 6 ways (2 safe, 4 unsafe: run, jump, slide, push); choose for 5 trips down (hands free, hands full of toys, wobbly, no rail with a grown-up, carrying a big box); check 5 statements, 2 right and 3 wrong. Feedback after each action names the rule."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Three predictions with tempting wrong options that the task disproves: 'Going up the stairs, what do you hold?' A toy vs The handrail; 'A ball is on a step. Is that safe?' Yes, it can stay vs No, someone can trip; 'Is it safe to run down the stairs?' Yes vs No."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Challenge slip() names the slip: toy/norail 'Hold the handrail, not a toy'; jump 'Do not jump or take two steps at once'; run 'Do not run on the stairs'; mess 'Things on the steps can trip someone'; full 'If your hands are full, you cannot hold the rail. Sit and bump down'; slide 'Do not slide down the rail'; look 'Going down, look at the steps'. Six challenge questions cover these."
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Kid text is short sentences with everyday words (stairs, steps, handrail, walk, trip, bump down) for ages 4-5 with an adult; learn/validate_lessons.py passed."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Each kid paragraph adds one rule: hold the rail and one step at a time; walk, do not run, jump, slide or push; clear the steps; look at the steps, bump down if hands are full or wobbly, hold a grown-up if no rail. Adult paragraphs add terms, why stair falls happen, common mistakes, and what the lab asks."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Screenshots on Android and iPhone widths, light and dark, plus desktop: staircase, rail, hand, shoe, step buttons, basket and choice buttons fit the width with large tap targets; dark theme stays readable. Found and fixed before commit: the starting shoe was clipped at the left edge (moved inward); the step 3 caption 'Going down. Hands are free.' ran into the first answer button (caption moved above the buttons); the hand holding the rail had a heavy green outline that made it look green (outline changed to the rail blue). Phone sweep found 0 issues."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every canvas action has a button twin: 'Put hand on the rail', 'One step up', 'One step down', 'Run', 'Jump', each thing on the steps ('Ball', 'Bag', 'Shoe', 'Toy block') and 'Basket', 'Leave them there?', 'Safe' / 'Not safe', the three ways to go down, 'It is right' / 'It is not right', and challenge answers. The hand and the things on the steps can be dragged or tapped then tapped onto the rail or basket. Feedback goes to the live region and canvas aria-label. Walk passed on desktop and iPhone 13 (6 steps, 5 tasks, challenge shown), axe WCAG 2.1 AA clean in light and dark, no console or page errors. Class young gives big tap targets."
+  }
+ },
+ "sources": [
+  "Royal Society for the Prevention of Accidents (RoSPA), home safety advice: preventing falls on stairs (keep stairs clear, use the handrail, supervise young children)",
+  "Child Accident Prevention Trust (CAPT), falls prevention advice for babies and young children (keep stairs free of toys and clutter)",
+  "Department for Education (2021) Statutory framework for the early years foundation stage: Personal, Social and Emotional Development, managing self and keeping safe"
+ ]
+}

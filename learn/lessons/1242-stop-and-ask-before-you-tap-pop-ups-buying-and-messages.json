@@ -1,0 +1,254 @@
+{
+ "topicId": "mt_X3TEAN2IS1",
+ "title": "Stop and ask before you tap: pop-ups, buying and messages",
+ "audience": "learner",
+ "keyIdea": "Before you tap, stop and think, and ask a grown-up. Some things on a screen are new: a picture that pops up, a sign that says you won a prize, a button to buy gems, a new game, or a message from someone you do not know. Stop and ask a grown-up before you tap them. Gems and coins in a game can cost real money. Only talk to people you know, with a grown-up there. Do not tell anyone online your name, where you live or your school. If something scary pops up, stop, turn it over and tell a grown-up. You are not in trouble.",
+ "familyTip": "Sit with your child the next time they play on a tablet. Point at an advert or a buy button and ask, 'What do we do if this pops up?' Practise the answer together: stop, and come and ask. Say clearly that they will never be in trouble for telling you.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Fine to tap, or stop and ask? Drag each card to a box, or tap a card and then a box.",
+  "opts": {
+   "bins": [
+    "Fine to tap",
+    "Stop and ask"
+   ],
+   "items": [
+    [
+     "My own game, a grown-up said yes",
+     0
+    ],
+    [
+     "Next page of my story",
+     0
+    ],
+    [
+     "You won a prize! Tap here",
+     1
+    ],
+    [
+     "Buy 100 coins",
+     1
+    ],
+    [
+     "A message from someone I do not know",
+     1
+    ],
+    [
+     "Get a new game",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagasktap",
+  "caption": "Flagship lab: tap the things on Mo's tablet, sort tap or ask, see gems cost real money, do the scary-picture steps, and sort who is calling.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "When you play on a tablet, things can pop up. A sign says you won a prize. A button says buy gems. A message comes from someone you do not know. These are new things. Stop, and ask a grown-up before you tap.",
+   "A prize sign wants you to tap it. It is not a real prize. Gems and coins in a game can cost real money from a grown-up's card. So ask first, every time.",
+   "Only talk to people you know, like Grandma, with a grown-up there. If someone you do not know says hello, or asks where you live, do not answer. Tell a grown-up.",
+   "If a scary picture pops up, it is not your fault. Stop. Turn the tablet over. Tell a grown-up. You are not in trouble. Telling is the right thing to do."
+  ],
+  "adult": [
+   "Ages 4 to 5. This follows the UKCIS Education for a Connected World framework (2020) for early years to age 7. Children ask permission before doing something online. They talk online only with adult support, to people they know. They learn that name, address, birthday and age are personal information. It uses Childnet's Smartie the Penguin rule: before you tap and click, stop and think, and tell someone.",
+   "Key words: pop-up, advert, buy, real money, message, someone I know, someone I do not know, stop, ask, tell. Young children often think game coins and gems are pretend. In-app purchases charge the card saved on the device, so turn on purchase approval or a password in the device settings.",
+   "Common mistakes: tapping a prize pop-up because it looks like a reward; thinking a friendly message means a friend; trying to fix a scary or strange screen alone because they fear being told off; and keeping quiet. Be careful to praise telling, never punish it, so your child keeps telling you.",
+   "In the lab your child taps the four things on Mo's tablet to find out what each one is. They sort cards into fine to tap or stop and ask. They tap Buy and watch a real coin leave the grown-up's purse. They tap stop, turn it over and tell in order, and sort calls into OK with a grown-up or stop and tell."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "A sign pops up: 'You won a prize! Tap here!' What do you do?",
+   "choices": [
+    "Stop and ask a grown-up",
+    "Tap it to get the prize",
+    "Tap it lots of times"
+   ],
+   "answer": 0,
+   "hint": "Is it something new that popped up? What is the rule for new things?",
+   "explain": "A prize sign wants you to tap it. It is not a real prize. Stop and ask a grown-up first."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "The grown-up's purse has {n} coins. Mo taps Buy one time. How many coins are left?",
+   "answer": "n-1",
+   "params": {
+    "n": [
+     3,
+     9
+    ]
+   },
+   "hint": "One tap on Buy takes one real coin. Take 1 away.",
+   "explain": "{n} take away 1 is {=n-1}. Gems cost real money, so stop and ask before you tap Buy."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "Someone you do not know sends a message: 'Hi! Be my friend!' What do you do?",
+   "choices": [
+    "Stop and tell a grown-up",
+    "Say yes",
+    "Tell them where you live"
+   ],
+   "answer": 0,
+   "hint": "Do you know them? Is a grown-up with you?",
+   "explain": "You do not know them, even if they are friendly. Do not answer. Tell a grown-up."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "Mo sees {n} pop-ups today. He stops and asks a grown-up about each one. How many times does he ask?",
+   "answer": "n",
+   "params": {
+    "n": [
+     2,
+     6
+    ]
+   },
+   "hint": "One pop-up, one ask. Count the pop-ups.",
+   "explain": "Mo asks {=n} times, once for every pop-up. Every new thing gets a stop and ask."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "A scary picture pops up on the tablet. What do you do first?",
+   "choices": [
+    "Stop: hands off",
+    "Keep watching",
+    "Hide it and tell nobody"
+   ],
+   "answer": 0,
+   "hint": "What is the first of the three steps?",
+   "explain": "First stop. Then turn it over. Then tell a grown-up. You are not in trouble."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Are gems and coins in a game free?",
+    "choices": [
+     "No, they can cost real money",
+     "Yes, they are pretend",
+     "Yes, if you tap fast"
+    ],
+    "answer": 0,
+    "hint": "Where does the money come from when you tap Buy?",
+    "explain": "Gems and coins can cost real money from a grown-up's card. Always ask first."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Mo saw a scary picture and told Mum. Is Mo in trouble?",
+    "choices": [
+     "No, telling is right",
+     "Yes, he will be told off",
+     "Only if he broke it"
+    ],
+    "answer": 0,
+    "hint": "Was the picture Mo's fault?",
+    "explain": "It was not Mo's fault. Telling a grown-up is the right thing, so Mo is not in trouble."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Which one is fine to tap?",
+    "choices": [
+     "The next page of my story",
+     "Buy 100 gems",
+     "Get a new game"
+    ],
+    "answer": 0,
+    "hint": "Which one is part of what you are already doing?",
+    "explain": "Turning the page in your own story is fine. Buying and new games need a grown-up first."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "A player in a game asks, 'Where do you live?' What do you do?",
+    "choices": [
+     "Do not tell. Tell a grown-up",
+     "Tell them",
+     "Tell them your school"
+    ],
+    "answer": 0,
+    "hint": "Is where you live about you?",
+    "explain": "Where you live and your school are about you. Do not tell. Get a grown-up."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Grandma video calls, and Dad is with you. Is that OK?",
+    "choices": [
+     "Yes, I know her and Dad is here",
+     "No, never talk to anyone",
+     "Only if I tell her my password"
+    ],
+    "answer": 0,
+    "hint": "Do you know Grandma? Is a grown-up with you?",
+    "explain": "You know Grandma and Dad is right there, so it is OK to talk."
+   },
+   {
+    "type": "numeric",
+    "id": "m6",
+    "prompt": "The purse has {n} coins. Mo taps Buy {k} times. How many coins are left?",
+    "answer": "n-k",
+    "params": {
+     "n": [
+      6,
+      10
+     ],
+     "k": [
+      2,
+      4
+     ]
+    },
+    "hint": "Each tap takes one coin. Take {k} away from {n}.",
+    "explain": "{n} take away {k} is {=n-k}. Every tap on Buy costs real money."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "Mo saw {a} pop-ups in the morning and {b} in the afternoon. He asked a grown-up about every one. How many times did he ask?",
+    "answer": "a+b",
+    "params": {
+     "a": [
+      1,
+      4
+     ],
+     "b": [
+      1,
+      4
+     ]
+    },
+    "hint": "One ask for each pop-up. Add the morning and the afternoon.",
+    "explain": "{a} and {b} make {=a+b}. Every pop-up gets a stop and ask."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "A new game says, 'Get me now!' What do you do?",
+    "choices": [
+     "Ask a grown-up first",
+     "Get it now",
+     "Tap yes to everything"
+    ],
+    "answer": 0,
+    "hint": "Is a new game something new? What do we do with new things?",
+    "explain": "A new game is a new thing, so ask a grown-up before you tap."
+   }
+  ]
+ }
+}

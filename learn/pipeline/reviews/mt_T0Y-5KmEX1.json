@@ -1,0 +1,50 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Checked on 10 Dec 2026. NHS 'Baby teething symptoms' (reviewed May 2026): most children have all their milk teeth by 2 to 3, so the text says 'by the time they are 3' and the adult text '2 to 3'. NHS 'Children's teeth' (reviewed June 2025): permanent back teeth usually start to come through at about 6 or 7, matching the six-year molar scene. ADA MouthHealthy shedding chart for lower teeth (central incisors 6-7, lateral 7-8, canines 9-12, first molars 9-11, second molars 10-12) gives every age label in JAW and the 'bottom front teeth first' rule. 20 milk teeth (10 + 10) and up to 32 adult teeth, with the 4 wisdom teeth not always coming through, are standard counts; the 12 adult back teeth that replace nothing are why 20 + 4 six-year molars = 24 in m4. Root resorption caused by the erupting successor tooth is the mechanism behind 'melts the root', and the adult text names it (resorbed)."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Targets the documented beliefs about losing teeth: the new tooth grows out of the old one or only after the gap appears (scene 1 prediction, m2); a wobbly tooth is rotten or was knocked (challenge tags rot and hit, p1 distractors); the big back teeth go first (scene 2 prediction, tag back, p3); the six-year molars are milk teeth that will fall out, or extra teeth (scene 3 prediction and the 'in place of a milk tooth' trap, tags milk and extra, p5, m6); adult teeth grow back (tag regrow, m5); and pulling a tooth that still has its root (yank message in scene 1, m9)."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "The mechanisms belong to tooth replacement and nothing else: a cut-away jaw where dragging the hidden adult tooth upward shortens the milk tooth's drawn root in quarter steps until the tooth tilts ('wobble!') and drops out showing a stub root; a top-down U-shaped bottom jaw where each tapped milk tooth reveals its ADA shedding age; dotted spaces behind the last milk tooth that accept the six-year molars while drops on milk teeth are refused with a reason. It differs from Types of teeth (tooth shapes and jobs, quarter counting) and Brushing my teeth (cleaning surfaces); gate_lab_distinct found no flagship lab over 30% shingle overlap."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "The learner sees each idea happen before the done line states it: pressing 'Pull the milk tooth out' first is refused because the long root still holds it, and only pushing the adult tooth up melts the root (the drawn root shrinks from full to a stub and the label 'wobble!' appears at half); tapping a back tooth shows 'about 10 to 12' while the front teeth show 'about 6'; trying to put a six-year molar in place of a milk tooth is refused and the count line then shows 10 milk teeth plus 2 new adult teeth on the bottom."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Three predictions, each with a tempting wrong option the lab then disproves: 'It grows out of the old milk tooth' (the adult tooth is visible in the jaw from the start), 'The big back teeth' go first (their labels read 10 to 12, the front teeth 6 to 7), and 'A back milk tooth' makes room for the six-year molar (that drop is refused and the molar goes in a new space). A.reveal names the learner's own prediction in each done line."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Every wrong challenge answer has its own reply from slipFor naming the slip: rot and hit (wobbling is caused by the adult tooth melting the root), back and pointy (with the real ages 10 to 12 and 9 to 12), milk and extra (the six-year molar replaces nothing and every child gets four), count32 and count10 (32 is the grown-up maximum, 10 is one row), regrow (no third set), root and tiny (the root melted, the new tooth stays in the gum). In-lab slips also differ: lateral, canine and molar taps each give their own message."
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "validate_lessons.py passes the learner kid limit; kid paragraphs use short sentences and everyday words (milk teeth, root, gum, wobbly, gap) and explain the one new term, six-year molars, in place. Numbers stay within 32 for ages 6-7 (20 − n, a + b, 20 + k, 32 − n). Canvas banners are one or two short sentences, and every button label says one action, such as 'Push the adult tooth up' or 'Put it behind the last tooth on the left'."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Each kid paragraph carries one idea (two sets and counts; why a tooth wobbles; the order teeth fall out; the six-year molars), and each adult paragraph carries curriculum and key words, sourced ages and the mechanism, named mistakes, and a safety note plus what the lab does. No sentence restates the key idea, the filler gate passes, and the explanation is under 12% shingle overlap with every other lesson, including Types of teeth."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked on iPhone 13 screenshots in light and dark: the canvas uses ratio 1.5 on narrow screens, banners wrap inside the frame, the U-shaped jaw keeps every milk tooth at radius 21 px with a 12 px tap margin, the 'Push it up' target is 240 by 56 px, the six-year molar spaces are about 67 by 63 px, and the sort cards are two columns with bins 96 px tall. Age labels sit inside the arch so nothing is clipped at the edges, and the fallen-tooth label sits above the tooth."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "walk.cjs on desktop and iPhone 13 completes all four tasks with Show me, shows the challenge, and axe (WCAG 2.1 AA) finds no violations in either theme. Every canvas action has a button: push the adult tooth up and pull the milk tooth out, one button per bottom tooth (named by tooth and side), molar placement buttons including the trap, and card and box buttons. Each action rewrites the canvas aria-label and the live c.say line; bin labels on light fills use a dark ink in both themes."
+  }
+ },
+ "sources": [
+  "NHS, Baby teething symptoms (nhs.uk, reviewed 14 May 2026): order of eruption; all milk teeth by 2 to 3",
+  "NHS, Children's teeth (nhs.uk, reviewed 30 June 2025): permanent back teeth from about 6 or 7",
+  "American Dental Association, MouthHealthy eruption charts for primary and permanent teeth (shedding ages for lower teeth)",
+  "DfE (2013) National Curriculum in England, Science programmes of study, Year 2: animals, including humans"
+ ]
+}

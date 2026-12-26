@@ -1,0 +1,278 @@
+{
+ "topicId": "mt_vuNjYx3qOy",
+ "title": "Moments: the turning effect of a force",
+ "audience": "learner",
+ "keyIdea": "A moment is the turning effect of a force about a pivot. Moment = force × perpendicular distance from the pivot to the line of the force, measured in newton metres (N m). The further out you push, the less force you need, which is why spanners and door handles are long. A pull along the spanner passes through the pivot, so its moment is zero. An object balances when the total clockwise moment equals the total anticlockwise moment: this is the principle of moments.",
+ "familyTip": "Try a door at home: push it shut with one finger near the handle, then near the hinges. Ask why the second push is so much harder, and how many times more force it might need if you push at a tenth of the distance.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Work out force × distance on each side of the pivot. Put each see-saw in the box for what it does. Drag each card, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Left side goes down",
+    "Balances",
+    "Right side goes down"
+   ],
+   "items": [
+    [
+     "Left 600 N at 1 m, right 300 N at 2 m",
+     1
+    ],
+    [
+     "Left 500 N at 2 m, right 600 N at 1.5 m",
+     0
+    ],
+    [
+     "Left 400 N at 1.5 m, right 300 N at 2.5 m",
+     2
+    ],
+    [
+     "Left 200 N at 3 m, right 400 N at 1.5 m",
+     1
+    ],
+    [
+     "Left 300 N at 1 m, right 100 N at 2 m",
+     0
+    ],
+    [
+     "Left 250 N at 2 m, right 600 N at 1 m",
+     2
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagmoment",
+  "caption": "Flagship lab: undo a bolt with a spanner, swing the push to see the perpendicular distance, call see-saws, then balance them by the principle of moments.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "A force can make things turn. The turning point is the pivot. A door turns on its hinges. A spanner turns a bolt. The turning effect of a force is called its moment. Moment = force × distance from the pivot. The force is in newtons (N) and the distance in metres (m). So a moment is in newton metres, N m. A push of 150 N at 0.4 m gives 150 × 0.4 = 60 N m.",
+   "Push further out and you need less force for the same moment. A bolt that needs 60 N m takes 300 N at 0.2 m, but only 150 N at 0.4 m. That is why a long spanner helps.",
+   "The distance must be at right angles to the force. If you pull along the spanner, the pull goes through the bolt. Then the distance is 0, so the moment is 0.",
+   "A see-saw balances when the moments on each side are equal. A 600 N adult at 1 m balances a 300 N child at 2 m, since 600 × 1 = 300 × 2. The heavier person does not always win."
+  ],
+  "adult": [
+   "Ages 12 to 14. The KS3 programme of study lists the moment as the turning effect of a force. Moment = force × perpendicular distance from the pivot to the line of action of the force, M = F d, in newton metres (N m). At GCSE the same idea is applied to levers and gears. The perpendicular distance matters. For a force at angle θ to a spanner of length d, the perpendicular distance is d sin θ. So a push at right angles gives the biggest moment, and a pull along the spanner gives none.",
+   "Principle of moments: an object is balanced when the sum of the clockwise moments about the pivot equals the sum of the anticlockwise moments. With two people on one side, add their moments, not their weights.",
+   "Common mistakes: thinking the heavier side always goes down; adding force and distance, or dividing them, instead of multiplying; measuring the distance from the end of the beam, not from the pivot; using the slanted length instead of the perpendicular distance; writing the unit as N/m; and averaging weights instead of adding moments. Be careful that every distance is in metres.",
+   "In the lab you undo a bolt with three forces and find that 100 N fails even at the end of the spanner. You swing a 200 N push through 90°, 60°, 30° and 0° to watch the perpendicular distance fall to zero. You call three see-saws, then balance 400 N at 1.5 m in different ways and balance two people with one weight."
+  ]
+ },
+ "practice": [
+  {
+   "type": "numeric",
+   "id": "p1",
+   "prompt": "A {f} N force acts at right angles {d} m from a pivot. What is its moment, in N m?",
+   "answer": "f*d",
+   "params": {
+    "f": [
+     10,
+     60
+    ],
+    "d": [
+     1,
+     4
+    ]
+   },
+   "hint": "Multiply the force by the distance from the pivot.",
+   "explain": "Moment = force × distance = {f} × {d} = {=f*d} N m."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "{=k*100} N sits {d} m to the left of a see-saw's pivot. What force, in N, placed 2 m to the right balances it?",
+   "answer": "k*100*d/2",
+   "params": {
+    "k": [
+     2,
+     6
+    ],
+    "d": [
+     1,
+     4
+    ]
+   },
+   "hint": "Work out the left moment first, then divide it by 2 m.",
+   "explain": "Left moment = {=k*100} × {d} = {=k*100*d} N m. To balance, the right moment must match: {=k*100*d} ÷ 2 = {=k*50*d} N."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "You push a door at right angles with the same force, first near the handle, then near the hinges. What happens to the moment?",
+   "choices": [
+    "It gets smaller near the hinges",
+    "It stays the same",
+    "It gets bigger near the hinges"
+   ],
+   "answer": 0,
+   "hint": "Moment = force × distance from the pivot. Which distance is smaller?",
+   "explain": "Near the hinges the distance from the pivot is smaller, so force × distance is smaller and the door is harder to turn."
+  },
+  {
+   "type": "mc",
+   "id": "p4",
+   "prompt": "Left: 500 N at 2 m. Right: 600 N at 1.5 m. Which side goes down?",
+   "choices": [
+    "The left side",
+    "The right side",
+    "It balances"
+   ],
+   "answer": 0,
+   "hint": "Work out force × distance on each side and compare.",
+   "explain": "Left: 500 × 2 = 1000 N m. Right: 600 × 1.5 = 900 N m. The left moment is bigger, so the left goes down, even though the right is heavier."
+  },
+  {
+   "type": "numeric",
+   "id": "p5",
+   "prompt": "On the left of a pivot, {=a*100} N sits 2 m out and {=b*100} N sits 1 m out. What is the total anticlockwise moment, in N m?",
+   "answer": "a*200+b*100",
+   "params": {
+    "a": [
+     1,
+     5
+    ],
+    "b": [
+     1,
+     5
+    ]
+   },
+   "hint": "Find each moment, then add them.",
+   "explain": "{=a*100} × 2 = {=a*200} N m and {=b*100} × 1 = {=b*100} N m, so the total is {=a*200+b*100} N m."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "numeric",
+    "id": "m1",
+    "prompt": "You push a gate with {f} N at right angles, {d} m from its hinges. What is the moment, in N m?",
+    "answer": "f*d",
+    "params": {
+     "f": [
+      10,
+      60
+     ],
+     "d": [
+      1,
+      3
+     ]
+    },
+    "hint": "Moment = force × perpendicular distance.",
+    "explain": "Moment = force × perpendicular distance = {f} × {d} = {=f*d} N m."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "What is the unit of a moment?",
+    "choices": [
+     "N m (newton metre)",
+     "N/m (newton per metre)",
+     "N (newton)"
+    ],
+    "answer": 0,
+    "hint": "A moment is a force multiplied by a distance.",
+    "explain": "Force in newtons times distance in metres gives newton metres, N m."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "You pull with 80 N along a 0.3 m spanner, straight towards the bolt. What is the moment?",
+    "choices": [
+     "0 N m",
+     "24 N m",
+     "80 N m"
+    ],
+    "answer": 0,
+    "hint": "What is the perpendicular distance from the bolt to a line that passes through it?",
+    "explain": "The pull passes through the bolt, so the perpendicular distance is 0 and the moment is 80 × 0 = 0 N m."
+   },
+   {
+    "type": "numeric",
+    "id": "m4",
+    "prompt": "{=k*60} N sits 2 m to the left of a pivot. What weight, in N, sitting 3 m to the right balances it?",
+    "answer": "k*40",
+    "params": {
+     "k": [
+      3,
+      10
+     ]
+    },
+    "hint": "Find the left moment, then divide by 3 m.",
+    "explain": "Left moment = {=k*60} × 2 = {=k*120} N m. Right: weight × 3 = {=k*120}, so the weight is {=k*40} N."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "When a see-saw balances, which statement is true?",
+    "choices": [
+     "Total clockwise moment = total anticlockwise moment",
+     "The forces on each side are equal",
+     "The distances on each side are equal"
+    ],
+    "answer": 0,
+    "hint": "Balance depends on force and distance together.",
+    "explain": "The principle of moments: balanced means the clockwise and anticlockwise moments about the pivot are equal. The forces and distances can both differ."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Why is a door handle put far from the hinges?",
+    "choices": [
+     "More distance gives more moment for the same push",
+     "It makes the door lighter",
+     "It makes your push a bigger force"
+    ],
+    "answer": 0,
+    "hint": "Think of moment = force × distance.",
+    "explain": "A bigger distance from the pivot gives a bigger moment for the same force, so the door opens with a small push."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "A nut needs a moment of {=k*30} N m to undo. You push at right angles at the end of a 0.3 m spanner. What force, in N, do you need?",
+    "answer": "k*100",
+    "params": {
+     "k": [
+      1,
+      5
+     ]
+    },
+    "hint": "Force = moment ÷ distance.",
+    "explain": "Force = {=k*30} ÷ 0.3 = {=k*100} N."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "A 100 N push acts 0.5 m from a hinge, but at an angle, so the perpendicular distance from the hinge to its line is 0.3 m. What is the moment?",
+    "choices": [
+     "30 N m",
+     "50 N m",
+     "80 N m"
+    ],
+    "answer": 0,
+    "hint": "Use the perpendicular distance, not the 0.5 m along the door.",
+    "explain": "Moment = 100 × 0.3 = 30 N m. The 0.5 m is not at right angles to the push."
+   },
+   {
+    "type": "mc",
+    "id": "m9",
+    "prompt": "Left: 300 N at 2 m and 200 N at 1 m. Right: one person 2 m out. What weight balances it?",
+    "choices": [
+     "400 N",
+     "250 N",
+     "500 N"
+    ],
+    "answer": 0,
+    "hint": "Add the two left moments, then divide by 2 m.",
+    "explain": "Left: 300 × 2 + 200 × 1 = 800 N m. Right: weight × 2 = 800, so the weight is 400 N."
+   }
+  ]
+ }
+}

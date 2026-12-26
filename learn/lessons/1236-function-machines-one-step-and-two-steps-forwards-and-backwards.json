@@ -1,0 +1,270 @@
+{
+ "topicId": "mt_oAJIIq_bsi",
+ "title": "Function machines: one step and two steps, forwards and backwards",
+ "audience": "learner",
+ "keyIdea": "A function machine does the same steps to every input, in order, and gives an output: 4 → ×3 → 12. With two steps, the order matters: 4 → ×2 → +1 gives 9, but 4 → +1 → ×2 gives 10. To find the input from the output, work backwards: undo the last step first, using its inverse (− undoes +, ÷ undoes ×). From 15 out of ×2 then +1, go 15 − 1 = 14, then 14 ÷ 2 = 7, and check: 7 × 2 + 1 = 15. To find a hidden rule, test it on every input-output pair, because one pair fits many rules: 2 → 5 fits +3 and also ×2 then +1.",
+ "familyTip": "Play 'secret machine' with your child: choose a two-step rule such as 'double it, then add 1'. They give you numbers and you say what comes out. After three goes, can they say the rule? Then ask: if 21 came out, what went in?",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "4 goes into each machine. Does 9 or 10 come out? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "9 comes out",
+    "10 comes out"
+   ],
+   "items": [
+    [
+     "×2, then +1",
+     0
+    ],
+    [
+     "+1, then ×2",
+     1
+    ],
+    [
+     "×3, then −3",
+     0
+    ],
+    [
+     "×2, then +2",
+     1
+    ],
+    [
+     "+5",
+     0
+    ],
+    [
+     "×3, then −2",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagfnmach",
+  "caption": "Flagship lab: feed a machine, swap two steps, undo the last step first to go back, test rules on every pair, build two machines.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "A function machine does the same thing to every number you put in. The number that goes in is the input. The number that comes out is the output. Put 4 into a ×3 machine and 12 comes out. Put 10 in and 30 comes out. The rule stays the same.",
+   "Some machines have two steps. They always do the first step, then the second. Order matters. Put 4 into ×2 then +1: 4 × 2 = 8, and 8 + 1 = 9. Now swap the steps: 4 + 1 = 5, and 5 × 2 = 10. The steps are the same, but the output is not.",
+   "What if you know the output and want the input? Work backwards. Undo the last step first, with its inverse. Take away undoes add, and divide undoes times. If 15 came out of ×2 then +1, do 15 − 1 = 14, then 14 ÷ 2 = 7. Check by going forwards: 7 × 2 + 1 = 15.",
+   "To find a secret rule, test lots of inputs. One pair is not enough. If 2 goes in and 5 comes out, the rule could be +3, or ×2 then +1, or ×3 then −1. Put in 3. If 7 comes out, +3 is wrong, because 3 + 3 = 6. Keep only the rule that fits every pair."
+  ],
+  "adult": [
+   "This is for ages 9 to 11. In England, Year 6 pupils learn to use simple formulae and to write missing number problems with letters. Function machines are the usual first step (White Rose Maths, Year 6 Algebra). Key words: input, output, function, operation, two-step, inverse operation, rule.",
+   "In a two-step machine, the second step works on the result of the first. So ×2 then +3 adds 3 to the double, but +3 then ×2 adds 6 to the double. The outputs never match. Working backwards uses the inverse steps in reverse order. It is the same idea as solving 2x + 1 = 15 later on.",
+   "Common mistakes: doing the steps in the wrong order, or stopping after the first step. Undoing in the same order as forwards, so ×2 is undone before +1. Doing a step again instead of its inverse, such as adding 1 when you should take 1 away. Be careful with one pair: many rules fit it.",
+   "In the lab your child feeds numbers into a ×3 machine. They run 4 through ×2 then +1, then through the swapped machine. They drop inverse tiles into undo slots to send an output back up, then check forwards. They probe a secret machine, test rule cards on every pair, and build two machines that turn 3 into 11."
+  ]
+ },
+ "practice": [
+  {
+   "type": "numeric",
+   "id": "p1",
+   "prompt": "{n} goes into a machine that does ×3, then +2. What comes out?",
+   "answer": "3*n+2",
+   "params": {
+    "n": [
+     2,
+     9
+    ]
+   },
+   "hint": "Do ×3 first, then add 2 to that answer.",
+   "explain": "{n} × 3 = {=3*n}, then {=3*n} + 2 = {=3*n+2}."
+  },
+  {
+   "type": "mc",
+   "id": "p2",
+   "prompt": "A machine does ×2, then +1. The output is 15. Which step do you undo first?",
+   "choices": [
+    "+1, by taking 1 away",
+    "×2, by dividing by 2",
+    "+1, by adding 1 again"
+   ],
+   "answer": 0,
+   "hint": "Which step happened last? Undo that one first, with its inverse.",
+   "explain": "+1 happened last, so undo it first with −1: 15 − 1 = 14. Then undo ×2 with ÷2: 14 ÷ 2 = 7."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "A machine does +4, then ×2. The output is {=(n+4)*2}. What was the input?",
+   "answer": "n",
+   "params": {
+    "n": [
+     1,
+     9
+    ]
+   },
+   "hint": "Undo the last step first: ÷2. Then undo +4 with −4.",
+   "explain": "{=(n+4)*2} ÷ 2 = {=n+4}, then {=n+4} − 4 = {n}. Check: ({n} + 4) × 2 = {=(n+4)*2}."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "A machine does ×{a}, then −1. You put in {n}. What comes out?",
+   "answer": "a*n-1",
+   "params": {
+    "a": [
+     2,
+     5
+    ],
+    "n": [
+     3,
+     8
+    ]
+   },
+   "hint": "Times by {a} first, then take away 1.",
+   "explain": "{n} × {a} = {=a*n}, then {=a*n} − 1 = {=a*n-1}."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "A secret machine turns 2 into 5. Which is true?",
+   "choices": [
+    "Many rules fit, so test more inputs",
+    "The rule must be +3",
+    "The rule must be ×2 then +1"
+   ],
+   "answer": 0,
+   "hint": "Try +3, ×2 then +1, and ×3 then −1 on the input 2.",
+   "explain": "2 + 3 = 5, 2 × 2 + 1 = 5 and 2 × 3 − 1 = 5. One pair fits all three, so you need more pairs to find the rule."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "numeric",
+    "id": "m1",
+    "prompt": "{n} goes into ×4, then −3. What comes out?",
+    "answer": "4*n-3",
+    "params": {
+     "n": [
+      2,
+      9
+     ]
+    },
+    "hint": "Do the top step first: × 4. Then take away 3.",
+    "explain": "{n} × 4 = {=4*n}, and {=4*n} − 3 = {=4*n-3}."
+   },
+   {
+    "type": "numeric",
+    "id": "m2",
+    "prompt": "{n} goes into +3, then ×2. What comes out?",
+    "answer": "(n+3)*2",
+    "params": {
+     "n": [
+      1,
+      9
+     ]
+    },
+    "hint": "Add 3 first, then double the answer.",
+    "explain": "{n} + 3 = {=n+3}, then {=n+3} × 2 = {=(n+3)*2}. If you doubled first you would get {=2*n+3}, a different output."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "What undoes ÷4?",
+    "choices": [
+     "×4",
+     "−4",
+     "÷4 again"
+    ],
+    "answer": 0,
+    "hint": "Which operation is the inverse of divide?",
+    "explain": "Times undoes divide, so ×4 undoes ÷4. −4 would undo +4."
+   },
+   {
+    "type": "numeric",
+    "id": "m4",
+    "prompt": "A machine does ×3, then +2. The output is {=3*n+2}. What was the input?",
+    "answer": "n",
+    "params": {
+     "n": [
+      2,
+      9
+     ]
+    },
+    "hint": "Undo +2 first with −2, then undo ×3 with ÷3.",
+    "explain": "{=3*n+2} − 2 = {=3*n}, and {=3*n} ÷ 3 = {n}. Check: {n} × 3 + 2 = {=3*n+2}."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Ali undoes ×2 then +6 by doing ÷2 first, then −6. Output 20 gives him 4. What went wrong?",
+    "choices": [
+     "He undid the first step first; undo +6 first to get 7",
+     "Nothing: 4 is right",
+     "He should have added 6"
+    ],
+    "answer": 0,
+    "hint": "Which step happened last? Check 4 forwards: 4 × 2 + 6.",
+    "explain": "4 × 2 + 6 = 14, not 20. Undo +6 first: 20 − 6 = 14, then 14 ÷ 2 = 7. Check: 7 × 2 + 6 = 20."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Pairs from a machine: 1 → 3, 2 → 5, 4 → 9. Which rule fits every pair?",
+    "choices": [
+     "×2, then +1",
+     "+2",
+     "×3"
+    ],
+    "answer": 0,
+    "hint": "Test each rule on all three inputs, not just the first.",
+    "explain": "×2 then +1: 1 → 3, 2 → 5, 4 → 9. +2 fits 1 → 3 only, and ×3 fits none."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Do ×5 then +1, and +1 then ×5, give the same output?",
+    "choices": [
+     "No: swapping the steps changes it",
+     "Yes: they are the same steps",
+     "Only if you put in a big number"
+    ],
+    "answer": 0,
+    "hint": "Try putting in 2 both ways.",
+    "explain": "2 × 5 + 1 = 11, but (2 + 1) × 5 = 15. The order of the steps changes the output for every input."
+   },
+   {
+    "type": "numeric",
+    "id": "m8",
+    "prompt": "A one-step machine turns {n} into {=n*k}. It is a times machine. What does it multiply by?",
+    "answer": "k",
+    "params": {
+     "n": [
+      2,
+      6
+     ],
+     "k": [
+      3,
+      7
+     ]
+    },
+    "hint": "Undo it: what is {=n*k} ÷ {n}?",
+    "explain": "{=n*k} ÷ {n} = {k}, so the machine does ×{k}. Test it on another input to be sure."
+   },
+   {
+    "type": "mc",
+    "id": "m9",
+    "prompt": "Output 18 comes out of −2, then ×3. What was the input?",
+    "choices": [
+     "8",
+     "4",
+     "52"
+    ],
+    "answer": 0,
+    "hint": "Undo ×3 first with ÷3, then undo −2 with +2.",
+    "explain": "18 ÷ 3 = 6, then 6 + 2 = 8. Check: (8 − 2) × 3 = 18. 4 comes from doing −2 again instead of its inverse +2, and 52 comes from running the steps again."
+   }
+  ]
+ }
+}

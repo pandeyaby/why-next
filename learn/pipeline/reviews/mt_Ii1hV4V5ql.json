@@ -1,0 +1,48 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "All numbers are held as whole hundredths in the lab, so no floating-point slips: every scene's answer is computed by to1(v)=floor(v/10)+(v%10>=5) and to0(v)=floor(v/100)+(v%100>=50), and every hard-coded answer was checked by hand (3.47→3.5, 6.82→6.8, 0.35→0.4, 4.83→4.8 and 5, 7.25→7.3, 2.61→3, 3.96→4.0, 12.95→13.0, 9.97→10.0, 3.47→3, 2.48→2, 6.51→7, and the eight lengths to 4.6/4.7/4.8 m). The halfway rule is stated as the school convention, not a law of numbers. The curriculum line is quoted from the DfE 2013 Year 5 programme of study and matches CCSS 5.NBT.A.4. The 1-d.p. answers keep the .0 (4.0, 13.0), as UK mark schemes expect."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Targets the documented rounding errors: truncation (3.47 to 3.4) in the first predict, the line feedback ('Dropping the 7 is not rounding') and the chop/chopw challenge slips and sort feedback; double rounding (2.48 to 2.5 to 3) in its own scene, predict and the 'twice' slip; using the wrong decider digit in the cut scene (the predict asks which digit decides for the nearest whole number); writing 3.10 instead of carrying, and dropping the .0, in the carry scene; leaving two places (5.40); and the halfway case (3.45, 0.35, 4.75, 3.75)."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "The core mechanism is a movable cut line through place value columns that makes the digit after the cut the decider, followed by a carry scene where a 9 rounds up into the ones and the learner must choose how to write the answer. These belong to rounding to a given number of decimal places and are not in the one-place rounding lab (flagrnddec), which works only on a tenths line; the 6-token shingle check passes against every other flagship lab."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "The learner first sees on a hundredths line why 3.47 is nearer 3.5 (3 hundredths away against 7), then turns that into the rule by cutting after the tenths and reading the decider digit, then meets the carry case and the writing choice, then uses the same idea for whole numbers on a line where 3.47 sits visibly left of the 3.50 halfway mark, and finally applies it to real lengths. Done messages restate only what the scene just showed."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Four predictions, each with the tempting wrong answer the scene disproves: '3.4: just drop the 7' (the line shows 3.47 nearer 3.5), 'The 7 hundredths' for the nearest whole number (the cut shows the tenths digit decides), '12.10' (10 tenths carry into the ones: 13.0), and '3: 2.48 rounds to 2.5, then to 3' (2.48 sits left of the 2.50 halfway mark). A.reveal adds the locked-in guess to each done message."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Eight questions with two wrong options each, all tagged: chop, twodp, chopw, wrongplace, twice, ten, half, none, far and half2, each with its own message that names the slip and the fix (e.g. '0.35 is exactly halfway between 0.3 and 0.4. Halfway rounds up: 0.4.'). The challenge picture shows the number in place value columns and an unmarked tenths line, so it helps without giving the answer away."
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Kid text uses short sentences and the precise terms the curriculum asks for (decimal place, tenths, hundredths, round up, halfway, nearest whole number) with each one shown on a concrete number first; validate_lessons.py passes the kid (6.5) and adult (9.5) Flesch-Kincaid targets. Lab messages are one or two sentences and always quote the learner's own number."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Every kid paragraph teaches one move (nearer tenth, the decider digit, whole numbers without rounding twice, carrying a 9) and every adult paragraph carries the curriculum line, the halfway convention, named mistakes or the lab outline. The content gate finds no filler phrase and the explanation is under 12% overlap with the one-place rounding lesson."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Screenshots on a 360 px Android (light) and iPhone 13 (dark) for every step during and after Show me, and all 8 challenge pictures: digit cards are 66 px with labels under them, the cut handle has a 52 px wide drag zone over the full column height, end-of-line answer boxes are 76 by 46 px, Keep/Round up and the three writing choices are 54 px tall, and the sort boxes are 80 px. The first screenshots showed a doubled '2 of 8' counter and the cut label touching the counter; both were fixed and re-checked. walk.cjs passes on desktop and iPhone 13."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every canvas action has a button twin (Put the marker on 3.47, both end values, Cut after the tenths, Cut after the ones, Keep, Round up, Write 4.0/3.10/4, the three length boxes, Start again); every result is spoken through the live region and written to the canvas aria-label, including the challenge number; the decider digit is marked by a thick border and a fill as well as colour; light and dark colour pairs keep dark ink on light cards and light ink on dark ones. axe (WCAG 2.1 AA, including colour contrast) is clean in both themes on desktop and iPhone 13."
+  }
+ },
+ "sources": [
+  "DfE (2013) The national curriculum in England: mathematics programmes of study, Year 5 Number - fractions (including decimals and percentages): 'round decimals with two decimal places to the nearest whole number and to one decimal place'",
+  "Common Core State Standards for Mathematics, 5.NBT.A.4: use place value understanding to round decimals to any place"
+ ]
+}

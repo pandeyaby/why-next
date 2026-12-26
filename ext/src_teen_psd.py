@@ -74,7 +74,8 @@ T("tn_values", M, SA, "Values and identity", "14-16",
    "Recognises when peers' values differ"],
   "Can {{name}} name what matters most to them and give an example of a decision guided by it?",
   [], [("mt_p-8Hlf6_9k", "h", "Values are part of identity and belonging"),
-       ("mt_bkMDDstwwG", "s", "Reflecting on values draws on personal growth over time")])
+       ("mt_bkMDDstwwG", "s", "Reflecting on values draws on personal growth over time"),
+       ("mt_LPYPuSaxv_", "s", "Using values to guide a hard choice under pressure builds on the three ways of reasoning about right and wrong: outcomes for everyone, duties and rights, and what a person of good character would do")])
 
 T("tn_body_image", C, EM, "Media, body image and self-esteem", "14-15",
   "Understand how edited images, filters and social-media comparison affect body image and self-esteem, and practise healthier ways of thinking about appearance",

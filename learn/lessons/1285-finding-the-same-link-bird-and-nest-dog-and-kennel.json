@@ -1,0 +1,80 @@
+{
+ "topicId": "mt_MbHet2jaI6",
+ "title": "Finding the same link: bird and nest, dog and kennel",
+ "audience": "family",
+ "keyIdea": "Two things can be linked: a bird lives in a nest. Say the link as a sentence. Then use the same link with a new thing: a dog lives in a kennel. Watch out for a picture that just goes with the new thing, like a bone, or one that looks like it, like another dog. To check, put each picture into the link sentence: a dog lives in a bone? No! Links like eats, goes on and melts into work the same way.",
+ "familyTip": "Play 'same link' anywhere: 'A cup holds tea. What holds cereal?' 'A glove goes on a hand. What goes on a foot?' When your child answers, ask them to say the whole sentence and check it: 'A bowl holds cereal. Yes!' Laugh together at silly ones: 'A sock goes on a nose? No!'",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Which pairs have the link 'lives in'? Drag each card, or tap it and then a box.",
+  "opts": {
+   "bins": ["Lives in", "A different link"],
+   "items": [
+    ["Bird and nest", 0],
+    ["Dog and bone", 1],
+    ["Spider and web", 0],
+    ["Rabbit and carrot", 1],
+    ["Dog and kennel", 0],
+    ["Glove and hand", 1],
+    ["Fish and pond", 0],
+    ["Bird and bug", 1]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flaganalog",
+  "caption": "Flagship lab: name the link, finish new pairs, spot the look-alike trap, test every card with the link sentence and make your own pairs.",
+  "opts": {"step": 0}
+ },
+ "explain": {
+  "kid": [
+   "Look at a bird and a nest. How do they go? A bird lives in a nest. That is the link. Say it out loud.",
+   "Now look at a dog. What has the same link? Where does a dog live? A dog lives in a kennel. Bird and nest, dog and kennel.",
+   "Be careful. A dog likes a bone, but a dog does not live in a bone. Another dog looks the same, but it is not a home. Say the sentence to check: a dog lives in a bone? No!",
+   "Lots of things have links. A rabbit eats a carrot, so a monkey eats a banana. Ice melts into water, so a snowman melts into a puddle. Find the link, then find the same link."
+  ],
+  "adult": [
+   "Ages 4 to 5. This is early reasoning by analogy: A is to B as C is to D. Your child finds the relation between two things (a bird lives in a nest), says it, and maps it onto a new thing (a dog lives in a kennel). Making links like this is part of 'creating and thinking critically' in Development Matters (2021).",
+   "Goswami and Brown (1990) showed that 4- and 5-year-olds can solve picture analogies such as bird : nest :: dog : doghouse, and that they pick the analogy over a picture that is only associated with the dog, such as a bone. Goswami and Brown (1989) found the same with changes, such as chocolate and melted chocolate, snowman and melted snowman.",
+   "Common mistakes: picking the thing that goes with the new picture (bone with dog); picking a look-alike (another dog), which young children find tempting (Rattermann and Gentner 1998; Richland, Morrison and Holyoak 2006); and repeating the first pair's answer (carrot for the monkey). Saying the link as a sentence and testing each choice helps most.",
+   "In the lab your child names four links, finishes three new pairs, spots the look-alike trap with melting things, tests every card by saying the link sentence, and makes three 'lives in' pairs from eight cards, passing over a dog and a bone."
+  ]
+ },
+ "practice": [
+  {"type": "mc", "id": "p1", "prompt": "A bird lives in a nest. A dog lives in a ...?", "choices": ["kennel", "bone", "nest"], "answer": 0,
+   "hint": "Say it: a dog lives in a ... Where does a dog sleep?", "explain": "A dog lives in a kennel. A dog likes a bone, but it does not live in it, and the nest is the bird's home."},
+  {"type": "numeric", "id": "p2", "prompt": "Every bird lives in its own nest. There are {n} birds. How many nests do they need?", "answer": "n", "params": {"n": [2, 6]},
+   "hint": "One bird, one nest. Match each bird to a nest.", "explain": "One nest for each bird, so {n} birds need {=n} nests."},
+  {"type": "mc", "id": "p3", "prompt": "Ice melts into water. A snowman melts into a ...?", "choices": ["puddle", "snowman", "scarf"], "answer": 0,
+   "hint": "What happens to ice when it is warm? Do the same to the snowman.", "explain": "Ice melts into water, so a snowman melts into a puddle. Another snowman only looks the same, and a scarf just goes with it."},
+  {"type": "numeric", "id": "p4", "prompt": "One bone for each dog. There are {n} dogs and {b} bones. How many more bones do we need?", "answer": "n-b", "params": {"n": [3, 6], "b": [1, 2]},
+   "hint": "Give each dog a bone. How many dogs have none?", "explain": "{n} dogs and {b} bones: {n} take away {b} is {=n-b}, so we need {=n-b} more bones."},
+  {"type": "mc", "id": "p5", "prompt": "A glove goes on a hand. A sock goes on a ...?", "choices": ["foot", "shoe", "hand"], "answer": 0,
+   "hint": "Say it: a sock goes on a ... Which one makes sense?", "explain": "A sock goes on a foot. A shoe goes with a sock, and the hand was the glove's answer."}
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {"type": "mc", "id": "m1", "prompt": "A rabbit eats a carrot. A monkey eats a ...?", "choices": ["banana", "carrot", "tree"], "answer": 0,
+    "hint": "The link is 'eats'. What does a monkey eat?", "explain": "A monkey eats a banana. The carrot was the rabbit's food, and a monkey lives in a tree but does not eat it."},
+   {"type": "numeric", "id": "m2", "prompt": "Each rabbit eats one carrot. There are {n} rabbits. How many carrots do they eat?", "answer": "n", "params": {"n": [2, 7]},
+    "hint": "One carrot for each rabbit. Count the rabbits.", "explain": "One carrot each, so {n} rabbits eat {=n} carrots."},
+   {"type": "mc", "id": "m3", "prompt": "A spider lives in a web. A bird lives in a ...?", "choices": ["nest", "bug", "web"], "answer": 0,
+    "hint": "Say it: a bird lives in a ... Where are its eggs?", "explain": "A bird lives in a nest. A bird eats a bug, which is a different link, and the web is the spider's home."},
+   {"type": "mc", "id": "m4", "prompt": "Which picture is the trap for 'Dog and ...?' after 'Bird and nest'?", "choices": ["Another dog that looks the same", "A kennel", "Nothing is a trap"], "answer": 0,
+    "hint": "Which picture looks like the dog but is not a home?", "explain": "Another dog looks the same, but a dog does not live in a dog. The kennel is the answer."},
+   {"type": "numeric", "id": "m5", "prompt": "Each kennel has one dog. There are {n} kennels and {d} dogs. How many kennels are empty?", "answer": "n-d", "params": {"n": [4, 6], "d": [1, 3]},
+    "hint": "Put one dog in each kennel. How many kennels have no dog?", "explain": "{n} kennels and {d} dogs: {n} take away {d} is {=n-d}, so {=n-d} kennels are empty."},
+   {"type": "mc", "id": "m6", "prompt": "How can you check if a picture has the same link?", "choices": ["Say the link sentence with it", "Pick the one that looks the same", "Pick the first picture"], "answer": 0,
+    "hint": "Try it: a dog lives in a bone? Does that sound right?", "explain": "Put the picture in the sentence. 'A dog lives in a kennel' is true, and 'a dog lives in a bone' is not."},
+   {"type": "mc", "id": "m7", "prompt": "Chocolate melts in the sun. A snowman in the sun turns into a ...?", "choices": ["puddle", "biscuit", "bigger snowman"], "answer": 0,
+    "hint": "What happened to the chocolate? Do the same to the snowman.", "explain": "Both melt. A snowman melts into a puddle, just as chocolate goes runny."},
+   {"type": "mc", "id": "m8", "prompt": "A cat eats a fish. A rabbit eats a ...?", "choices": ["carrot", "fish", "rabbit"], "answer": 0,
+    "hint": "The link is 'eats'. What does a rabbit like to eat?", "explain": "A rabbit eats a carrot. The fish was the cat's food, and another rabbit only looks the same."},
+   {"type": "mc", "id": "m9", "prompt": "Which pair has the link 'lives in'?", "choices": ["Fish and pond", "Dog and bone", "Glove and hand"], "answer": 0,
+    "hint": "Say each one: a fish lives in a pond? A dog lives in a bone?", "explain": "A fish lives in a pond. A dog eats a bone, and a glove goes on a hand: those are different links."}
+  ]
+ }
+}

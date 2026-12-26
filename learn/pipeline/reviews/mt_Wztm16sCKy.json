@@ -1,0 +1,50 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Every locus was checked against the lab's own distance functions: distance to the post is the Euclidean distance; distance to the fence is the distance to the nearest point of the segment (clamped projection), so the rectangle corner (4, 2) gives 2.83 m and is rejected; the two-tree condition is |PA| = |PB| within 0.2 m and the drawn line y = -2x is the true perpendicular bisector of (-2,-1) and (2,1); wall distances are taken at right angles with the cross product and the drawn bisector direction (2,1) bisects the angle between (1,0) and (0.6,0.8). The mast region (x + y < 0 and within 3 m of C) was checked at the demo points. Curriculum terms follow the DfE 2013 GCSE subject content G2 and the KS3 statement on constructions and loci."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Targets the documented slips from GCSE examiner reports: a rectangle round a line segment (prediction, a probe placed on the corner is told 'At the corners of a rectangle you are more than 2 m from the fence', challenge tag rect), missing the semicircular ends (noends), the line through A and B instead of the perpendicular bisector (prediction and tag join), a line parallel to one wall (prediction and tag parallel), wrong side of the bisector or on it for 'closer to A' (side, onbis, and the mast test messages), the circle line for 'within' (prediction and lineonly), either region instead of the overlap (either, cross) and halving the radius (half)."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "flagloci is a probe-on-a-map lab: the learner moves a snapping probe over a metre grid, each spot is tested against a distance condition (point, segment, two points, two lines, then a compound region), hit dots accumulate until every zone of the locus has been found, and only then is the full locus drawn. The final scene tests mast positions against two conditions with distance read-outs. The distinctness gate measured it under 30% similar to every other flagship lab."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "Each locus is discovered point by point: the child finds 3 m spots on four sides of the post before the circle appears; at the fence, the rectangle corner is rejected with its real distance, which makes the round ends necessary; on the tree and wall scenes the green dots line up into the bisectors; in the mast scene a spot on the bisector or just outside the circle is refused with the reason, and the shaded overlap appears once three good spots are found."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Five predictions with a tempting wrong option that the next task disproves: a square round the post, a rectangle round the fence, the line through A and B, a line parallel to one wall, and 'only points exactly 3 m from C' for 'within'. A.reveal() names the locked-in choice and the right one when the task is done."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Eight challenge questions rotate their answers, redraw the matching scene with its locus, and every wrong option has its own message from 14 slip tags, e.g. 'At the corners of a rectangle you are more than 2 cm from AB. Past A and B the locus curves round: semicircles.' and 'On the bisector you are equally far from A and B, so not closer to A.' Four messages live in the lab and the rest in loci_art.js SLIP."
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "learn/readability.py gives the kid text Flesch-Kincaid 1.8 (family limit 5.0) and the adult text 8.0 (limit 10.0). Canvas messages are one or two short sentences with the measured distance ('On the locus: Distance to fence: 2.0 m. Still to find: below, past the left end.'), and the precise terms locus, perpendicular bisector, angle bisector, equidistant and region are each introduced with a plain meaning."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "No filler phrases (the content gate passes). Each paragraph teaches a locus or a slip: the kid text goes circle, fence, bisectors, then exactly versus within; the adult text gives the GCSE place, why the ends are semicircles, the exam mistakes and what the lab does. Hints say what to look at, explanations give the reason or the worked number."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked on iPhone 13 screenshots (390 px) in dark and light at every step before and after Show me, and on desktop at 1200 px: the 12 m by 9 m grid, features, labels (wall label moved off the wall line, dark grid colour raised so the squares show), the found counter and the distance read-out fit; the Up/Down/Left/Right, Test this spot and Start again buttons wrap below the canvas at 44 px tall."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Everything you can drag has a button twin: arrow buttons move the probe 0.5 m, Test this spot places a mast, and Start again resets. The canvas aria-label is rewritten after each move with the scene description, the distances and what is still to find, and messages go to the live region. The pipeline walkthrough ran axe (WCAG 2.1 AA) in both themes on desktop and iPhone 13."
+  }
+ },
+ "sources": [
+  "Department for Education (2013) Mathematics GCSE subject content and assessment objectives, G2: use the standard ruler and compass constructions (perpendicular bisector of a line segment, bisecting a given angle) and know that the perpendicular distance from a point to a line is the shortest distance to the line",
+  "Department for Education (2013) National curriculum in England: mathematics programmes of study, Key Stage 3 geometry: use the standard constructions and solve loci problems",
+  "AQA and Pearson Edexcel GCSE Mathematics examiner reports: common loci errors include drawing a rectangle round a line segment, not leaving construction arcs, and shading the wrong side of a bisector",
+  "Geometry: the set of points at distance d from a segment is the union of two parallel segments and two semicircles of radius d (the boundary of a stadium shape)"
+ ]
+}

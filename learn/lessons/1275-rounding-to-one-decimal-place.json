@@ -1,0 +1,308 @@
+{
+ "topicId": "mt_Ii1hV4V5ql",
+ "title": "Rounding to one decimal place",
+ "audience": "family",
+ "keyIdea": "To round a number like 3.47 to one decimal place, look at the hundredths digit. If it is 5 or more, add one to the tenths digit; if it is 4 or less, keep the tenths digit. So 3.47 rounds to 3.5 and 3.42 rounds to 3.4. A number exactly halfway, like 3.45, rounds up. To round to the nearest whole number, look at the tenths digit of the number you were given: 3.47 rounds to 3, not 4. Rounding a 9 up carries: 3.96 rounds to 4.0, and the 0 is written to show one decimal place. Rounding each number first gives a quick estimate: 4.83 + 2.17 is about 5 + 2 = 7.",
+ "familyTip": "When you measure something together, like a child's height in metres or a parcel in kilograms, read the number with two decimal places, such as 1.37 m. Ask, \"What is that to one decimal place?\" and then, \"And to the nearest whole number?\" At the shop, round each price to the nearest pound or dollar and add them up before you reach the till.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Does it round to 3.4 or to 3.5? Drag each card, or tap it and then tap a box.",
+  "opts": {
+   "bins": [
+    "Rounds to 3.4",
+    "Rounds to 3.5"
+   ],
+   "items": [
+    [
+     "3.42",
+     0
+    ],
+    [
+     "3.47",
+     1
+    ],
+    [
+     "3.45",
+     1
+    ],
+    [
+     "3.44",
+     0
+    ],
+    [
+     "3.38",
+     0
+    ],
+    [
+     "3.51",
+     1
+    ],
+    [
+     "3.35",
+     0
+    ],
+    [
+     "3.54",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagtenthrnd",
+  "caption": "Flagship lab: place decimals between two tenths, move a cut so the next digit decides, carry a 9, round once to a whole number, sort lengths.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "3.47 sits between 3.4 and 3.5 on a number line. It is 7 hundredths past 3.4, but only 3 hundredths from 3.5. So 3.47 is nearer 3.5. Rounded to one decimal place, 3.47 is 3.5.",
+   "You do not need a number line each time. Look at the digit just after the place you round to. For one decimal place, that is the hundredths digit. If it is 0, 1, 2, 3 or 4, keep the tenths digit. If it is 5, 6, 7, 8 or 9, add one tenth. So 6.82 rounds to 6.8, and 0.35 rounds up to 0.4.",
+   "To round to the nearest whole number, look at the tenths digit instead. 3.47 has 4 tenths, so it rounds to 3. Do not round to 3.5 first and then to 4. That is rounding twice, and it gives the wrong answer.",
+   "Watch out for a 9. 3.96 has 9 tenths. Add one more tenth and you get 10 tenths, which is 1 whole. So 3.96 rounds to 4.0. Write the 0: it shows that you rounded to one decimal place."
+  ],
+  "adult": [
+   "Ages 9 to 10. In England this is Year 5: 'round decimals with two decimal places to the nearest whole number and to one decimal place' (DfE, 2013). In the US it is part of CCSS 5.NBT.A.4. Children should already know tenths and hundredths, and how to round a one-place decimal to the nearest whole number. Key words: decimal place, tenths, hundredths, round up, round down, halfway, nearest, estimate.",
+   "Rounding finds the nearest number with fewer decimal places. 3.47 lies between 3.4 and 3.5, and the hundredths digit tells you which one is nearer. A number exactly halfway, like 3.45, is not nearer either one; the usual rule in school is that halfway rounds up. An answer to one decimal place always shows one digit after the point, so 12.95 rounds to 13.0, not 13.",
+   "Common mistakes: chopping off a digit instead of rounding (3.47 to 3.4); rounding twice (3.47 to 3.5 and then to 4, when the answer is 3); writing 3.10 when a 9 rounds up, instead of carrying to 4.0; leaving two decimal places, as in 5.40; and dropping the .0. Be careful with estimates too: round each number before you add.",
+   "In the lab your child places numbers between two tenths, moves a cut line through place value columns so the next digit decides, rounds a 9 up and carries, rounds to the nearest whole number once, and sorts lengths into 4.6, 4.7 and 4.8 metres."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Round 3.47 to one decimal place.",
+   "choices": [
+    "3.5",
+    "3.4",
+    "3.47"
+   ],
+   "answer": 0,
+   "hint": "Look at the hundredths digit. Is it 5 or more?",
+   "explain": "The hundredths digit is 7, which is 5 or more, so add one tenth: 3.47 rounds to 3.5."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "Round {=w+t/10+h/100} to one decimal place.",
+   "answer": "w+(t+1)/10",
+   "params": {
+    "w": [
+     1,
+     20
+    ],
+    "t": [
+     0,
+     8
+    ],
+    "h": [
+     5,
+     9
+    ]
+   },
+   "hint": "The hundredths digit is {h}. Is that 5 or more?",
+   "explain": "{h} hundredths is 5 or more, so add one tenth: {=w+t/10+h/100} rounds to {=w+(t+1)/10}."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "What is {=w+t/10+h/100} rounded to one decimal place?",
+   "answer": "w+t/10",
+   "params": {
+    "w": [
+     1,
+     20
+    ],
+    "t": [
+     1,
+     9
+    ],
+    "h": [
+     1,
+     4
+    ]
+   },
+   "hint": "The hundredths digit is {h}. Is that less than 5?",
+   "explain": "{h} hundredths is less than 5, so keep the tenths digit: {=w+t/10+h/100} rounds to {=w+t/10}."
+  },
+  {
+   "type": "mc",
+   "id": "p4",
+   "prompt": "Round 4.62 to the nearest whole number.",
+   "choices": [
+    "5",
+    "4.6",
+    "4"
+   ],
+   "answer": 0,
+   "hint": "For the nearest whole number, look at the tenths digit.",
+   "explain": "The tenths digit is 6, which is 5 or more, so 4.62 rounds up to 5. A whole number has no digits after the point."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Round 3.96 to one decimal place.",
+   "choices": [
+    "4.0",
+    "3.10",
+    "3.9"
+   ],
+   "answer": 0,
+   "hint": "9 tenths and 1 more tenth make how many?",
+   "explain": "The 6 hundredths says round up. 9 tenths and 1 more make 10 tenths, which is 1 whole, so carry: 4.0."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "numeric",
+    "id": "m1",
+    "prompt": "A ribbon is {=w+t/10+h/100} m long. Round its length to one decimal place.",
+    "answer": "w+(t+1)/10",
+    "params": {
+     "w": [
+      1,
+      9
+     ],
+     "t": [
+      0,
+      8
+     ],
+     "h": [
+      5,
+      9
+     ]
+    },
+    "hint": "Look at the hundredths digit, {h}.",
+    "explain": "{h} hundredths is 5 or more, so the ribbon is {=w+(t+1)/10} m to one decimal place."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Round 2.45 to the nearest whole number.",
+    "choices": [
+     "2",
+     "3",
+     "2.5"
+    ],
+    "answer": 0,
+    "hint": "Look only at the tenths digit of 2.45.",
+    "explain": "2.45 has 4 tenths, so it is nearer 2. Rounding to 2.5 first and then to 3 is rounding twice."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Round 0.35 to one decimal place.",
+    "choices": [
+     "0.4",
+     "0.3",
+     "0.35"
+    ],
+    "answer": 0,
+    "hint": "0.35 is exactly halfway between 0.3 and 0.4.",
+    "explain": "Halfway rounds up, so 0.35 rounds to 0.4."
+   },
+   {
+    "type": "numeric",
+    "id": "m4",
+    "prompt": "A bottle holds {=w+t/10+h/100} litres. Round this to the nearest whole litre.",
+    "answer": "w+1",
+    "params": {
+     "w": [
+      1,
+      9
+     ],
+     "t": [
+      5,
+      9
+     ],
+     "h": [
+      0,
+      9
+     ]
+    },
+    "hint": "The tenths digit is {t}. Is that 5 or more?",
+    "explain": "The tenths digit is {t}, which is 5 or more, so {=w+t/10+h/100} rounds up to {=w+1} litres."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Round 12.95 to one decimal place.",
+    "choices": [
+     "13.0",
+     "12.10",
+     "12.9"
+    ],
+    "answer": 0,
+    "hint": "The 5 says round up. What happens to 9 tenths plus 1?",
+    "explain": "10 tenths make 1 whole, so carry into the ones: 12.95 rounds to 13.0."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Estimate 4.83 + 2.17 by rounding each number to the nearest whole number first.",
+    "choices": [
+     "5 + 2 = 7",
+     "4 + 2 = 6",
+     "5 + 3 = 8"
+    ],
+    "answer": 0,
+    "hint": "Round 4.83 and 2.17 one at a time.",
+    "explain": "4.83 rounds to 5 and 2.17 rounds to 2, so the estimate is 5 + 2 = 7."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Which number rounds to 3.7 to one decimal place?",
+    "choices": [
+     "3.66",
+     "3.76",
+     "3.75"
+    ],
+    "answer": 0,
+    "hint": "Round each one: which gives 3.7?",
+    "explain": "3.66 has 6 hundredths, so it rounds up to 3.7. 3.76 and 3.75 both round to 3.8."
+   },
+   {
+    "type": "numeric",
+    "id": "m8",
+    "prompt": "What is {=w+t/10+h/100} rounded to the nearest whole number?",
+    "answer": "w",
+    "params": {
+     "w": [
+      2,
+      15
+     ],
+     "t": [
+      0,
+      4
+     ],
+     "h": [
+      0,
+      9
+     ]
+    },
+    "hint": "Look at the tenths digit, {t}, not the hundredths.",
+    "explain": "The tenths digit is {t}, less than 5, so {=w+t/10+h/100} rounds down to {w}. Do not round the hundredths first."
+   },
+   {
+    "type": "mc",
+    "id": "m9",
+    "prompt": "A pen is 18.96 cm long. What is that to one decimal place?",
+    "choices": [
+     "19.0 cm",
+     "18.10 cm",
+     "18.9 cm"
+    ],
+    "answer": 0,
+    "hint": "The 6 hundredths says round up, and the tenths digit is 9.",
+    "explain": "9 tenths and 1 more make 1 whole, so carry: 18.96 cm rounds to 19.0 cm."
+   }
+  ]
+ }
+}

@@ -1,0 +1,278 @@
+{
+ "topicId": "mt__05NHV5uOb",
+ "title": "Calculating pressure in liquids (p = ρgh)",
+ "audience": "learner",
+ "keyIdea": "The pressure from a liquid grows with depth because more liquid is pushing down from above. For a column of liquid, p = h × ρ × g: h is the depth in m, ρ is the density in kg/m³ and g is 9.8 N/kg, giving p in pascals. Twice the depth gives twice the pressure, and a denser liquid gives more pressure at the same depth. The width or shape of the container makes no difference. Pressure at a point pushes in all directions, so dams are built thicker at the bottom, and the extra push on the deeper bottom face of an object is its upthrust.",
+ "familyTip": "Next time you are in a swimming pool together, ask your teenager to estimate the water pressure on their ears at the deep end using p = hρg, then explain why their ears feel it more at 2 m than at 1 m. A plastic bottle with holes at three heights, filled under the tap, shows the lowest jet squirting furthest.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Does each change alter the water pressure at the bottom of a tank? Drag each card into a box, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Changes the pressure",
+    "No change"
+   ],
+   "items": [
+    [
+     "Doubling the depth of water",
+     0
+    ],
+    [
+     "Using a wider tank, same depth",
+     1
+    ],
+    [
+     "Using sea water instead of fresh water",
+     0
+    ],
+    [
+     "A runnier liquid with the same density",
+     1
+    ],
+    [
+     "A vase-shaped jar filled to the same depth",
+     1
+    ],
+    [
+     "The same tank on a planet with bigger g",
+     0
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagliqp",
+  "caption": "Flagship lab: dive a probe, swap liquids, compare container shapes, work back to a depth, test dam shapes and find where upthrust comes from.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Water has weight. The deeper you go, the more water there is above you, pushing down. So the pressure in a liquid grows with depth. That is why your ears hurt at the bottom of a deep pool.",
+   "For a liquid, p = h × ρ × g. Here h is the depth in metres, ρ (rho) is the density in kg/m³ and g is 9.8 N/kg. The answer is in pascals (Pa). In water, 2 m down gives 2 × 1000 × 9.8 = 19,600 Pa, which is 19.6 kPa. Double the depth and you double the pressure.",
+   "Only the depth, the density and g matter. A thin tube and a wide tank filled to the same depth have the same pressure at the bottom, even though the tank holds far more water. A denser liquid gives more pressure at the same depth. How runny it is makes no difference.",
+   "Pressure at a point in a liquid pushes in all directions. So dams are thickest at the bottom, where the push is biggest. An object under water is pushed harder on its bottom face than its top face, because the bottom is deeper. The difference is the upthrust. Push it deeper and both pushes grow by the same amount, so the upthrust stays the same."
+  ],
+  "adult": [
+   "Ages 14 to 16. AQA GCSE Physics (8463) 4.5.5.1.2, Pressure in a fluid 2 (physics only), gives p = h ρ g for the pressure due to a column of liquid and asks students to explain why pressure increases with depth and density, and how upthrust arises. AQA's equation sheet uses g = 9.8 N/kg; Edexcel uses 10 N/kg. Key words: pressure, pascal, depth, density, column of liquid, fluid, upthrust.",
+   "Why it works: the liquid above a small area A at depth h has volume hA, mass ρhA and weight ρhAg. Dividing the weight by the area gives p = hρg, so the area, and therefore the width and shape of the container, cancel out. This gives the pressure from the liquid only. Total pressure also includes the atmosphere, about 100 kPa at sea level, so every 10 m of water adds roughly one more atmosphere.",
+   "Common mistakes: thinking a wider or fuller container gives more pressure at the same depth; confusing density with viscosity (runniness); using a depth in cm without changing it to m; leaving out g; mixing up Pa and kPa; thinking pressure in a liquid only acts downwards; and thinking a fully submerged object gets more upthrust the deeper it goes. Be careful: upthrust grows as an object goes in, but stops growing once it is fully under.",
+   "In the lab, students drag a probe down a 10 m tank and see 19.6, 39.2 and 58.8 kPa at 2, 4 and 6 m. They compare oil, fresh water, sea water and glycerol at 3 m, and read the same 7.84 kPa under a wide tank, a thin tube and a vase. They work backwards with h = p ÷ (ρg) to hit target pressures. Then they test three dam shapes against 40 m of water and push a 0.5 m cube deeper while its upthrust stays at 1225 N."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Why does the water pressure on a diver increase as she swims deeper?",
+   "choices": [
+    "There is more water above her pushing down",
+    "Deep water is much denser than surface water",
+    "The water is colder, so it pushes harder"
+   ],
+   "answer": 0,
+   "hint": "Think about the column of water above the diver as she goes down.",
+   "explain": "The deeper she is, the taller the column of water above her, so its weight on each square metre, p = hρg, is bigger. Water hardly compresses, so its density barely changes."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "Fresh water has density 1000 kg/m³ and g = 9.8 N/kg. What is the pressure from the water at a depth of {h} m, in kPa?",
+   "answer": "h*98/10",
+   "params": {
+    "h": [
+     1,
+     12
+    ]
+   },
+   "hint": "Use p = h × ρ × g, then divide by 1000 to turn Pa into kPa.",
+   "explain": "p = {h} × 1000 × 9.8 = {=h*9800} Pa = {=h*98/10} kPa."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "A thin tube and a wide tank are both filled with water to a depth of 1 m. Which has the greater pressure at the bottom?",
+   "choices": [
+    "Neither: the pressure is the same",
+    "The wide tank, because it holds more water",
+    "The thin tube, because the water is squeezed"
+   ],
+   "answer": 0,
+   "hint": "Which quantities appear in p = hρg?",
+   "explain": "p = hρg has no width or volume in it. Same depth and same liquid give the same pressure, 9.8 kPa here."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "The pressure from the water on a diver is {=h*98/10} kPa. How deep is she, in m? (ρ = 1000 kg/m³, g = 9.8 N/kg)",
+   "answer": "h",
+   "params": {
+    "h": [
+     2,
+     15
+    ]
+   },
+   "hint": "Rearrange to h = p ÷ (ρg), with p in Pa.",
+   "explain": "h = {=h*9800} ÷ (1000 × 9.8) = {h} m."
+  },
+  {
+   "type": "numeric",
+   "id": "p5",
+   "prompt": "A liquid has density {=r*10} kg/m³. What is the pressure from the liquid {h} m below its surface, in Pa? (g = 9.8 N/kg)",
+   "answer": "h*r*98",
+   "params": {
+    "r": [
+     80,
+     130
+    ],
+    "h": [
+     1,
+     5
+    ]
+   },
+   "hint": "Multiply depth × density × g.",
+   "explain": "p = {h} × {=r*10} × 9.8 = {=h*r*98} Pa."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Why is a dam built much thicker at the bottom than at the top?",
+    "choices": [
+     "Water pressure increases with depth, so the push is greatest at the bottom",
+     "Water pressure is greatest at the surface",
+     "The water at the bottom is much denser"
+    ],
+    "answer": 0,
+    "hint": "Where is the column of water above the dam face tallest?",
+    "explain": "p = hρg grows with depth, so the bottom of the dam takes the biggest push. Water hardly compresses, so density is not the reason."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "A metal block that is already fully under water is pushed deeper. What happens to its upthrust?",
+    "choices": [
+     "It stays the same",
+     "It gets bigger",
+     "It gets smaller"
+    ],
+    "answer": 0,
+    "hint": "Both faces go deeper by the same amount.",
+    "explain": "The pressure on the top and bottom faces both rise by the same amount, so their difference, the upthrust, does not change."
+   },
+   {
+    "type": "numeric",
+    "id": "m3",
+    "prompt": "Sea water has density 1025 kg/m³. What is the pressure from the sea water {h} m down, in Pa? (g = 9.8 N/kg)",
+    "answer": "h*10045",
+    "params": {
+     "h": [
+      1,
+      20
+     ]
+    },
+    "hint": "p = h × ρ × g, with ρ = 1025 kg/m³.",
+    "explain": "p = {h} × 1025 × 9.8 = {=h*10045} Pa."
+   },
+   {
+    "type": "numeric",
+    "id": "m4",
+    "prompt": "A cube of side 1 m is under water with its top face {h} m deep. Find the upthrust in N: the force on the bottom face minus the force on the top face. (ρ = 1000 kg/m³, g = 9.8 N/kg)",
+    "answer": "(h+1)*9800-h*9800",
+    "params": {
+     "h": [
+      1,
+      9
+     ]
+    },
+    "hint": "Force = pressure × area, and each face has an area of 1 m². The bottom face is 1 m deeper.",
+    "explain": "Bottom: {=(h+1)*9800} N up. Top: {=h*9800} N down. Upthrust = {=(h+1)*9800-h*9800} N, whatever the depth."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "What is the pressure from the water 30 cm below the surface? (ρ = 1000 kg/m³, g = 9.8 N/kg)",
+    "choices": [
+     "2940 Pa",
+     "294,000 Pa",
+     "29,400 Pa"
+    ],
+    "answer": 0,
+    "hint": "Change 30 cm into metres first.",
+    "explain": "30 cm = 0.3 m, so p = 0.3 × 1000 × 9.8 = 2940 Pa. Using 30 as metres gives 294,000 Pa."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Two jars have water 20 cm deep. One is narrow and one is a wide bowl. How do the pressures at their bottoms compare?",
+    "choices": [
+     "They are equal",
+     "The bowl's is bigger",
+     "The narrow jar's is bigger"
+    ],
+    "answer": 0,
+    "hint": "Does the width of the container appear in p = hρg?",
+    "explain": "Only depth, density and g matter, so both bottoms feel 0.2 × 1000 × 9.8 = 1960 Pa."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Honey flows slowly and water flows easily. Which property of a liquid sets the pressure at a given depth?",
+    "choices": [
+     "Density",
+     "Viscosity (how runny it is)",
+     "The amount of liquid in the container"
+    ],
+    "answer": 0,
+    "hint": "Which letter in p = hρg describes the liquid?",
+    "explain": "ρ is density: mass per cubic metre. Viscosity, how easily a liquid flows, is not in the equation."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "At one point in a liquid, in which directions does the pressure push?",
+    "choices": [
+     "Equally in all directions",
+     "Only downwards",
+     "Only sideways"
+    ],
+    "answer": 0,
+    "hint": "Think about water squirting sideways out of a hole in a bottle.",
+    "explain": "Pressure at a point in a fluid acts in all directions, which is why water jets sideways from a hole and pushes up on the bottom of a boat."
+   },
+   {
+    "type": "mc",
+    "id": "m9",
+    "prompt": "A diver goes from 5 m to 15 m deep in fresh water. The pressure from the water on her…",
+    "choices": [
+     "is three times as big",
+     "goes up by 10 kPa",
+     "stays the same"
+    ],
+    "answer": 0,
+    "hint": "In p = hρg, the pressure is proportional to the depth h. How many times deeper is 15 m than 5 m?",
+    "explain": "15 m is three times 5 m, so the pressure from the water triples, from 49 kPa to 147 kPa."
+   },
+   {
+    "type": "numeric",
+    "id": "m10",
+    "prompt": "At what depth in fresh water is the pressure from the water {=k*49} kPa? (ρ = 1000 kg/m³, g = 9.8 N/kg)",
+    "answer": "k*5",
+    "params": {
+     "k": [
+      1,
+      6
+     ]
+    },
+    "hint": "Use h = p ÷ (ρg), with p in Pa.",
+    "explain": "h = {=k*49000} ÷ 9800 = {=k*5} m."
+   }
+  ]
+ }
+}

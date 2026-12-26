@@ -55,3 +55,89 @@ def extend(CLUSTERS):
     CLUSTERS[("Responsible Decision-Making", 3)] = CLUSTERS[("Responsible Decision-Making", 3)][:-1] + ", and that only food goes in their mouth: small things like coins, beads and tiny batteries go to a grown-up, and nothing goes up the nose or in the ears."
     # wave 59
     CLUSTERS[("Learning to Learn", 5)] = CLUSTERS[("Learning to Learn", 5)][:-1] + ", and to guess how much they will remember, then test themselves to check, because feeling sure is not the same as knowing."
+    # wave 60
+    CLUSTERS[("Counting & Cardinality", 3)] = CLUSTERS[("Counting & Cardinality", 3)][:-1] + ", and making their own marks, one for each thing, to show how many and read back later."
+    CLUSTERS[("Learning to Learn", 4)] = CLUSTERS[("Learning to Learn", 4)][:-1] + ", and choosing who to learn from: the person who saw it or has been right before, not the loudest guess."
+    # wave 61
+    CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to use their hands while they explain: point, group numbers with a V of two fingers, and trace worked examples with a finger, then say in words what their hands showed."
+    # wave 62
+    CLUSTERS[("Handwriting & Transcription", 7)] = "Your child is learning to spell the end sound in words like table, camel, metal and pencil: -le is the most common spelling, -el comes after m, n, r, v and w, many describing words end in -al, and only a few words, like pencil and fossil, end in -il."
+    # wave 63
+    CLUSTERS[("Friendship & Cooperation", 6)] = "Your child is learning to tell a shared joke from hurtful teasing: a joke is only funny if the person it is about is having fun too, so they watch faces, stop and say sorry when someone stops laughing, and tell a grown-up if teasing goes on after they say stop."
+    # wave 64
+    CLUSTERS[("Organisms & Life Processes", 4)] = CLUSTERS[("Organisms & Life Processes", 4)][:-1] + ", and how animal parents feed, warm, guard and carry their babies, while some, like sea turtles, leave their eggs."
+    # wave 65
+    CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and saying I, me, my and you the right way round: I want a turn, help me, my hat, your hat."
+    # wave 66
+    CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to catch their mind wandering while they read: stop after each paragraph to say what it said, and go back to the first line they cannot remember."
+    # wave 67
+    CLUSTERS[("The Human Body", 6)] = CLUSTERS[("The Human Body", 6)][:-1] + ", and why a wobbly milk tooth falls out: the adult tooth growing underneath melts its root, and the big six-year molars come in at the back without pushing any tooth out."
+    # wave 68
+    CLUSTERS[("Algebra", 9)] = "Your child is learning to use function machines: putting a number in, doing each step in order to get the output, seeing that swapping two steps can change the answer, working backwards from an output by undoing the last step first, and testing a rule on every pair."
+    CLUSTERS[("Phonics & Word Reading", 8)] = "Your child is learning to read homographs, words spelt the same but said two ways, such as a tear in your eye and a tear in your coat: they read to the end of the sentence, use the other words as clues, self-correct when it does not make sense, and move the stress in pairs like a REcord and to reCORD."
+    # wave 69
+    CLUSTERS[("Empathy & Social Awareness", 3)] = CLUSTERS[("Empathy & Social Awareness", 3)][:-1] + ", and to know the people whose jobs help us, such as doctors, firefighters, police officers, vets, librarians and postal workers, and that anyone can do these jobs."
+    # wave 70
+    CLUSTERS[("Learning to Learn", 6)] = CLUSTERS[("Learning to Learn", 6)][:-1] + ", and to pick a just-right challenge: too easy when every try is right first go, too hard when they are stuck even with a hint, and just right when they slip on some and can fix them, then move up or down a level."
+    # wave 71
+    CLUSTERS[("Responsible Decision-Making", 4)] = CLUSTERS[("Responsible Decision-Making", 4)][:-1] + ", and to stop and ask a grown-up before they tap a pop-up, a button to buy coins or gems, or a message from someone they do not know, and to turn the screen over and tell a grown-up if something upsetting appears."
+    # wave 72
+    CLUSTERS[("English Thinking", 8)] = CLUSTERS[("English Thinking", 8)][:-1] + ", and to get and make riddles and jokes that play with a word's two meanings, finding the trick word and saying both meanings."
+    # wave 73
+    CLUSTERS[("Ecosystems & Habitats", 5)] = CLUSTERS[("Ecosystems & Habitats", 5)][:-1] + ", and that a bird's beak shape fits its food: short and thick to crack seeds, long and thin to sip nectar, hooked to tear meat, and wide and flat to sieve food from water."
+    CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and to make a word from a clue instead of just reading it, because words you make yourself stick better, then check the answer straight away."
+    # wave 74
+    CLUSTERS[("Responsible Decision-Making", 8)] = CLUSTERS[("Responsible Decision-Making", 8)][:-1] + ", and how to make a strong password from three random words, keep it secret from everyone but a parent or carer, and use a different one for important accounts."
+    # wave 75
+    CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and keeping a chat going for many turns: waiting for their turn, talking about the same thing, and asking a question back."
+    # wave 76
+    CLUSTERS[("Responsible Decision-Making", 6)] = CLUSTERS[("Responsible Decision-Making", 6)][:-1] + ", and how to stay safe around cars backing out: white lights at the back mean a car may move backwards, a driver cannot see a small child behind it, and driveways and car parks are not places to play."
+    CLUSTERS[("Learning to Learn", 7)] = CLUSTERS[("Learning to Learn", 7)][:-1] + ", and to practise a skill in a few different ways, a bit nearer and a bit further, so they can do it in new ways too, even though it feels harder while they practise."
+    # wave 77
+    CLUSTERS[("Phonics & Word Reading", 4)] = CLUSTERS[("Phonics & Word Reading", 4)][:-1] + ", and to choose c, k or ck for the k sound: c before a, o and u (cat, cup), k before e and i (kit, kettle), and ck after one short vowel at the end (duck)."
+    # wave 78
+    CLUSTERS[("Waves, Light & Sound", 4)] = CLUSTERS[("Waves, Light & Sound", 4)][:-1] + ", and when a rainbow appears: sunshine and rain at the same time, with the sun behind them and the rain in front, and the colours always in the same order, red at the top."
+    CLUSTERS[("Responsible Decision-Making", 8)] = CLUSTERS[("Responsible Decision-Making", 8)][:-1] + ", and how to spot an advert online: look for a label such as Ad, Sponsored or #ad, know that the top search results are often paid for, and ask who paid and what it wants them to do."
+    # wave 79
+    CLUSTERS[("Organisms & Life Processes", 4)] = CLUSTERS[("Organisms & Life Processes", 4)][:-1] + ", and how to read animal footprints: count the toes, look for claw marks, webs and hooves, and see which way the toes point."
+    CLUSTERS[("Learning to Learn", 9)] = CLUSTERS[("Learning to Learn", 9)][:-1] + ", and, when they are stuck after a real try, to take an easy break and come back at a set time, so a wrong idea that keeps popping back can fade."
+    # wave 80
+    CLUSTERS[("Friendship & Cooperation", 2)] = CLUSTERS[("Friendship & Cooperation", 2)][:-1] + ", and to say hello when someone comes and goodbye when they go, with a wave, a smile or their name."
+    # wave 81
+    CLUSTERS[("Phonics & Word Reading", 4)] = CLUSTERS[("Phonics & Word Reading", 4)][:-1] + ", and to read made-up alien words the same way as real ones, sound by sound, without changing them into a real word that looks like them (frop is not frog)."
+    CLUSTERS[("Ecosystems & Habitats", 5)] = CLUSTERS[("Ecosystems & Habitats", 5)][:-1] + ", and why hunted animals such as rabbits have eyes on the sides to see all round, while hunters such as cats have eyes at the front to judge how far to pounce."
+    # wave 82
+    CLUSTERS[("Probability", 7)] = "Your child is learning to sort numbers, shapes and things by two rules at once on Venn and Carroll diagrams: the overlap holds what fits both rules, what fits neither goes outside the circles, and each Carroll box matches one Venn region."
+    # wave 83
+    CLUSTERS[("Learning to Learn", 8)] = CLUSTERS[("Learning to Learn", 8)][:-1] + ", and what practice does in the brain: the connections you use get stronger, unused ones fade until a review brings them back, and effort works best with a good strategy."
+    CLUSTERS[("Responsible Decision-Making", 8)] = CLUSTERS[("Responsible Decision-Making", 8)][:-1] + ", and how to stay safe near frozen ponds and lakes: never go onto the ice, call a dog to the bank instead of following it, and if someone falls in, stay off, call 999 and slide them something that floats."
+    # wave 84
+    CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and saying he, she and they about other people the right way round: she did it, give it to him, their kite."
+    # wave 85
+    CLUSTERS[("Counting & Cardinality", 4)] = CLUSTERS[("Counting & Cardinality", 4)][:-1] + ", and that moving things does not change how many there are: a row spread out, pushed together or piled up is still the same number unless some are added or taken away."
+    CLUSTERS[("Friendship & Cooperation", 6)] = CLUSTERS[("Friendship & Cooperation", 6)][:-1] + ", and what fair means: equal shares, equal turns with a thing that cannot be split, and giving a needed thing to the person who needs it."
+    # wave 86
+    CLUSTERS[("Forces & Motion", 3)] = CLUSTERS[("Forces & Motion", 3)][:-1] + ", and that things fall down when you let go unless something holds them up, while flat, light things like paper and feathers float down slowly."
+    # wave 87
+    CLUSTERS[("English Thinking", 6)] = "Your child is learning to pick the joining word that fits the meaning: and when the second part goes along with the first, but when it is a surprise or the opposite, and or when there is a choice and only one will happen."
+    # wave 88
+    CLUSTERS[("Matter & Materials", 3)] = CLUSTERS[("Matter & Materials", 3)][:-1] + ", and watching wet things dry: the water goes into the air, faster in the sun, in the wind and spread out flat, and not at all shut in a bag."
+    # wave 89
+    CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and saying no inside a sentence: the cat is not on the bed, I don't like it, I can't reach."
+    CLUSTERS[("Responsible Decision-Making", 6)] = CLUSTERS[("Responsible Decision-Making", 6)][:-1] + ", and how a group can choose fairly by voting: one vote each, counted, the most votes wins, a secret vote, and going along with the result."
+    # wave 90
+    CLUSTERS[("Learning to Learn", 4)] = CLUSTERS[("Learning to Learn", 4)][:-1] + ", and finding the same link: a bird lives in a nest, so a dog lives in a kennel, not a bone."
+    # wave 91
+    CLUSTERS[("Waves, Light & Sound", 5)] = "Your child is learning what an echo is: a sound that bounces off a big hard surface, like a cliff, a tunnel or an empty hall, and comes back a moment later, that soft things like curtains and snow soak sound up, and that bats and dolphins find their way with echoes."
+    CLUSTERS[("English Thinking", 8)] = CLUSTERS[("English Thinking", 8)][:-1] + ", and to read and write limericks: five lines that rhyme AABBA, three strong beats in the long lines and two in the short ones, and a funny last line."
+    # wave 92
+    CLUSTERS[("Counting & Cardinality", 4)] = CLUSTERS[("Counting & Cardinality", 4)][:-1] + ", and how to count things that cannot be moved: start at one end of a row, mark the first one in a circle, and tick each one in a scatter."
+    CLUSTERS[("Responsible Decision-Making", 8)] = CLUSTERS[("Responsible Decision-Making", 8)][:-1] + ", and how to ride a bike on the road: ride with the traffic about a metre out from the kerb, look behind before moving out, signal, then both hands to turn."
+    # wave 93
+    CLUSTERS[("Learning to Learn", 3)] = CLUSTERS[("Learning to Learn", 3)][:-1] + ", and using a tool to reach a toy: checking that it is long enough, stiff and has a hook before trying it."
+    CLUSTERS[("Matter & Materials", 3)] = CLUSTERS[("Matter & Materials", 3)][:-1] + ", and noticing how cooking changes food: melted chocolate goes hard again when it cools, but a cooked egg and toast stay changed."
+    # wave 94
+    CLUSTERS[("Measurement", 3)] = CLUSTERS[("Measurement", 3)][:-1] + ", and finding which container holds more by pouring one into the other, because the taller one does not always hold more."
+    CLUSTERS[("Speaking & Listening", 3)] = CLUSTERS[("Speaking & Listening", 3)][:-1] + ", and saying what is happening now: the dog is jumping, the birds are flying."
+    from clusters_ext8 import extend8
+    extend8(CLUSTERS)

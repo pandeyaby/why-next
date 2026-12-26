@@ -1,0 +1,52 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Checked against DfE (2013) Year 6 'Living things and their habitats' (broad groups including micro-organisms, plants and animals; Linnaeus; groups can be subdivided) and the Microbiology Society and UKHSA e-Bug descriptions of microbes. Sizes: Paramecium about 0.2 mm (range roughly 0.05 to 0.3 mm), a rod bacterium about 0.002 mm (E. coli is about 2 micrometres), a yeast cell about 0.005 mm; the numeric items (0.2 × 100m = 20m, 1 ÷ 0.002 = 500, 1 ÷ 0.005 = 200, 10n ÷ 0.2 = 50n) were recomputed at every parameter corner. Micro-organism is presented as a size label that overlaps fungi (yeast), not as a kingdom; viruses are explicitly left out because they are not cells; the Venus flytrap is a plant whose prey supplies minerals, not food; sea anemones are animals (cnidarians) that sting prey. Mould is only used as a fungus example, never as a Venn card, so the e-Bug convention that moulds are also microbes cannot contradict an answer."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Targets the documented errors: mushroom or toadstool as a plant because it grows in soil (step 0 prediction, the toadstool and bracket fungus slips, challenge 'plant' tag); 'animal' meaning a furry mammal so humans and worms are excluded (Bell 1981; the human and earthworm slips, challenge 'human'); judging by looks or by staying still (sea anemone prediction, 'looks' and 'still' tags); a predator plant counted as an animal (flytrap, 'eats' and 'move' tags); all microbes are harmful germs or not alive (step 3 prediction, 'germ' and 'alive' tags); and one living thing in one group only (step 4 prediction, 'overlap' tag)."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "The lab is built round this topic's mechanism, classifying by a testable feature at the broad-group level: a four-box sort whose boxes carry the test for each group, clue questions that reveal how a deceptive organism gets its food, a microscope drop with a five-stop magnification slider where swimmers only appear at ×100 and bacteria only at ×1000, a helpful/harmful microbe sort and a fungi/micro-organisms Venn diagram with region hit-testing. It shares no scene with flagkey (dichotomous keys), flagcoat (vertebrate classes) or flagmould (mould growth); the 6-token shingle gate passes against every flagship lab."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "Each scene makes the learner apply the test before the text states it: wrong sorts name the test that the organism fails; the mystery scene only reveals the deciding facts when the learner taps a clue, and a wrong group answer points back to the relevant clue; the microscope scene shows an apparently empty drop until the learner zooms to ×100 and ×1000 and taps the living things; the Venn scene forces the yeast decision into the overlap. Done messages then summarise the rule (food test, size test, groups overlap) and A.reveal echoes the locked-in prediction."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Five predictions, each with a tempting wrong option the lab disproves: toadstool 'Plants' (the sort rejects it with the no-green-parts test), sea anemone 'A plant' (the clue shows it catches prey), pond drop 'No, it is empty' (zooming reveals a Paramecium and bacteria), 'Yes, all of them' are germs (four of six microbe cards are helpful), and 'each living thing has one group' (yeast lands in the overlap)."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Eight questions with two wrong options each, every one tagged to a named slip with its own message: plant, still, human, looks, ground, size, germ, alive, harm, overlap, eats and move. Answer order rotates per question and the canvas draws the organism being asked about (mushroom, person, anemone, puffball, bacteria, yeast, flytrap)."
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Family audience: kid text FK about 2.5 (limit 5.0) with short sentences and each key word (fungi, spores, micro-organisms, bacteria, microscope) explained on first use; adult text FK about 7 (limit 10.0) after the first draft failed at 13.0 and was split into shorter sentences. Lab messages are one or two sentences and name the organism on screen."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Each kid paragraph does one job (what classification uses, plants and animals, fungi, micro-organisms and overlap) and each adult paragraph carries the curriculum link, the science caveats (more kingdoms, micro-organism as a size label, viruses), named mistakes with a source, or what the lab does. The content gate finds no filler phrase and the explanation is under the 12% overlap limit with every lesson, including Mould and mushrooms (fungi) and Classification Keys."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Checked screenshots before, during and after Show me at 360 px Android (light and dark), iPhone 13 (light) and the desktop lesson panel. Fixes made from them: the mystery scene went blank mid-Show me when a long feedback note pushed the clue rows to a negative height (rows now have a 30 px floor, the group boxes shrink to names only, and plate() ignores empty sizes); 'Micro-organisms' overflowed its box (the label now shrinks to fit); the Venn 'Neither' label collided with the Fungi label and the daisy sat on a circle (moved to the bottom strip); the microscope view left a large gap under the slider (the drop and slider are now centred and larger). Group boxes are at least 50 px tall, slider stops are 44 by 56 px, and every action is also a full-size button."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every canvas action has a button twin (the four group names, each unopened clue question, Zoom in, Zoom out, Tap a swimmer, Tap a bacterium, Helpful, Harmful, the four Venn regions, Start again); every result goes to the live region and the canvas aria-label, including the current magnification and what is visible; organism names are always written beside the drawings; canvas colours come in light and dark pairs from kingdom_art.js. axe (WCAG 2.1 AA, including colour contrast) is clean in both themes on desktop and iPhone 13 in the pipeline walkthrough."
+  }
+ },
+ "sources": [
+  "DfE (2013) The National Curriculum in England: Science programmes of study, Year 6 Living things and their habitats: classify living things into broad groups according to common observable characteristics, including micro-organisms, plants and animals (non-statutory notes: Carl Linnaeus; broad groups can be subdivided)",
+  "Bell, B. (1981) When is an animal, not an animal? Journal of Biological Education 15(3): 213-218",
+  "Whittaker, R. H. (1969) New concepts of kingdoms of organisms, Science 163: 150-160",
+  "Microbiology Society, 'What are microbes?' (microbes include bacteria, fungi such as yeast, protists and viruses; most are harmless and many are useful)",
+  "UKHSA e-Bug, KS2 Microbes lessons: introduction to microbes, useful microbes (yeast in bread, bacteria in yoghurt) and harmful microbes",
+  "Royal Botanic Gardens, Kew and other botanical references on Dionaea muscipula (Venus flytrap): photosynthetic; prey supplies nitrogen and phosphorus in nutrient-poor bogs"
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "topicId": "mt_0uSqcNThmK",
+ "title": "Planning revision for exams",
+ "audience": "learner",
+ "keyIdea": "A revision plan starts with every topic on the specification. Rate each one red, amber or green with a short self-test, not by how it feels. Give the weakest topics the most sessions, but give every topic at least one. Spread each topic's sessions across the weeks instead of cramming them. Leave free catch-up slots, because plans nearly always take longer than expected. At the end of each week, test again and re-plan from the new scores.",
+ "familyTip": "Ask to see the revision plan and one quick self-test. A good question is: 'Which topic did the quiz say was weakest, and where is it in the week?' If the plan has no free evenings, help find one or two catch-up slots. Praise sticking to the weekly re-plan more than the number of hours.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Does each habit help a revision plan or hurt it? Drag each card, or tap it and then a box.",
+  "opts": {
+   "bins": [
+    "Helps the plan",
+    "Hurts the plan"
+   ],
+   "items": [
+    [
+     "Rate topics with a quick quiz",
+     0
+    ],
+    [
+     "Rate topics by how they feel",
+     1
+    ],
+    [
+     "Weakest topics get most sessions",
+     0
+    ],
+    [
+     "Favourite topics get most sessions",
+     1
+    ],
+    [
+     "Spread a topic over three weeks",
+     0
+    ],
+    [
+     "Cram a topic the night before",
+     1
+    ],
+    [
+     "Leave free catch-up slots",
+     0
+    ],
+    [
+     "Fill every evening to the brim",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagrevplan",
+  "caption": "Flagship lab: rate topics by a quiz, share out sessions, space one topic over 14 days, run a week with overruns, then re-plan week 2.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Start with a full list. Your exam board's specification lists every topic that can come up. A list from memory leaves out the topics you have forgotten, and those are the ones you need most.",
+   "Next, rate each topic red, amber or green. Do it with a short quiz on the topic, with your notes shut. How sure you feel is not a good guide. A topic can feel easy because the notes look familiar, and still score 4 out of 10.",
+   "Share out your sessions. Red topics get the most. Green topics still get one or two, or they fade. Then spread each topic out. Four sessions over two weeks beat four sessions on one night, because pulling it back after a gap makes it stick.",
+   "Plans run late. Leave some free slots later in the week to catch what slips. At the end of each week, quiz yourself again and move your sessions to the new red topics. In each session, test yourself and check, rather than reread."
+  ],
+  "adult": [
+   "Ages 14 to 16. A revision plan is a schedule of short self-test sessions built from the specification. Topics are rated by a quick quiz, not by feel; the weakest get the most time; each topic's sessions are spaced out; there is slack for overruns; and the plan is redone each week.",
+   "The evidence behind each part: students who judge a topic by how familiar it feels stop studying too early and remember less (Dunlosky and Rawson 2012). Spreading the same study time over days beats massing it in one go, often by a wide margin (Cepeda et al. 2006). Practice testing is one of the most useful study methods, while rereading and highlighting help little (Dunlosky et al. 2013).",
+   "Common mistakes: rating topics by feel, so familiar topics look green; giving the most time to favourite topics; leaving a topic until the last few days; packing every evening, so one late night wipes out a session for good; and never updating the plan. People expect tasks to take less time than they do, even when past tasks overran. This is the planning fallacy (Buehler, Griffin and Ross 1994), so free slots are part of a good plan, not a sign of a lazy one.",
+   "In the lab you rate five topics by their quiz scores, where two of them feel very different from what the quiz shows. You share out 12 sessions, place 4 spaced sessions for one topic before an exam, and run a week in which three things overrun. Last, you re-plan week 2 from new quiz scores."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Cell biology feels easy, 5 out of 5, but you score 4 out of 10 on a quick quiz. How should you rate it?",
+   "choices": [
+    "Red: go by the quiz",
+    "Green: go by the feeling",
+    "Skip it: it feels fine"
+   ],
+   "answer": 0,
+   "hint": "Which tells you more about what you can recall: a feeling or a score?",
+   "explain": "A score of 4 out of 10 is red. Familiar notes can make a topic feel easy when you cannot yet recall it, so the quiz decides."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "You have {t} sessions for 4 topics. The two green topics get 1 session each and the amber topic gets 2. The red topic gets the rest. How many sessions does the red topic get?",
+   "answer": "t-4",
+   "params": {
+    "t": [
+     8,
+     14
+    ]
+   },
+   "hint": "Add up what the green and amber topics get, then take that from the total.",
+   "explain": "Green and amber use 1 + 1 + 2 = 4 sessions, so the red topic gets {t} − 4 = {=t-4}. That is the most, as it should be."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "Bonding gets 4 sessions before an exam on day 15. Which plan will you remember best?",
+   "choices": [
+    "Days 1, 4, 8 and 12",
+    "All 4 on day 14",
+    "Days 13 and 14, two each"
+   ],
+   "answer": 0,
+   "hint": "Think about which plan makes you recall it after a gap.",
+   "explain": "Spacing the sessions means each one makes you pull the topic back after a gap. That effort makes it last. Cramming feels fine the next day but fades fast."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "Your week has {e} evenings with 2 slots each. You plan {s} sessions. How many free catch-up slots are left?",
+   "answer": "2*e-s",
+   "params": {
+    "e": [
+     5,
+     7
+    ],
+    "s": [
+     6,
+     9
+    ]
+   },
+   "hint": "Count all the slots first: 2 for each evening.",
+   "explain": "There are 2 × {e} = {=2*e} slots, so {=2*e} − {s} = {=2*e-s} are free to catch sessions that overrun."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "What should you do in a 30-minute session on Circuits?",
+   "choices": [
+    "Answer questions with notes shut, then check and fix",
+    "Reread the notes and highlight key words",
+    "Copy the notes out neatly"
+   ],
+   "answer": 0,
+   "hint": "Which one makes you pull the ideas out of your own memory?",
+   "explain": "Self-testing then checking builds recall and shows the gaps. Rereading, highlighting and copying feel busy but help much less."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Quadratics feels hard, 2 out of 5, but your quick quiz score is 8 out of 10. How should you rate it?",
+    "choices": [
+     "Green, with one or two sessions",
+     "Red, with the most sessions",
+     "Leave it off the plan"
+    ],
+    "answer": 0,
+    "hint": "Rate by the score. Does a green topic still need any time?",
+    "explain": "8 out of 10 is green, so it needs less time than the red topics. It still gets a session or two, so it does not fade."
+   },
+   {
+    "type": "numeric",
+    "id": "m2",
+    "prompt": "Your Poetry sessions are on day {a} and day {b}. How many days apart are they?",
+    "answer": "b-a",
+    "params": {
+     "a": [
+      1,
+      5
+     ],
+     "b": [
+      8,
+      14
+     ]
+    },
+    "hint": "Take the earlier day from the later day.",
+    "explain": "{b} − {a} = {=b-a} days apart. A gap like this means you have to work to recall it, which makes it last."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Why leave free slots in a revision week?",
+    "choices": [
+     "Plans overrun, and free slots catch what slips",
+     "Free slots make the plan look tidy",
+     "So you can add new topics each day"
+    ],
+    "answer": 0,
+    "hint": "What happens to a packed plan when one evening goes wrong?",
+    "explain": "People expect tasks to take less time than they do, the planning fallacy. With free slots later in the week, an overrun moves instead of being lost."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "After week 1, Poetry scores 8 out of 10 and Bonding still scores 4. What do you do for week 2?",
+    "choices": [
+     "Move sessions from Poetry to Bonding",
+     "Keep week 1's plan exactly",
+     "Drop Bonding: it is not working"
+    ],
+    "answer": 0,
+    "hint": "Which topic is still red after the new quiz, and which one turned green?",
+    "explain": "Bonding is still red, so it gets more sessions and Poetry gets fewer. The plan follows the newest scores."
+   },
+   {
+    "type": "numeric",
+    "id": "m5",
+    "prompt": "{r} red topics get 3 sessions each and {g} green topics get 1 each. How many sessions is that?",
+    "answer": "3*r+g",
+    "params": {
+     "r": [
+      1,
+      4
+     ],
+     "g": [
+      1,
+      4
+     ]
+    },
+    "hint": "Work out the red total, then add the green ones.",
+    "explain": "3 × {r} = {=3*r} for the red topics, plus {g} for the green ones, makes {=3*r+g} sessions."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Where should your list of revision topics come from?",
+    "choices": [
+     "The exam board specification",
+     "The topics you can remember",
+     "The topics you enjoy most"
+    ],
+    "answer": 0,
+    "hint": "Which list includes every topic that can be tested?",
+    "explain": "The specification lists everything that can come up. A list from memory or from favourites leaves out the topics you most need."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Which is the best sign that a topic is really green?",
+    "choices": [
+     "You answer past-paper questions on it with notes shut",
+     "The notes look familiar when you read them",
+     "You have highlighted all of it"
+    ],
+    "answer": 0,
+    "hint": "Looking familiar and being able to recall are not the same.",
+    "explain": "Getting questions right from memory shows you can recall it. Familiar-looking notes and lots of highlighting can feel like knowing without being it."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "The exam is in 3 weeks and Circuits has 3 sessions. Which plan is best?",
+    "choices": [
+     "One a week, with the last in the final week",
+     "All three this weekend",
+     "All three in the last two days"
+    ],
+    "answer": 0,
+    "hint": "Spread them out, but keep one close to the exam.",
+    "explain": "One a week spaces the sessions out, and the last one in the final week keeps it fresh. Both weekend and last-minute plans mass them together."
+   },
+   {
+    "type": "mc",
+    "id": "m9",
+    "prompt": "You planned 1 hour for Bonding and it took 2. What is the best response?",
+    "choices": [
+     "Plan more time for hard topics next week",
+     "Stop planning: it never works",
+     "Skip Bonding from now on"
+    ],
+    "answer": 0,
+    "hint": "What does the overrun tell you about next week's plan?",
+    "explain": "An overrun is useful information. Hard topics need more time than you guess, so give them more next week and keep free slots."
+   }
+  ]
+ }
+}

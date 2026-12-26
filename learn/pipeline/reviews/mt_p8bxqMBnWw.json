@@ -1,0 +1,49 @@
+{
+ "scores": {
+  "accuracy": {
+   "score": 9,
+   "evidence": "Word counts were checked by hand: The / dog / runs = 3; A / cat / is / on / the / mat = 6; The / sun / is / hot = 4; I / run / to / the / dog = 5; Kick / the / ball = 3; The / butterfly / flies = 3; A / cat / sat / on / my / hat = 6; The / dog / and / the / cat / run = 6. Butterfly, elephant and banana are each one word (three syllables each), so each gets one clap. Word awareness as part of phonological awareness matches Letters and Sounds Phase 1 and Development Matters 2021 Literacy (3-4). Parameterised answers {n}, 3*n and 4*n match their prompts."
+  },
+  "misconceptions": {
+   "score": 9,
+   "evidence": "Targets the documented errors: treating a phrase as one chunk or skipping words, missing short function words, and counting syllables instead of words (Tunmer, Bowey and Grieve 1983). Step 0 says 'Start at the left... Words go in order'; step 1 has a 'Skip the little words?' button that answers with 'is a little word, but it is still a word'; step 2 answers a beats choice with 'Those are beats inside one word'; step 3 separates beat counts from missed little words; Ted claims 'a and the do not count' and 'Elephant is three words, because it has three beats'."
+  },
+  "lab_distinct": {
+   "score": 9,
+   "evidence": "Mechanism specific to word awareness: tap each word of a sentence in order to make one clap mark (a pair of hands) appear under it; drag spoken word cards into numbered clap boxes so every word, including a and the, gets its own box; classify pictures and phrases as one, two or three words; tap the number of words after reading the sentence word by word; judge Ted the teddy's claims. Lab_distinct gate passed (6-token shingle Jaccard <= 30% against every other flagship lab)."
+  },
+  "lab_teaches": {
+   "score": 9,
+   "evidence": "Five task steps with hands-on trials: clap 3 sentences word by word (The dog runs; I kick the ball; My cat sleeps); box the words of 3 sentences with little words; sort 6 items (butterfly, elephant, banana, dog runs, the sun, a big cat); count words in 5 sentences including a single long word; judge 5 Ted claims, 3 of them correct. Each trial gives instant feedback that splits the sentence into words with slashes."
+  },
+  "predictions": {
+   "score": 9,
+   "evidence": "Three predictions, each with a tempting wrong option the task then disproves: 'The dog runs' 2 claps (treating it as a chunk or dropping a word) vs 3; does 'a' in 'A cat is on the mat' get a clap, 'No, it is too little' vs 'Yes, it is a word'; 'Butterfly' three claps (syllables) vs one clap."
+  },
+  "challenge_feedback": {
+   "score": 9,
+   "evidence": "Challenge slip() names the slip: 'skip' says count every word from the first to the last, The / dog / runs is 3 words, not 2; 'beats' says beats are not words, but-ter-fly has three beats but butterfly is one word; 'little' says little words like a, the and is are words too. Six challenge questions cover all three slips."
+  },
+  "readability": {
+   "score": 9,
+   "evidence": "Kid text uses very short sentences and everyday words (word, clap, sentence, little, beats) for ages 3-4 with an adult alongside; learn/validate_lessons.py readability passed within family limits."
+  },
+  "no_filler": {
+   "score": 9,
+   "evidence": "Kid paragraphs each add one idea: clap once per word, little words count, a long word is one clap, beats are not words. Adult paragraphs add the definition, the research on why young children miscount words, the common mistakes with what to do, and what the lab asks the child to do."
+  },
+  "mobile": {
+   "score": 9,
+   "evidence": "Screenshots on Android and iPhone widths, light and dark, and desktop: word cards, clap boxes, number buttons and the One/Two/Three words choices are large and fit the width; dark theme text and borders stay readable. Found and fixed before commit: the step 1 counter '1 of 3' overlapped the closing quote of the sentence (sentence narrowed and moved); clap marks looked like coffee beans (redrawn as pairs of hands); the ball looked like an X (redrawn with side seams); clap-box borders ('line') were under 3:1 in both themes (1.6 light, 2.3 dark) and were darkened/lightened to at least 5:1. Phone sweep found 0 issues."
+  },
+  "accessibility": {
+   "score": 9,
+   "evidence": "Every canvas action has a button twin: each word to clap, each step 1 word card and each 'Box n', 'Skip the little words?', the one/two/three words choices, the number buttons 1-6, 'Ted is right' / 'Ted is not right', and the challenge answers. Word cards can be dragged or tapped then dropped. Feedback is written to the live region and the canvas aria-label. Walk passed on desktop and iPhone 13 (6 steps, 5 tasks, challenge shown), axe WCAG 2.1 AA clean in light and dark, no console or page errors. Lab uses class young for big tap targets."
+  }
+ },
+ "sources": [
+  "Tunmer, W. E., Bowey, J. A. and Grieve, R. (1983) The development of young children's awareness of the word as a unit of spoken language. Journal of Psycholinguistic Research 12, 567-594",
+  "Department for Education (2021) Development Matters: Literacy, 3 and 4 year olds (listen carefully; anticipate key events in stories; join in with repeated refrains)",
+  "Department for Education (2007) Letters and Sounds: Principles and Practice of High Quality Phonics, Phase 1 Aspect 5 (oral blending and segmenting) and phonological awareness progression"
+ ]
+}

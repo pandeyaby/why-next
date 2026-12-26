@@ -1,0 +1,262 @@
+{
+  "topicId": "mt_sECZypl0BG",
+  "title": "How many more? Count the ones left over",
+  "audience": "family",
+  "keyIdea": "To find how many more one group has than another, match the two groups one to one, one thing from each group in a pair. The things left over, with no partner, show how many more. Count only the leftovers, not the whole bigger group. To make the groups the same, give the smaller group that many more. If nothing is left over, the groups are the same, so there are 0 more.",
+  "explain": {
+    "kid": [
+      "Line up the blue circles and the orange squares. Match them one to one: one circle with one square, then another, and another.",
+      "Some circles have no square. They are left over. Count the ones left over. That number tells how many more circles there are.",
+      "Do not count all the circles. The circles in a pair are not left over. Count only the ones with no partner.",
+      "Want the same number in both rows? Give the smaller row as many as were left over. If nothing is left over, the rows are the same, so there are 0 more."
+    ],
+    "adult": [
+      "Ages 4 to 5. This lesson moves from comparing ('which has more?') to quantifying the difference ('how many more?'). The method is one-to-one correspondence: pair one item from each set, and the unpaired items, the leftovers, are the difference between the two cardinal numbers. Key words: how many more, one to one, match, pair, left over, the same, difference.",
+      "Children at this age often know which group is bigger but answer 'how many more?' by naming the larger total, because counting everything is the most familiar move. Matching slows the comparison down and makes the difference visible as a small group that can be counted on its own.",
+      "Common mistakes: counting the whole bigger group instead of the leftovers; counting the smaller group; judging by length, so a spread-out row looks like more; and adding the bigger number when making the groups the same. Ask, 'Which ones have no partner? Count just those.'",
+      "In the lab your child drags squares onto circles, or taps one and then the other, to match 3 pairs of rows one to one, counts the leftovers and taps the number for 3 more, counts only the leftovers in 3 rounds where the bigger total is tempting, adds spares to make 3 pairs of rows the same, decides 3 rounds that include equal rows (0 more), and checks what Ted the teddy says."
+    ]
+  },
+  "familyTip": "Put 5 toy cars in a row and 3 toy buses in a row under them with your child. Match each bus with a car. Ask, 'How many cars have no bus? So how many more cars are there?'",
+  "status": "self-checked",
+  "visual": {
+    "type": "sorter",
+    "caption": "Left over or in a pair? Drag each card, or tap it and then tap a box.",
+    "opts": {
+      "bins": [
+        "Left over",
+        "In a pair"
+      ],
+      "items": [
+        [
+          "a circle with no square",
+          0
+        ],
+        [
+          "a circle joined to a square",
+          1
+        ],
+        [
+          "a square with no circle",
+          0
+        ],
+        [
+          "a square joined to a circle",
+          1
+        ],
+        [
+          "the extra circles at the end",
+          0
+        ],
+        [
+          "circles that each have a partner",
+          1
+        ]
+      ]
+    }
+  },
+  "lab": {
+    "type": "flagmanymore",
+    "caption": "Flagship lab: match rows one to one, count the leftovers, make the rows the same, spot 0 more, check Ted.",
+    "opts": {
+      "step": 0
+    }
+  },
+  "practice": [
+    {
+      "type": "numeric",
+      "id": "p1",
+      "prompt": "There are 5 blue circles and 3 orange squares. They are matched one to one. How many circles are left over?",
+      "answer": 2,
+      "hint": "Each square pairs with one circle. Count the circles with no square.",
+      "explain": "3 circles each get a square, and 5 take away 3 is 2, so 2 circles are left over. There are 2 more circles."
+    },
+    {
+      "type": "numeric",
+      "id": "p2",
+      "prompt": "A row has {a} shells and a row has {b} pebbles. They are matched one to one. How many more shells are there?",
+      "answer": "a-b",
+      "params": {
+        "a": [
+          5,
+          9
+        ],
+        "b": [
+          1,
+          4
+        ]
+      },
+      "where": "a-b>=2",
+      "hint": "Pair each pebble with a shell, then count the shells with no pebble.",
+      "explain": "{a} shells take away {b} pebbles is {=a-b}, so {=a-b} shells are left over. There are {=a-b} more shells."
+    },
+    {
+      "type": "mc",
+      "id": "p3",
+      "prompt": "There are 6 cups and 2 plates, matched one to one. Ted says there are 6 more cups. What did Ted do wrong?",
+      "choices": [
+        "He counted all the cups, not just the ones left over",
+        "He counted the leftovers",
+        "He matched them one to one"
+      ],
+      "answer": 0,
+      "hint": "How many cups have no plate? Count only those.",
+      "explain": "Ted counted all 6 cups. Only 4 cups have no plate, so there are 4 more cups, not 6."
+    },
+    {
+      "type": "numeric",
+      "id": "p4",
+      "prompt": "There are {b} hats and {a} coats. How many hats must you add so both rows have the same number?",
+      "answer": "a-b",
+      "params": {
+        "a": [
+          4,
+          8
+        ],
+        "b": [
+          1,
+          3
+        ]
+      },
+      "where": "a-b>=2",
+      "hint": "Match them one to one. Add one hat for each coat left over.",
+      "explain": "{a} coats take away {b} hats is {=a-b}, so {=a-b} coats are left over. Add {=a-b} hats and both rows have {a}."
+    },
+    {
+      "type": "mc",
+      "id": "p5",
+      "prompt": "There are 4 stars and 4 moons. You match them one to one and nothing is left over. How many more stars are there?",
+      "choices": [
+        "0",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "hint": "Every star has a moon, so the rows are the same.",
+      "explain": "Nothing is left over, so the rows are the same. There are 0 more stars."
+    }
+  ],
+  "mastery": {
+    "passMark": 4,
+    "draw": 5,
+    "pool": [
+      {
+        "type": "numeric",
+        "id": "m1",
+        "prompt": "There are 7 apples and 5 bananas, matched one to one. How many more apples are there?",
+        "answer": 2,
+        "hint": "Count the apples that have no banana.",
+        "explain": "5 apples each get a banana, and 2 apples are left over, so there are 2 more apples."
+      },
+      {
+        "type": "numeric",
+        "id": "m2",
+        "prompt": "A row has {a} frogs and a row has {b} lily pads. How many more frogs are there?",
+        "answer": "a-b",
+        "params": {
+          "a": [
+            6,
+            10
+          ],
+          "b": [
+            2,
+            5
+          ]
+        },
+        "where": "a-b>=2",
+        "hint": "Pair each lily pad with a frog. Count the frogs left over.",
+        "explain": "{a} frogs take away {b} lily pads is {=a-b}, so {=a-b} frogs are left over. There are {=a-b} more frogs."
+      },
+      {
+        "type": "mc",
+        "id": "m3",
+        "prompt": "After you match two rows one to one, which things do you count to find how many more?",
+        "choices": [
+          "Only the ones left over",
+          "All of the bigger row",
+          "All of the smaller row"
+        ],
+        "answer": 0,
+        "hint": "Look for the things with no partner.",
+        "explain": "Count only the ones left over, with no partner. That number is how many more."
+      },
+      {
+        "type": "mc",
+        "id": "m4",
+        "prompt": "There are 3 ducks and 3 boats. Nothing is left over. How many more ducks are there?",
+        "choices": [
+          "0",
+          "3",
+          "6"
+        ],
+        "answer": 0,
+        "hint": "Nothing left over means the rows are the same.",
+        "explain": "Nothing is left over, so there are the same number of ducks and boats: 0 more ducks."
+      },
+      {
+        "type": "numeric",
+        "id": "m5",
+        "prompt": "There are {b} spoons and {a} bowls. How many spoons make the rows the same?",
+        "answer": "a-b",
+        "params": {
+          "a": [
+            5,
+            9
+          ],
+          "b": [
+            1,
+            4
+          ]
+        },
+        "where": "a-b>=2",
+        "hint": "Add one spoon for each bowl left over.",
+        "explain": "{a} bowls take away {b} spoons is {=a-b}, so add {=a-b} spoons. Then both rows have {a}."
+      },
+      {
+        "type": "mc",
+        "id": "m6",
+        "prompt": "There are 5 red blocks and 2 blue blocks. 4 red blocks are spread out in a long row. Does the long row change how many more red blocks there are?",
+        "choices": [
+          "No, match them and count the leftovers",
+          "Yes, a long row always has more",
+          "Yes, there are more blue blocks now"
+        ],
+        "answer": 0,
+        "hint": "How things are spread out does not change how many there are.",
+        "explain": "No. Spreading a row out does not change how many blocks it has. Match them: 3 red blocks are left over, so there are 3 more red blocks."
+      },
+      {
+        "type": "mc",
+        "id": "m7",
+        "prompt": "Ted matched 6 dogs and 4 balls and says there are 6 more dogs. Is Ted right?",
+        "choices": [
+          "No, 2 dogs are left over",
+          "Yes, count all the dogs",
+          "Yes, there are 4 more dogs"
+        ],
+        "answer": 0,
+        "hint": "Count only the dogs with no ball.",
+        "explain": "No. 4 dogs each get a ball, and 2 dogs are left over, so there are 2 more dogs."
+      },
+      {
+        "type": "numeric",
+        "id": "m8",
+        "prompt": "Two rows of counters are matched one to one. The bigger row has {a} counters and {d} are left over. How many counters are in the smaller row?",
+        "answer": "a-d",
+        "params": {
+          "a": [
+            6,
+            9
+          ],
+          "d": [
+            2,
+            4
+          ]
+        },
+        "where": "a-d>=2",
+        "hint": "The counters that are not left over each have a partner in the smaller row.",
+        "explain": "{a} counters take away the {d} left over is {=a-d}, so {=a-d} counters have partners. The smaller row has {=a-d}."
+      }
+    ]
+  }
+}

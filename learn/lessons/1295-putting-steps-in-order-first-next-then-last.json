@@ -1,0 +1,250 @@
+{
+ "topicId": "mt_HCkMWxN_yI",
+ "title": "Putting steps in order: first, next, then, last",
+ "audience": "family",
+ "keyIdea": "Put the steps of a job in an order that works, and tell the order with sequence words: first, next, then, after that, last. Some steps must come before others: socks go on before shoes, the bread comes before the jam, and the jam goes on before the lid. Other steps can swap: butter or jam first both work. If a must-come-first step is swapped, the job goes wrong, so check each step: can this one happen before the one before it?",
+ "explain": {
+  "kid": [
+   "A job has steps. To make a jam sandwich: first get two slices of bread, next spread the jam, then put the other slice on top, last cut it in half.",
+   "The words first, next, then, after that and last tell the order. First is the start. Last is the end.",
+   "Some steps must come before others. Socks go on before shoes. The jam goes on before the lid. If you swap them, the job goes wrong.",
+   "Other steps can swap. Butter or jam first? Both work. Check each step: can it happen before the one before it?"
+  ],
+  "adult": [
+   "Ages 5 to 6. Sequence words such as first, next, then and last are time adverbials, listed in the National Curriculum English Appendix 2 for Year 2. Ordering the steps of a familiar job is early procedural thinking: planning what to do and in what order. Key words: step, order, sequence, first, next, then, last, swap.",
+   "Not every step has a fixed place. Some steps are ordered because one needs the other done first (you cannot spread jam once the lid is on; shoes go over socks). Other steps are free to swap (butter or jam first, left shoe or right shoe first). Children who spot which is which can fix a muddled order instead of starting again. Young children remember the order of familiar events well when the steps are linked by cause (Bauer and Mandler, 1989).",
+   "Common mistakes: starting in the middle (spreading jam before getting the bread); putting the lid on before the jam; putting shoes on before socks; thinking every pair of steps can swap, or that no steps can swap; and using \"last\" for the first step. Ask \"What has to happen before this?\" and \"Would it still work the other way round?\"",
+   "In the lab your child taps sandwich steps into order, puts first, next, then and last on the steps of a morning job, decides for five pairs whether one step must come first or they can swap, fixes Pip the puppet's muddled orders by swapping cards, and checks what Pip says."
+  ]
+ },
+ "familyTip": "Ask your child to tell you how to make toast with jam, using first, next, then and last. Then muddle two steps, like putting the jam on before the toast is made, and ask, \"What would go wrong?\" Try a pair that can swap, like putting on the left shoe or the right shoe first.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Must one come first, or can they swap? Drag each pair, or tap it and then tap a box.",
+  "opts": {
+   "bins": [
+    "One must come first",
+    "They can swap"
+   ],
+   "items": [
+    [
+     "Socks, then shoes",
+     0
+    ],
+    [
+     "Butter or jam first",
+     1
+    ],
+    [
+     "Jam, then the lid",
+     0
+    ],
+    [
+     "Left shoe or right shoe first",
+     1
+    ],
+    [
+     "Pour, then drink",
+     0
+    ],
+    [
+     "Either sock first",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagsteporder",
+  "caption": "Flagship lab: order sandwich steps, put sequence words on steps, decide must-first or can-swap, fix Pip's order, check Pip.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Making a jam sandwich: what comes first?",
+   "choices": [
+    "Get two slices of bread",
+    "Spread jam on one slice",
+    "Put the other slice on top"
+   ],
+   "answer": 0,
+   "hint": "You need the bread before you can spread anything.",
+   "explain": "First get two slices of bread. Then spread the jam, put the lid on and cut it."
+  },
+  {
+   "type": "mc",
+   "id": "p2",
+   "prompt": "Which word tells the step that comes at the end?",
+   "choices": [
+    "Last",
+    "First",
+    "Next"
+   ],
+   "answer": 0,
+   "hint": "Last is the word for the end. First is for the start, and next is for the step after.",
+   "explain": "\"Last\" tells the step at the end. \"First\" tells the step at the start."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "A job has {n} steps. You have done the first {k} steps. How many steps are left?",
+   "answer": "n-k",
+   "params": {
+    "n": [
+     4,
+     7
+    ],
+    "k": [
+     1,
+     3
+    ]
+   },
+   "hint": "Take away the steps you have done.",
+   "explain": "{n} steps take away {k} done leaves {=n-k} steps."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "You put {n} jobs in order. Each job has 4 steps. How many steps did you put in order altogether?",
+   "answer": "4*n",
+   "params": {
+    "n": [
+     2,
+     5
+    ]
+   },
+   "hint": "Count in 4s: 4 steps for each job.",
+   "explain": "{n} jobs with 4 steps each is 4 × {n} = {=4*n} steps."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Socks and shoes: which must come first?",
+   "choices": [
+    "Socks",
+    "Shoes",
+    "They can swap"
+   ],
+   "answer": 0,
+   "hint": "Shoes go over socks, so the socks go on first.",
+   "explain": "Socks go on before shoes. Shoes go over socks, so they cannot swap."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Butter and jam on toast: which must come first?",
+    "choices": [
+     "They can swap",
+     "Butter",
+     "Jam"
+    ],
+    "answer": 0,
+    "hint": "Would it still work the other way round?",
+    "explain": "They can swap. Butter or jam first both work."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Pip puts the lid on, then spreads the jam. What went wrong?",
+    "choices": [
+     "The jam must go on before the lid",
+     "Nothing, it is fine",
+     "The bread must come last"
+    ],
+    "answer": 0,
+    "hint": "Can you spread jam under the lid?",
+    "explain": "The jam must go on before the lid. You cannot spread jam under the lid."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Which word tells the step that comes at the start?",
+    "choices": [
+     "First",
+     "Last",
+     "Then"
+    ],
+    "answer": 0,
+    "hint": "First is the word for the start. Last is for the end.",
+    "explain": "\"First\" tells the step at the start."
+   },
+   {
+    "type": "numeric",
+    "id": "m4",
+    "prompt": "A job has {n} steps. You have done the first 2 steps. How many steps are left?",
+    "answer": "n-2",
+    "params": {
+     "n": [
+      4,
+      8
+     ]
+    },
+    "hint": "Take away the 2 steps you have done.",
+    "explain": "{n} steps take away 2 done leaves {=n-2} steps."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Left shoe and right shoe: which must come first?",
+    "choices": [
+     "They can swap",
+     "The left shoe",
+     "The right shoe"
+    ],
+    "answer": 0,
+    "hint": "Try it both ways. Left then right, or right then left, both work.",
+    "explain": "They can swap. Left shoe or right shoe first both work."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Getting a drink: which must come first?",
+    "choices": [
+     "Pour the water",
+     "Drink the water",
+     "They can swap"
+    ],
+    "answer": 0,
+    "hint": "Can you drink from an empty cup?",
+    "explain": "Pour the water first, then drink. You cannot drink from an empty cup."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "You fix {n} jobs. Each job needs 2 cards swapped. How many swaps is that altogether?",
+    "answer": "2*n",
+    "params": {
+     "n": [
+      2,
+      6
+     ]
+    },
+    "hint": "Count in 2s: 2 swaps for each job.",
+    "explain": "{n} jobs with 2 swaps each is 2 × {n} = {=2*n} swaps."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Which order words tell the steps in order?",
+    "choices": [
+     "First, next, then, last",
+     "Last, first, then, next",
+     "Next, last, first, then"
+    ],
+    "answer": 0,
+    "hint": "Start with the word for the start.",
+    "explain": "First, next, then, last tells the steps in order, from the start to the end."
+   }
+  ]
+ }
+}

@@ -1,0 +1,277 @@
+{
+ "topicId": "mt__m0sCUgVtx",
+ "title": "Moved, not changed: still the same number (conservation)",
+ "audience": "family",
+ "keyIdea": "Moving things does not change how many there are. Spread a row out, push it together, pile it up or make a tower: it is still the same number, as long as none were added or taken away. So you do not need to count again. Only adding or taking away changes the number. Juice poured into a tall thin glass, or dough rolled into a long snake, is still the same amount too.",
+ "familyTip": "Put 5 buttons in a row for your child and 5 for you. Agree that they are the same. Then spread your row out and ask, \"Who has more now?\" Let a teddy mess up the rows and ask again. Ask, \"How do you know?\" Listen for \"Nothing was added or taken away.\" At snack time, pour juice into a tall thin glass and ask the same question.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "There were 5 counters. Is it still 5? Put each card in a box. Drag each card, or tap it and then tap a box.",
+  "opts": {
+   "bins": [
+    "Still 5",
+    "Not 5 now"
+   ],
+   "items": [
+    [
+     "Spread out in a long row",
+     0
+    ],
+    [
+     "Pushed into a pile",
+     0
+    ],
+    [
+     "One more added",
+     1
+    ],
+    [
+     "Built into a tower",
+     0
+    ],
+    [
+     "One eaten",
+     1
+    ],
+    [
+     "Put in a ring",
+     0
+    ],
+    [
+     "One given away",
+     1
+    ],
+    [
+     "Pushed close together",
+     0
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagconserve",
+  "caption": "Flagship lab: spread out or push together a row, naughty teddy's tricks, pour the juice, roll the dough, then sort what changes the number.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "explain": {
+  "kid": [
+   "Here are 5 red buttons and 5 blue buttons, in two rows. Each red one has a blue one under it. So they are the same.",
+   "Now spread the blue row out. It looks longer. Does blue have more? No! We did not add any. We did not take any away. It is still 5 and 5.",
+   "Push them close. Make a pile. Make a tower. They look different, but it is the same number. You do not need to count again. Only adding one or taking one away changes how many.",
+   "It works for juice too. Pour juice into a tall thin glass. It goes up high, but it is the same juice. Roll a ball of dough into a long snake. It is the same dough."
+  ],
+  "adult": [
+   "Ages 4 to 6. This idea is called conservation of number: the number of things in a group stays the same when they are moved around, as long as none are added or taken away. The NCETM lists it as a key idea in early cardinality and counting. Children show it when they can say why it is the same: \"Nothing was added or taken away\" or \"I could push them back\". Key words: same, more, fewer, spread out, pushed together, added, taken away.",
+   "Jean Piaget's classic test sets two matching rows of counters, then spreads one out. Many children under about 6 or 7 say the longer row has more, because length catches the eye. When a \"naughty teddy\" messed up the row by accident, McGarrigle and Donaldson (1974) found that 50 of 80 children aged 4 to 6 said it was still the same on every task, against 13 of 80 when the adult moved it. So many young children can show the idea when the task makes sense to them. Piaget also tested amounts: juice poured into a different glass and a ball of clay rolled into a sausage. Most children manage these a little later, at around 6 to 8.",
+   "Common mistakes: saying the longer row has more; saying the pushed-together row or the pile has more because it looks thick; saying the tall thin glass has more juice because the level is higher; and thinking that cutting dough into bits makes more. The NCETM also lists counting again when nothing was added or taken away. Counting to check is fine, but be careful to ask \"Do you need to count?\" first. The opposite slip matters too: when one is added or taken away, the number does change.",
+   "In the lab your child spreads out and pushes together the blue row, then says who has more. Naughty teddy piles, stacks and rings the counters, and once takes one away. Your child pours juice into a tall glass, a wide bowl and two cups, and rolls, flattens and cuts the dough. Last, they sort cards: which moves only move things, and which change how many?"
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Red has 5 and blue has 5. We spread the blue row out. Who has more?",
+   "choices": [
+    "Same number",
+    "Blue",
+    "Red"
+   ],
+   "answer": 0,
+   "hint": "Did we add any blue buttons, or take any away?",
+   "explain": "Nothing was added or taken away, so it is still 5 and 5. The blue row is only longer, not more."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "There are {a} cars in a row. Teddy pushes them into a pile. How many cars are in the pile?",
+   "answer": "a",
+   "params": {
+    "a": [
+     3,
+     9
+    ]
+   },
+   "hint": "Teddy only moved the cars. Did any cars go away?",
+   "explain": "Still {a} cars. A pile looks smaller, but moving does not change how many."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "Juice is poured from a short wide glass into a tall thin glass. Is there more juice now?",
+   "choices": [
+    "No, the same",
+    "Yes, it is higher",
+    "No, there is less"
+   ],
+   "answer": 0,
+   "hint": "We only poured it. Was any juice added or spilt?",
+   "explain": "It is the same juice. It is higher because the glass is thin, not because there is more."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "There are {a} ducks in a ring. Then {b} more ducks join. How many ducks now?",
+   "answer": "a+b",
+   "params": {
+    "a": [
+     2,
+     6
+    ],
+    "b": [
+     1,
+     3
+    ]
+   },
+   "hint": "This time some ducks were added. Add them on.",
+   "explain": "{a} + {b} = {=a+b} ducks. Adding changes the number. Moving them into a ring did not."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "A ball of dough is cut into 4 bits. Is there more dough now?",
+   "choices": [
+    "No, the same dough",
+    "Yes, 4 pieces is more",
+    "No, the bits are small, so less"
+   ],
+   "answer": 0,
+   "hint": "Could you squash the bits back into one ball?",
+   "explain": "The bits make the same ball again, so it is the same dough. More pieces is not more."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Red has 6 and blue has 6. We push the blue ones close together. Who has more?",
+    "choices": [
+     "Same number",
+     "Red",
+     "Blue"
+    ],
+    "answer": 0,
+    "hint": "Close together is still the same buttons. Was any added or taken?",
+    "explain": "Still 6 and 6. The red row only looks longer. Moving does not change how many."
+   },
+   {
+    "type": "numeric",
+    "id": "m2",
+    "prompt": "Mia has {a} shells in a long line. She makes them into a tower. How many shells are in the tower?",
+    "answer": "a",
+    "params": {
+     "a": [
+      4,
+      10
+     ]
+    },
+    "hint": "Mia only stacked them up. No shells were added or taken.",
+    "explain": "Still {a} shells. A tower is the same shells in a new shape."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "There were 7 blocks. Teddy spread them out. Do you need to count again to know how many?",
+    "choices": [
+     "No, still 7",
+     "Yes, it might change",
+     "No, it is 8 now"
+    ],
+    "answer": 0,
+    "hint": "Was anything added or taken away?",
+    "explain": "Nothing was added or taken away, so it is still 7. You do not need to count again."
+   },
+   {
+    "type": "numeric",
+    "id": "m4",
+    "prompt": "There are {a} apples on a plate. Sam eats {b}. How many apples are on the plate now?",
+    "answer": "a-b",
+    "params": {
+     "a": [
+      5,
+      9
+     ],
+     "b": [
+      1,
+      3
+     ]
+    },
+    "hint": "Some apples were taken away. Take them off.",
+    "explain": "{a} − {b} = {=a-b} apples. Taking away changes the number."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Two balls of dough are the same. One is rolled into a long snake. Which has more dough?",
+    "choices": [
+     "The same",
+     "The snake",
+     "The ball"
+    ],
+    "answer": 0,
+    "hint": "Could you roll the snake back into a ball?",
+    "explain": "It is the same dough. The snake is longer, but thinner. Roll it back and you get the same ball."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Which one changes how many sweets there are?",
+    "choices": [
+     "Eat one sweet",
+     "Spread the sweets out",
+     "Put the sweets in a ring"
+    ],
+    "answer": 0,
+    "hint": "Which one adds or takes away a sweet?",
+    "explain": "Eating one takes one away, so the number changes. Spreading out and making a ring only move them."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "Zak has {a} stickers in a row and Nana has {a} in a pile. Zak spreads his out. How many more stickers does Zak have?",
+    "answer": "0",
+    "params": {
+     "a": [
+      3,
+      8
+     ]
+    },
+    "hint": "Spreading out does not add any. Do they still have the same number?",
+    "explain": "They both still have {a}, so Zak has 0 more. A longer row is not more."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "Juice is poured from one glass into two small cups. Is there more juice now?",
+    "choices": [
+     "No, the same",
+     "Yes, there are two cups",
+     "No, the cups are small, so less"
+    ],
+    "answer": 0,
+    "hint": "Pour both cups back into the glass. Is it full again?",
+    "explain": "Both cups pour back to fill the same glass, so it is the same juice, just split in two."
+   },
+   {
+    "type": "numeric",
+    "id": "m9",
+    "prompt": "There are {a} buttons in a pile. Teddy takes 1 and then spreads the rest out. How many buttons now?",
+    "answer": "a-1",
+    "params": {
+     "a": [
+      4,
+      9
+     ]
+    },
+    "hint": "Spreading does not change the number. Taking 1 does.",
+    "explain": "{a} − 1 = {=a-1} buttons. Taking one away changed the number, and spreading out did not."
+   }
+  ]
+ }
+}

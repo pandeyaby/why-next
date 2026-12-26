@@ -1,0 +1,264 @@
+{
+  "topicId": "mt_a7M-FHCRQ1",
+  "title": "Ask with words: say what you want",
+  "audience": "family",
+  "keyIdea": "When you want something, ask with words. Look at the person, say the word for the thing you want, like 'milk', and add please: 'milk, please'. When something is hard, say 'help, please'. Crying, pointing or grabbing does not tell people which thing you want, so they have to guess. A word tells them. If the answer is 'not now', you can wait or ask again later.",
+  "explain": {
+    "kid": [
+      "You want milk. Look at the grown-up. Say the word: 'milk'. Now the grown-up knows what you want.",
+      "Add please. Say 'milk, please'. Please is the word for asking. 'Ball, please' asks for the ball.",
+      "Sometimes something is hard, like a lid that is stuck. Say 'help, please'. That asks for help with words.",
+      "Crying does not say which thing you want. Pointing can help, but the word says which thing. Grabbing does not ask. If the answer is 'not now', you can wait or ask again later."
+    ],
+    "adult": [
+      "Ages 3 to 4. Children learn to ask for what they want or need with words, instead of crying, pointing or grabbing. The steps are: look at the person, say the word for the thing ('milk'), and add please ('milk, please'). Asking for help uses the same pattern: 'help, please'.",
+      "A request is clearer when it names the thing. Crying shows that something is wrong, but not what. Pointing can show a direction, but the word says which thing. Please makes the request polite; it does not mean the answer is always yes.",
+      "Common mistakes: crying or grabbing and expecting the grown-up to guess; pointing without a word; and treating 'not now' as 'never'. Ask, 'What do you want? Tell me with words.'",
+      "In the lab your child taps the word for the thing they want, adds please by dragging it next to the word or tapping it, asks for help with 'help, please', picks the way that tells which thing they want, chooses what to do when the answer is not now, and checks what Ted says."
+    ]
+  },
+  "familyTip": "At snack time, wait for your child to ask. If they point or reach, say, 'Tell me with words. What do you want?' Then give it when they say the word.",
+  "status": "self-checked",
+  "visual": {
+    "type": "sorter",
+    "caption": "Ask with words: which way tells the grown-up what you want?",
+    "opts": {
+      "bins": [
+        "Tells which thing",
+        "Does not tell which thing"
+      ],
+      "items": [
+        [
+          "say 'milk, please'",
+          0
+        ],
+        [
+          "say 'help, please'",
+          0
+        ],
+        [
+          "cry",
+          1
+        ],
+        [
+          "grab it",
+          1
+        ],
+        [
+          "say 'ball, please'",
+          0
+        ],
+        [
+          "point and say nothing",
+          1
+        ]
+      ]
+    }
+  },
+  "lab": {
+    "type": "flagaskwords",
+    "caption": "Flagship lab: say the word, add please, ask for help, and choose words over crying.",
+    "opts": {
+      "step": 0
+    }
+  },
+  "practice": [
+    {
+      "type": "mc",
+      "id": "p1",
+      "prompt": "You want milk. What do you say?",
+      "choices": [
+        "Milk, please",
+        "Cry",
+        "Point at it"
+      ],
+      "answer": 0,
+      "hint": "Say the word for the thing, and add please.",
+      "explain": "Say 'milk, please'. The word milk tells the grown-up what you want."
+    },
+    {
+      "type": "numeric",
+      "id": "p2",
+      "prompt": "You ask for {a} things with words. You ask for {b} more things with words. How many things did you ask for with words?",
+      "answer": "a+b",
+      "params": {
+        "a": [
+          2,
+          5
+        ],
+        "b": [
+          1,
+          3
+        ]
+      },
+      "hint": "Add the two groups of asks.",
+      "explain": "{a} and {b} more make {=a+b}, so you asked for {=a+b} things with words."
+    },
+    {
+      "type": "mc",
+      "id": "p3",
+      "prompt": "The lid is stuck on the jar. How do you ask for help?",
+      "choices": [
+        "Help, please",
+        "Grab the jar",
+        "Cry"
+      ],
+      "answer": 0,
+      "hint": "When something is hard, ask for help with the words 'help, please'.",
+      "explain": "Say 'help, please'. Those words ask for help."
+    },
+    {
+      "type": "numeric",
+      "id": "p4",
+      "prompt": "There are {a} cups. You say 'milk, please' and get {b} cups of milk. How many cups are left?",
+      "answer": "a-b",
+      "params": {
+        "a": [
+          4,
+          8
+        ],
+        "b": [
+          1,
+          3
+        ]
+      },
+      "where": "a-b>=2",
+      "hint": "Take away the cups you got.",
+      "explain": "{a} take away {b} is {=a-b}, so {=a-b} cups are left."
+    },
+    {
+      "type": "mc",
+      "id": "p5",
+      "prompt": "You say 'ball, please.' The answer is 'not now'. What can you do?",
+      "choices": [
+        "Wait, or ask again later",
+        "Grab the ball",
+        "Cry"
+      ],
+      "answer": 0,
+      "hint": "'Not now' is not 'never'. You can wait, or ask again later.",
+      "explain": "If the answer is not now, you can wait or ask again later."
+    }
+  ],
+  "mastery": {
+    "passMark": 4,
+    "draw": 5,
+    "pool": [
+      {
+        "type": "mc",
+        "id": "m1",
+        "prompt": "You want the book. Which words ask for it?",
+        "choices": [
+          "Book, please",
+          "Cry",
+          "Grab it"
+        ],
+        "answer": 0,
+        "hint": "Say the word book, and add please.",
+        "explain": "Say 'book, please'. The word book tells which thing you want."
+      },
+      {
+        "type": "mc",
+        "id": "m2",
+        "prompt": "Why is saying the word better than crying?",
+        "choices": [
+          "The word tells which thing you want",
+          "Crying is louder",
+          "Words are not needed"
+        ],
+        "answer": 0,
+        "hint": "Crying does not name the thing.",
+        "explain": "The word names the thing you want. Crying does not say which thing it is."
+      },
+      {
+        "type": "numeric",
+        "id": "m3",
+        "prompt": "You say please {a} times at snack and {b} times at play. How many times did you say please?",
+        "answer": "a+b",
+        "params": {
+          "a": [
+            2,
+            5
+          ],
+          "b": [
+            1,
+            4
+          ]
+        },
+        "hint": "Add the please at snack to the please at play.",
+        "explain": "{a} and {b} make {=a+b}, so you said please {=a+b} times."
+      },
+      {
+        "type": "mc",
+        "id": "m4",
+        "prompt": "What do you do before you ask?",
+        "choices": [
+          "Look at the person",
+          "Look away",
+          "Hide the thing"
+        ],
+        "answer": 0,
+        "hint": "The person needs to know you are talking to them.",
+        "explain": "Look at the person, then say the word for what you want."
+      },
+      {
+        "type": "mc",
+        "id": "m5",
+        "prompt": "Does pointing say which thing you want?",
+        "choices": [
+          "It can help, but the word says which thing",
+          "Yes, pointing is enough",
+          "No, only crying works"
+        ],
+        "answer": 0,
+        "hint": "Pointing shows a direction, but a word names the thing you want.",
+        "explain": "Pointing can help, but the word says which thing you want."
+      },
+      {
+        "type": "numeric",
+        "id": "m6",
+        "prompt": "You have {a} word cards. {b} of them say please. How many do not say please?",
+        "answer": "a-b",
+        "params": {
+          "a": [
+            4,
+            8
+          ],
+          "b": [
+            1,
+            3
+          ]
+        },
+        "where": "a-b>=2",
+        "hint": "Take away the cards that say please.",
+        "explain": "{a} take away {b} is {=a-b}, so {=a-b} cards do not say please."
+      },
+      {
+        "type": "mc",
+        "id": "m7",
+        "prompt": "The zip on the coat is stuck. What do you say?",
+        "choices": [
+          "Help, please",
+          "Coat!",
+          "Nothing, just pull"
+        ],
+        "answer": 0,
+        "hint": "When something is hard, like a stuck zip, ask for help with words.",
+        "explain": "Say 'help, please'. That asks for help with words."
+      },
+      {
+        "type": "mc",
+        "id": "m8",
+        "prompt": "Ted says crying tells the grown-up which thing he wants. Is Ted right?",
+        "choices": [
+          "No, a word tells which thing",
+          "Yes, crying names the thing",
+          "Yes, crying is a word"
+        ],
+        "answer": 0,
+        "hint": "Crying does not name the thing.",
+        "explain": "No. Crying does not say which thing you want. A word tells them."
+      }
+    ]
+  }
+}

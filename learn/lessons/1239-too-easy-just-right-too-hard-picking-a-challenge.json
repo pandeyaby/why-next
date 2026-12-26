@@ -1,0 +1,168 @@
+{
+ "topicId": "mt_jiYsxepv7L",
+ "title": "Too easy, just right, too hard: picking a challenge",
+ "audience": "learner",
+ "keyIdea": "How your tries go tells you if a task is the right level. Too easy: you get every one right first go, fast, so you already know it. Too hard: you are still stuck, even after a think or a hint. Just right: you get some right, slip on a few, and can fix the slips with a think or a hint. You learn the most from just right. So if it is all right and fast, go up one level. If you are stuck even with a hint, go down one level or ask for help. Easy work still has a job: it helps you get quick at things you know.",
+ "familyTip": "After your child does a page of sums or reads a page, ask: 'Was that too easy, just right or too hard? How do you know?' Look at the tries together, not just the feeling. If every one was right first go, try the next level up together.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "How did each go? Drag each card to Too easy, Just right or Too hard, or tap a card and then a box.",
+  "opts": {
+   "bins": ["Too easy", "Just right", "Too hard"],
+   "items": [
+    ["All 6 right first go, fast", 0],
+    ["2 slips, fixed with a hint", 1],
+    ["Stuck on 5, even with a hint", 2],
+    ["Read every word, no stops", 0],
+    ["1 tricky word, worked it out", 1],
+    ["Lots of words I could not read", 2]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagjustright",
+  "caption": "Flagship lab: see how Mo's three pages went, sort them, move Mo up or down a level, pick Ruby's just-right book, and find the job for easy work.",
+  "opts": {"step": 0}
+ },
+ "explain": {
+  "kid": [
+   "Some work is easy for you, and some is hard. How your tries go tells you which. If you get every one right first go, and fast, it is too easy. You knew it all before you started.",
+   "If you get nearly all of them wrong, even after a think or a hint, it is too hard. You are stuck. Just right is in the middle. You get some right, you slip on a few, and you can fix the slips with a think or a small hint.",
+   "You learn the most from just right. Getting every one right feels great, but you did not learn a new thing. The hardest work is not the best either, because you cannot fix slips you do not understand.",
+   "So pick your next go by how your tries went. All right and fast? Go up one level. Some slips you could fix? Stay. Stuck, even with a hint? Go down one level, or ask a grown-up. Easy work still helps you get quick at things you know."
+  ],
+  "adult": [
+   "Ages 6 to 7. This is about choosing the level of a task, a self-regulation skill. It draws on the zone of proximal development: what a child can do with a little help (Vygotsky, 1978). Adults call that help scaffolding (Wood, Bruner and Ross, 1976). People learn best on items that are neither known nor out of reach (Metcalfe and Kornell, 2005). A model study found learning was fastest at about 85% right (Wilson and others, 2019).",
+   "Key words: too easy, just right, too hard, level, slip, hint, practice. For reading, about 93 to 97 words in 100 known is the usual teaching level (Gickling and Armstrong, 1978; Treptow and others, 2007). On a page of 20 words, 1 tricky word is just right. With 0, it is easy reading for fun. With 7, it is too hard alone, so read it together.",
+   "Common mistakes: thinking all right means you learned the most, because easy work feels like learning (Kornell and Bjork, 2008). Thinking the hardest page is best. Judging by the feeling, as in 'it felt boring', not by the tries. Staying on one level after it has become easy. Be careful not to call easy practice useless: it builds speed.",
+   "In the lab your child looks at how Mo's three pages of sums went and sorts them. They move Mo up, stay or down a level ladder over four goes. They open three books with 0, 1 and 7 tricky words in 20 and pick the one to learn from. Then they sort goals into easy practice or a just-right challenge."
+  ]
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Mo got all {n} sums right first go, fast. How was that page?",
+   "choices": ["Too easy", "Just right", "Too hard"],
+   "answer": 0,
+   "params": {"n": [5, 10]},
+   "hint": "Did Mo slip at all, or did he know every one already?",
+   "explain": "All {n} right first go, fast, means Mo knew them already. It was too easy, so he can go up a level."
+  },
+  {
+   "type": "mc",
+   "id": "p2",
+   "prompt": "Lily slipped on 2 sums, then fixed them with a hint. What should she do next?",
+   "choices": ["Stay on this level", "Go up a level", "Go down a level"],
+   "answer": 0,
+   "hint": "Could she fix her slips? Then she is learning right here.",
+   "explain": "Slips she could fix mean the level is just right. She stays there and keeps learning."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "A book page has 20 words. Ruby can read {k} of them. How many words is she stuck on?",
+   "answer": "20-k",
+   "params": {"k": [13, 20]},
+   "hint": "Take the words she can read away from 20.",
+   "explain": "20 − {k} = {=20-k}. One tricky word in 20 is just right; lots of tricky words is too hard alone."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "Mo is on level {n}. He got every one right first go, fast. He goes up one level. What level is he on now?",
+   "answer": "n+1",
+   "params": {"n": [1, 5]},
+   "hint": "All right and fast means go up one. Add 1 to his level.",
+   "explain": "{n} + 1 = {=n+1}. All right first go, fast, is too easy, so he moves up one level."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "Ben is stuck on every sum, even after a hint. What is the best thing to do?",
+   "choices": ["Go down a level or ask for help", "Go up a level", "Keep guessing on his own"],
+   "answer": 0,
+   "hint": "If a hint does not help, is this level too hard?",
+   "explain": "Stuck even with a hint means too hard. An easier level, or help from a grown-up, lets him fix his slips."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Which page teaches you the most?",
+    "choices": ["Some slips, and I can fix them", "All right first go, fast", "All wrong, even with a hint"],
+    "answer": 0,
+    "hint": "Where do you meet something new that you can still work out?",
+    "explain": "Just right teaches the most: you meet something new and can fix it. All right means you knew it; all wrong means you are stuck."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Max got every one right, but it felt boring. How was the task?",
+    "choices": ["Too easy", "Just right", "Too hard"],
+    "answer": 0,
+    "hint": "Look at the tries, not the feeling.",
+    "explain": "Every one right first go means too easy, whether it felt boring or fun."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "You want to get quick at your 2 times table. Which work helps?",
+    "choices": ["Easy practice of facts you know", "The hardest page you can find", "No practice"],
+    "answer": 0,
+    "hint": "Getting quick means doing things you know again and again.",
+    "explain": "Easy practice has a job: it makes known facts quick. New learning needs a just-right challenge."
+   },
+   {
+    "type": "numeric",
+    "id": "m4",
+    "prompt": "Mo is on level {n}. He is stuck on 4 sums, even with a hint. He goes down one level. What level is he on now?",
+    "answer": "n-1",
+    "params": {"n": [2, 6]},
+    "hint": "Stuck even with a hint means go down one. Take 1 away.",
+    "explain": "{n} − 1 = {=n-1}. Too hard, so he moves down one level, where he can fix his slips."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Sam says, 'I got them all right, so I learned loads!' What is the slip?",
+    "choices": ["All right means he knew them already", "There is no slip", "He should have got them all wrong"],
+    "answer": 0,
+    "hint": "Did Sam meet anything new?",
+    "explain": "All right first go means Sam knew them before he started. To learn something new, he needs a few slips he can fix."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "A book page has 20 words. Which book is just right to learn from?",
+    "choices": ["1 word I am stuck on", "0 words I am stuck on", "8 words I am stuck on"],
+    "answer": 0,
+    "hint": "You want a new word or two that you can work out, not lots.",
+    "explain": "1 tricky word in 20 is just right. 0 is easy reading for fun, and 8 is too hard alone."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Ava's page was just right last week. Now she gets every one right first go. What next?",
+    "choices": ["Go up a level", "Stay on it for ever", "Go down a level"],
+    "answer": 0,
+    "hint": "Practice made it easy. What is the next step?",
+    "explain": "It used to be just right, but practice made it too easy. Now she moves up one level."
+   },
+   {
+    "type": "numeric",
+    "id": "m8",
+    "prompt": "Ruby got {r} sums right first go out of 5. How many did she slip on?",
+    "answer": "5-r",
+    "params": {"r": [0, 5]},
+    "hint": "Take the ones she got right away from 5.",
+    "explain": "5 − {r} = {=5-r} slips. If she can fix a few slips with a hint, the page is just right."
+   }
+  ]
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "topicId": "mt_HOFg2n83Hc",
+ "title": "What is missing? Look, say, then remember",
+ "audience": "family",
+ "keyIdea": "Play the tray game. Look at the things on a tray and say each name out loud. Cover the tray. One thing is taken away. Uncover it and say which one is missing. Saying the names helps you remember. A quick peek is easy to forget. Check by looking at what is still there and thinking of what was there before. More things are harder to hold in your head, so look at each one.",
+ "explain": {
+  "kid": [
+   "Put a ball, a cup and a duck on a tray. Look at each one. Say the names: ball, cup, duck. Now cover the tray.",
+   "One thing goes away. Uncover the tray. You see a ball and a duck. What is missing? The cup! The cup was there before, and now it is gone.",
+   "Saying the names helps you remember. A quick peek is easy to forget. Look at each thing and say its name.",
+   "Check what is still there. Look at the tray now. Think: what was there before? The one that is gone is missing. Five things are harder to remember than three."
+  ],
+  "adult": [
+   "Ages 3 to 4. This is the tray game, often called Kim's game: a small set is shown, covered, and one item is removed, and the child says which item is missing. It practises visual memory and careful looking. Key words: remember, memory, missing, look, say, check.",
+   "Saying the names aloud (verbal labelling) helps young children hold the set in mind, because the words give the picture a second way to be stored. Comparing what is there now with what was there before is an early checking habit. Memory span grows with age, so five things are harder to hold in mind than three.",
+   "Common mistakes: taking a quick peek instead of looking at each thing; naming a thing that is still on the tray as the missing one; guessing a thing that was never on the tray; and thinking that more things are just as easy to remember. Say the names together, then ask 'What was there before? What is there now?'",
+   "In the lab your child taps each thing on 2 trays to say its name, plays 3 rounds of cover and find, checks 4 trays for the thing that is gone, finds 2 missing things on trays of five, and checks what Ted the teddy says."
+  ]
+ },
+ "familyTip": "Put three toys on a tray with your child. Look and say each name, cover them with a cloth, take one away, then uncover. Ask, 'What is missing? How do you know?'",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Missing, or still there? Drag each card, or tap it and then tap a box.",
+  "opts": {
+   "bins": [
+    "Missing",
+    "Still there"
+   ],
+   "items": [
+    [
+     "cup",
+     0
+    ],
+    [
+     "ball",
+     1
+    ],
+    [
+     "duck",
+     1
+    ],
+    [
+     "apple",
+     0
+    ],
+    [
+     "car",
+     1
+    ],
+    [
+     "hat",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagmissing",
+  "caption": "Flagship lab: look and say each thing on the tray, cover it, find what is missing, check what is still there, try five things, check Ted.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "The tray had a ball, a cup and a duck. Now it has a ball and a duck. What is missing?",
+   "choices": [
+    "The cup",
+    "The ball",
+    "The duck"
+   ],
+   "answer": 0,
+   "hint": "The missing one was there before and is gone now.",
+   "explain": "The cup was there before, and now it is gone. The ball and the duck are still there. The cup is missing."
+  },
+  {
+   "type": "mc",
+   "id": "p2",
+   "prompt": "What helps you remember what was on the tray?",
+   "choices": [
+    "Look at each thing and say its name",
+    "Take a quick peek",
+    "Close your eyes"
+   ],
+   "answer": 0,
+   "hint": "Look at each thing on the tray and say its name out loud. Saying the names helps you remember.",
+   "explain": "Look at each thing and say its name. Saying the names helps you remember. A quick peek is easy to forget."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "A tray had {n} toys. Now it has {=n-1}. How many are missing?",
+   "answer": "1",
+   "params": {
+    "n": [
+     3,
+     6
+    ]
+   },
+   "hint": "Count how many went away.",
+   "explain": "The tray had {n} toys and now has {=n-1}, so 1 toy is missing."
+  },
+  {
+   "type": "mc",
+   "id": "p4",
+   "prompt": "The tray had a car, a hat and an apple. Now it has a car and a hat. What is missing?",
+   "choices": [
+    "The apple",
+    "The car",
+    "The hat"
+   ],
+   "answer": 0,
+   "hint": "Which one was there before and is gone now?",
+   "explain": "The apple was there before, and now it is gone. The car and the hat are still there."
+  },
+  {
+   "type": "numeric",
+   "id": "p5",
+   "prompt": "A tray had {n} things. {k} things are taken away. How many things are still on the tray?",
+   "answer": "n-k",
+   "params": {
+    "n": [
+     4,
+     6
+    ],
+    "k": [
+     1,
+     2
+    ]
+   },
+   "hint": "Take away the things that went.",
+   "explain": "{n} take away {k} is {=n-k}, so {=n-k} things are still on the tray.",
+   "where": "n-k>=3"
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "The tray had a book, a star and a spoon. Now it has a book and a star. What is missing?",
+    "choices": [
+     "The spoon",
+     "The book",
+     "The star"
+    ],
+    "answer": 0,
+    "hint": "The spoon was on the tray before. Look at what is there now: a book and a star.",
+    "explain": "The spoon was there before and is gone now. The spoon is missing."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Ted says the duck is missing, but the duck is still on the tray. Is Ted right?",
+    "choices": [
+     "No, the missing one is gone",
+     "Yes, Ted picked a toy",
+     "Yes, any toy can be missing"
+    ],
+    "answer": 0,
+    "hint": "A thing that is still on the tray is not missing. The missing one is the one that is gone.",
+    "explain": "No. The duck is still on the tray, so it is not missing. The missing one is gone."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Which tray is harder to remember?",
+    "choices": [
+     "A tray with 5 things",
+     "A tray with 3 things",
+     "They are the same"
+    ],
+    "answer": 0,
+    "hint": "More things to hold in your head.",
+    "explain": "Five things are harder to hold in your head than three."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "How do you check what is missing?",
+    "choices": [
+     "Look at what is there now and think what was there before",
+     "Pick the toy you like best",
+     "Pick a toy that is still there"
+    ],
+    "answer": 0,
+    "hint": "Compare the tray now with the tray before. The thing that was there before but is gone now is missing.",
+    "explain": "Look at what is there now and think what was there before. The one that is gone is missing."
+   },
+   {
+    "type": "numeric",
+    "id": "m5",
+    "prompt": "There were {n} toys on a tray. Now there are {=n-1}. How many toys are missing?",
+    "answer": "1",
+    "params": {
+     "n": [
+      3,
+      6
+     ]
+    },
+    "hint": "Count how many toys went away: the tray had one more toy before than it has now.",
+    "explain": "The tray had {n} and now has {=n-1}, so 1 is missing."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Why is a quick peek not enough?",
+    "choices": [
+     "A quick peek is easy to forget",
+     "A quick peek shows too much",
+     "A quick peek says the names"
+    ],
+    "answer": 0,
+    "hint": "A quick peek does not let you look at each thing. Look at each thing and say its name.",
+    "explain": "A quick peek is easy to forget. Look at each thing and say its name."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "A tray had {n} things. {k} are taken away. How many are still on the tray?",
+    "answer": "n-k",
+    "params": {
+     "n": [
+      4,
+      6
+     ],
+     "k": [
+      1,
+      2
+     ]
+    },
+    "hint": "Take away the ones that went.",
+    "explain": "{n} take away {k} is {=n-k}.",
+    "where": "n-k>=3"
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "The tray had a hat, a cup, a car and a duck. Now it has a cup, a car and a duck. What is missing?",
+    "choices": [
+     "The hat",
+     "The cup",
+     "The car"
+    ],
+    "answer": 0,
+    "hint": "The hat was on the tray before. Look at what is there now: a cup, a car and a duck.",
+    "explain": "The hat was there before and is gone now. The hat is missing."
+   }
+  ]
+ }
+}

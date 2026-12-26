@@ -1,0 +1,246 @@
+{
+ "topicId": "mt_p8bxqMBnWw",
+ "title": "How many words? One clap for each word",
+ "audience": "family",
+ "keyIdea": "When we talk, we say words one after another. A sentence is made of separate words. Clap once for each word you say: The / dog / runs is three words, so it gets three claps. Little words like a, the, is and to are words too, so they get a clap. A long word like butterfly is still one word, so it gets one clap, not one clap for each beat. Words are not the same as beats or sounds.",
+ "explain": {
+  "kid": [
+   "When we talk, we say words. A sentence is made of words. Say it slowly: The dog runs. Clap once for each word. The. Dog. Runs. That is three claps, so it is three words.",
+   "Little words are words too. A, the, is and to all get a clap. A cat is on the mat. A / cat / is / on / the / mat. That is six words.",
+   "Some words are long. Butterfly is a long word. But it is one word, so it gets one clap. Do not clap three times for but-ter-fly.",
+   "Beats are not words. But-ter-fly has three beats, but butterfly is one word. Count words, not beats. One word, one clap."
+  ],
+  "adult": [
+   "Ages 3 to 4. This is word awareness, part of phonological awareness: noticing that spoken language is made of separate words. Children clap once for each word in a sentence. Key words: word, sentence, clap, word awareness.",
+   "Word awareness grows slowly. Young children often treat a phrase as one chunk, skip short function words such as a, the and is, or count the syllables (beats) inside a long word instead of the word itself. Tunmer, Bowey and Grieve (1983) found that children under about five often answered as if a word were the thing it names, so a long word like train seemed to be one word for the wrong reason, and word awareness was linked to later reading.",
+   "Common mistakes: missing little words (counting 'a cat is on the mat' as four words, not six); clapping the beats in a long word (three claps for but-ter-fly); clapping once for a whole sentence; and starting in the middle instead of the first word. Say the sentence slowly, point to each word as you say it, and ask 'Was that one word?'",
+   "In the lab your child taps each word of three short sentences to clap it, drags word cards into clap boxes so every word, even a and the, gets its own box, decides whether six words and phrases are one word or more, counts the words in five sentences, and checks what Ted the teddy says."
+  ]
+ },
+ "familyTip": "Say a short sentence slowly, like 'The cat is sleeping', and clap once for each word with your child. Then say 'butterfly' on its own and ask, 'Is that one word, or three?' Count the little words too.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "One word, or more than one word? Drag each card, or tap it and then tap a box.",
+  "opts": {
+   "bins": [
+    "One word",
+    "More than one word"
+   ],
+   "items": [
+    [
+     "butterfly",
+     0
+    ],
+    [
+     "dog runs",
+     1
+    ],
+    [
+     "elephant",
+     0
+    ],
+    [
+     "the sun",
+     1
+    ],
+    [
+     "banana",
+     0
+    ],
+    [
+     "a big cat",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagclapwords",
+  "caption": "Flagship lab: clap each word in a sentence, give every word a clap box, tell one word from more, count words, check Ted.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "The dog runs. How many words?",
+   "choices": [
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "hint": "Clap once for each word: The, dog, runs.",
+   "explain": "The / dog / runs. That is 3 words, so 3 claps."
+  },
+  {
+   "type": "mc",
+   "id": "p2",
+   "prompt": "Butterfly. How many claps for this one word?",
+   "choices": [
+    "1",
+    "3",
+    "2"
+   ],
+   "answer": 0,
+   "hint": "Butterfly is long, but it is still one word.",
+   "explain": "Butterfly is one word, so it gets 1 clap, not one for each beat."
+  },
+  {
+   "type": "numeric",
+   "id": "p3",
+   "prompt": "A sentence has {n} words. You clap once for each word. How many claps?",
+   "answer": "n",
+   "params": {
+    "n": [
+     2,
+     6
+    ]
+   },
+   "hint": "One clap for each word, so the claps match the words.",
+   "explain": "One clap for each word: {n} words get {n} claps."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "You clap {n} sentences. Each sentence has 3 words. How many claps altogether?",
+   "answer": "3*n",
+   "params": {
+    "n": [
+     2,
+     5
+    ]
+   },
+   "hint": "Count in 3s: 3 claps for each sentence.",
+   "explain": "{n} sentences with 3 words each is 3 × {n} = {=3*n} claps."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "A cat is on the mat. How many words?",
+   "choices": [
+    "6",
+    "4",
+    "5"
+   ],
+   "answer": 0,
+   "hint": "Little words like a, is and the count too.",
+   "explain": "A / cat / is / on / the / mat. That is 6 words. Little words count too."
+  }
+ ],
+ "mastery": {
+  "passMark": 4,
+  "draw": 5,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Elephant. Is it one word or three words?",
+    "choices": [
+     "One word",
+     "Three words",
+     "Two words"
+    ],
+    "answer": 0,
+    "hint": "El-e-phant has three beats, but beats are not words.",
+    "explain": "Elephant is one word. It has three beats, but it is still one word."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Ted says a and the do not count as words. Is Ted right?",
+    "choices": [
+     "No, little words count too",
+     "Yes, only big words count",
+     "Yes, the does not count"
+    ],
+    "answer": 0,
+    "hint": "Say 'a cat' slowly. Is 'a' a word?",
+    "explain": "No. Little words like a and the are words too, so they get a clap."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "The butterfly flies. How many words?",
+    "choices": [
+     "3",
+     "5",
+     "2"
+    ],
+    "answer": 0,
+    "hint": "Butterfly is one word, even though it is long.",
+    "explain": "The / butterfly / flies. That is 3 words. Butterfly is one word."
+   },
+   {
+    "type": "numeric",
+    "id": "m4",
+    "prompt": "A sentence has {n} words. You clap once for each word. How many claps do you make?",
+    "answer": "n",
+    "params": {
+     "n": [
+      3,
+      7
+     ]
+    },
+    "hint": "Each word gets one clap, so the number of claps is the number of words.",
+    "explain": "Each word gets one clap, so {n} words get {n} claps."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "The sun is hot. How many words?",
+    "choices": [
+     "4",
+     "3",
+     "5"
+    ],
+    "answer": 0,
+    "hint": "Do not miss the little word is.",
+    "explain": "The / sun / is / hot. That is 4 words, and is counts."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "Which gets just one clap?",
+    "choices": [
+     "Banana",
+     "The dog",
+     "My cat"
+    ],
+    "answer": 0,
+    "hint": "Look for one word on its own. Banana is long, but it is one word.",
+    "explain": "Banana is one word, so it gets one clap. The dog and my cat are two words."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "You clap {n} sentences. Each sentence has 4 words. How many claps is that altogether?",
+    "answer": "4*n",
+    "params": {
+     "n": [
+      2,
+      5
+     ]
+    },
+    "hint": "Count in 4s: 4 claps for each sentence.",
+    "explain": "{n} sentences with 4 words each is 4 × {n} = {=4*n} claps."
+   },
+   {
+    "type": "mc",
+    "id": "m8",
+    "prompt": "I run to the dog. How many words?",
+    "choices": [
+     "5",
+     "4",
+     "3"
+    ],
+    "answer": 0,
+    "hint": "Little words like to and the count too.",
+    "explain": "I / run / to / the / dog. That is 5 words. To and the count too."
+   }
+  ]
+ }
+}
