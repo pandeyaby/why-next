@@ -4,12 +4,20 @@
 Scores each learn/lessons/*.json out of 100 on structure a learner feels:
 both kid and adult explanations, a key idea, family tip, enough practice and
 mastery items, and a hint + explain on every item. Prints the weakest lessons.
-Usage: python3 scripts/eval/lesson_quality.py [--worst N] [--min SCORE]
---min exits 1 if any lesson scores below SCORE (off by default).
+
+Usage:
+  python3 scripts/eval/lesson_quality.py [--worst N] [--min SCORE]
+  python3 scripts/eval/lesson_quality.py --holdout [--min SCORE]
+
+--min exits 1 if any scored lesson is below SCORE (off by default).
+--holdout scores only the sealed set in scripts/eval/holdout_lessons.json
+(B38). Use that before changing lesson-builder prompts or rubrics; do not tune
+those prompts/rubrics against holdout failures in the same change.
 """
 import glob, json, os, re, sys
 
 ROOT = os.path.join(os.path.dirname(__file__), '..', '..')
+HOLDOUT = os.path.join(os.path.dirname(__file__), 'holdout_lessons.json')
 
 def words(s): return len(re.findall(r"[A-Za-z']+", s or ''))
 
@@ -41,20 +49,44 @@ def score(d):
     check(bool(d.get('visual')), 5, 'no visual')
     return pts, out
 
+def holdout_paths():
+    """Resolve sealed holdout stems to lesson file paths; fail if any stem is missing."""
+    meta = json.load(open(HOLDOUT, encoding='utf-8'))
+    stems = [row['stem'] for row in meta.get('lessons') or []]
+    if not stems:
+        sys.exit('holdout_lessons.json has no lessons')
+    paths, missing = [], []
+    for stem in stems:
+        f = os.path.join(ROOT, 'learn', 'lessons', stem + '.json')
+        if os.path.exists(f): paths.append(f)
+        else: missing.append(stem)
+    if missing:
+        sys.exit('holdout stems missing from learn/lessons/: ' + ', '.join(missing))
+    return paths, meta
+
 def main():
     a = sys.argv[1:]
     worst = int(a[a.index('--worst') + 1]) if '--worst' in a else 10
     mn = float(a[a.index('--min') + 1]) if '--min' in a else None
+    use_holdout = '--holdout' in a
+    if use_holdout:
+        files, meta = holdout_paths()
+        print(f"holdout set ({len(files)} lessons) — do not tune prompts/rubrics against this run")
+        print('policy: ' + (meta.get('policy') or 'see holdout_lessons.json'))
+    else:
+        files = sorted(glob.glob(os.path.join(ROOT, 'learn/lessons/*.json')))
     rows = []
-    for f in sorted(glob.glob(os.path.join(ROOT, 'learn/lessons/*.json'))):
+    for f in files:
         d = json.load(open(f, encoding='utf-8'))
         s, why = score(d)
         rows.append((s, os.path.basename(f), why))
     rows.sort()
     avg = sum(r[0] for r in rows) / len(rows)
-    print(f'{len(rows)} lessons · mean {avg:.1f}/100 · min {rows[0][0]} · 100s: {sum(r[0]==100 for r in rows)}')
-    for s, f, why in rows[:worst]:
-        print(f'  {s:3d}  {f}  — ' + '; '.join(why))
+    label = 'holdout' if use_holdout else 'lessons'
+    print(f'{len(rows)} {label} · mean {avg:.1f}/100 · min {rows[0][0]} · 100s: {sum(r[0]==100 for r in rows)}')
+    show = rows if use_holdout else rows[:worst]
+    for s, f, why in show:
+        print(f'  {s:3d}  {f}  — ' + ('; '.join(why) if why else 'ok'))
     if mn is not None and rows[0][0] < mn: sys.exit(1)
 
 if __name__ == '__main__': main()

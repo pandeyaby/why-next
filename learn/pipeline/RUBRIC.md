@@ -1,8 +1,9 @@
 # Flagship lesson rubric (the 9/10 bar)
 
-`scripts/lesson_pipeline.py run` commits a lesson only when **every** automatic gate passes **and** the review file scores
+`scripts/lesson_pipeline.py run` commits a lesson only when every automatic gate passes and the review file scores
 every criterion 9 or 10 with concrete evidence. Anything less is logged under `failed` in `queue.json` for a retry.
 Cheap or templated lessons fail by design: Abhinav rejected duplicate auto-generated lessons.
+Before changing prompts or this rubric, run the sealed holdout set: `npm run eval:holdout`.
 
 ## Automatic gates
 | Gate | What fails it |

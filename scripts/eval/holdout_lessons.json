@@ -1,0 +1,19 @@
+{
+ "about": "Private holdout evaluation set (B38). Score these lessons with the structure graders before changing lesson-builder prompts, FILLER lists, or rubric thresholds. Do not tune prompts or rubrics against failures on this set in the same change that introduces those failures. Keep the list small and stable; prefer swapping a stem only when a lesson is deleted or radically rewritten.",
+ "policy": "Run separately: python3 scripts/eval/lesson_quality.py --holdout   (or npm run eval:holdout). CI still uses the full corpus offline Guide eval; this set is for builder/rubric overfitting checks.",
+ "lessons": [
+  {"stem": "01-one-to-one-counting", "why": "young Maths foundation; also Guide concept case"},
+  {"stem": "06-what-the-equals-sign-means", "why": "early Maths symbol meaning"},
+  {"stem": "13-equivalent-fractions", "why": "mid primary Maths; Guide cross-check"},
+  {"stem": "61-material-properties", "why": "Science materials / visual sorter"},
+  {"stem": "91-objects-and-materials", "why": "young Science objects"},
+  {"stem": "100-changes-and-separation-words", "why": "Science vocabulary mid band"},
+  {"stem": "1000-keeping-things-warm-or-cold-by-wrapping-them", "why": "young Science fair-test idea"},
+  {"stem": "1001-getting-dressed-by-myself", "why": "young Personal & Social"},
+  {"stem": "1042-hearing-rhyme-in-songs", "why": "youngest English"},
+  {"stem": "1007-testing-an-idea-with-examples-and-non-examples", "why": "Learning to Learn mid band"},
+  {"stem": "1009-punctuating-clauses", "why": "upper primary English"},
+  {"stem": "109-atomic-number-and-mass-number", "why": "secondary Science flagship"},
+  {"stem": "112-the-unit-circle", "why": "16–18 Maths flagship"}
+ ]
+}

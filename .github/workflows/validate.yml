@@ -26,6 +26,8 @@ jobs:
         run: python3 ext/check_schema.py
       - name: Lessons validator (schema, content checks, viewer bundle)
         run: python3 learn/validate_lessons.py
+      - name: Graph and lesson invariants (plus retained counterexample fixtures)
+        run: python3 scripts/check_invariants.py
       - name: Demo test (162 answer combinations)
         run: node site/build/test_infer.cjs
       - name: Guide eval cases + lesson finder (offline, no API)
