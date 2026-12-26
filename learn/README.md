@@ -131,12 +131,24 @@ level, tone and settings. None is wired: an LLM brain needs a server-side proxy 
 ## Continuous lesson pipeline
 `scripts/lesson_pipeline.py` is the gate for new flagship lessons (bar: `learn/pipeline/RUBRIC.md`; queue: `learn/pipeline/queue.json`).
 ```
+python3 scripts/gather_and_check.py                # L1: queue/age-mix/vectors dump + validators + offline eval + invariants
 python3 scripts/lesson_pipeline.py next            # rank missing topics by how many later topics they unblock
 python3 scripts/lesson_pipeline.py brief           # what to write for the top topic
 python3 scripts/lesson_pipeline.py run learn/lessons/NNN-slug.json --push   # gates → commit to visual-draft, or log as failed
 python3 scripts/lesson_pipeline.py status
 ```
 It only commits on `visual-draft`, never skips hooks, and never writes content itself.
+
+### Holdout lesson quality (B38)
+Before changing lesson-builder prompts, FILLER lists, or rubric thresholds, score the sealed set:
+```
+npm run eval:holdout
+# or: python3 scripts/eval/lesson_quality.py --holdout
+```
+Stems live in `scripts/eval/holdout_lessons.json`. Do not tune prompts/rubrics against holdout failures in the same change.
+
+### Graph / lesson invariants
+`python3 scripts/check_invariants.py` checks prerequisite acyclicity, edge integrity, hard-edge age monotonicity, age-band schema, and lesson/goal/resource links. Retained counterexamples under `scripts/eval/fixtures/invariants/` must keep failing their named check (`--save-counterexample NAME` records a new one).
 
 ## Reel hosting
 Primary: public Supabase Storage bucket `why-next-reels` in the dedicated Supabase project `why-next` (ref etzqrmcwnxpbysnltdxt; new reels are uploaded by `ext/reels_publish.py` when `WN_REELS_SUPABASE_KEY` is set) (`REEL_HOST` in `ext/make_viewer.py`, flat `<file>.mp4/.jpg/.vtt`).

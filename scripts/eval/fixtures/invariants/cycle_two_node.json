@@ -1,0 +1,12 @@
+{
+ "about": "Two-node hard cycle. Retained counterexample: acyclicity must keep failing.",
+ "expect": "acyclic",
+ "topics": [
+  {"id": "mt_fix_a", "name": "A", "ageRangeStart": 5, "ageRangeEnd": 6},
+  {"id": "mt_fix_b", "name": "B", "ageRangeStart": 5, "ageRangeEnd": 6}
+ ],
+ "edges": [
+  {"prerequisiteId": "mt_fix_a", "topicId": "mt_fix_b", "strength": "hard"},
+  {"prerequisiteId": "mt_fix_b", "topicId": "mt_fix_a", "strength": "hard"}
+ ]
+}
