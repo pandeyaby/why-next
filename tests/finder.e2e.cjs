@@ -74,6 +74,11 @@ const SCREENS = [['desktop', { viewport: { width: 1280, height: 900 } }], ['iPho
     await test(`${vp}: scrolling away while the lab settles is not undone`, async () => {
       await p.evaluate(() => { const c = DATA.nodes.find(n => n.id !== sel && FINDER.hasLab(n.id)); select(c.id, true); UX.landOnLab(c.id) }); await p.waitForSelector('#lbox .vis');
       await p.evaluate(() => { dispatchEvent(new WheelEvent('wheel')); document.getElementById('main').scrollTop = 0; scrollTo(0, 0) }); await p.waitForTimeout(400); assert.ok(await topOf(p, '#dcard') > -5);
+      /* and a scroll straight after picking, before the phone's delayed "show the heading" step, also wins */
+      const moves = await p.evaluate(async () => { const c = DATA.nodes.filter(n => n.id !== sel && FINDER.hasLab(n.id))[5], own = window.scrollBy; let n = 0; select(c.id, true); UX.landOnLab(c.id);
+        await new Promise(r => setTimeout(r, 30)); dispatchEvent(new WheelEvent('wheel')); document.getElementById('main').scrollTop = 0; scrollTo(0, 0); window.scrollBy = (...a) => { n++; own.apply(window, a) };
+        await new Promise(r => setTimeout(r, 400)); window.scrollBy = own; return n });
+      assert.strictEqual(moves, 0, 'the page moved after the learner scrolled');
     });
     await test(`${vp}: "Find a lab" goes back to the start page with the finder in view`, async () => {
       if (vp !== 'desktop') await p.click('#sheetBtn'); await p.click('#homeBtn');

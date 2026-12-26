@@ -23442,19 +23442,22 @@ function onClick(e){const b=e.target.closest('button');if(!b||!b.closest('#uxTop
 
 // ---------- in a lesson: jump to the lab, and predict-then-reveal when there is no lab ----------
 let landing=0;   // while a link or card is landing on the lab, nothing else moves the page
-function revealHead(){const h=document.documentElement.classList;if(landing||h.contains('wn-home')||document.documentElement.classList.contains('wn-sheet'))return;
+const INPUT=['wheel','touchstart','pointerdown','keydown'];let touched=0;   // when the learner last scrolled, tapped or typed
+INPUT.forEach(t=>addEventListener(t,()=>{touched=performance.now()},{capture:true,passive:true}));
+/* since: when the topic was picked. A late reveal must not move a learner who has already started to look around. */
+function revealHead(since){const h=document.documentElement.classList;if(landing||touched>since||h.contains('wn-home')||document.documentElement.classList.contains('wn-sheet'))return;
  const lab=document.querySelector('#learn .ux-lab')||document.querySelector('#learn .lhead'),side=document.getElementById('side');
  if(!lab)return;const r=lab.getBoundingClientRect(),cut=side&&getComputedStyle(side).position==='fixed'?side.getBoundingClientRect().top:innerHeight;
  if(r.bottom>cut-8)scrollBy(0,Math.ceil(r.bottom-(cut-8)));else if(r.top<8)scrollBy(0,Math.ceil(r.top-8))}
 function labJump(root){const lb=document.getElementById('lbox'),hd=root.querySelector('.lhead');if(!lb||!hd||hd.querySelector('.ux-lab'))return;
  const b=document.createElement('button');b.type='button';b.className='lbtn sm ux-lab';b.textContent='Jump to the lab';
  b.onclick=()=>{lb.scrollIntoView({block:'start'});const f=lb.querySelector('button,input,select,[tabindex]');(f||lb).focus({preventScroll:true})};hd.appendChild(b);
- requestAnimationFrame(revealHead)}
+ requestAnimationFrame(()=>revealHead())}
 /* Open at the lab itself. Reels, badges and the lab's own drawing change the height above it for a moment, so hold
    the spot until things settle; any scroll, tap or key from the learner ends the hold at once. */
-function landOnLab(id){const run=++landing,ends=['wheel','touchstart','pointerdown','keydown'],end=Date.now()+4000;let still=0,put=false;
- const stop=()=>{if(landing===run)landing=0;ends.forEach(t=>removeEventListener(t,stop,true))};
- ends.forEach(t=>addEventListener(t,stop,{capture:true,passive:true}));
+function landOnLab(id){const run=landing=performance.now(),end=Date.now()+4000;let still=0,put=false;
+ const stop=()=>{if(landing===run)landing=0;INPUT.forEach(t=>removeEventListener(t,stop,true))};
+ INPUT.forEach(t=>addEventListener(t,stop,{capture:true,passive:true}));
  const hold=()=>{if(landing!==run)return;if(Date.now()>end)return stop();
   const les=LEARN.L[id],spot=les&&!les._lz&&(document.getElementById('lbox')||document.getElementById('learn'));
   if(spot&&spot.childElementCount){const y=spot.getBoundingClientRect().top;spot.scrollIntoView({block:'start'});
