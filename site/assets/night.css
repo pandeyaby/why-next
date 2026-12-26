@@ -1,0 +1,22 @@
+/* Night look for the home page: html[data-theme="2052"], the viewer's name for it, so one switch covers both.
+   Most of it is token values. The rest fixes places that use --ink as a background or have colours inside drawings. */
+html[data-theme="2052"]{color-scheme:dark;--cream:#12151C;--cream-2:#1F2530;--sand:#1F2530;--paper:#1A1F29;--ink:#F1F3F8;--ink-2:#D5DAE6;--muted:#B7BFCE;--line:#38415A;
+ --coral:#F2A58F;--coral-ink:#F2A58F;--coral-soft:#3A231D;--teal:#7FD6C3;--teal-soft:#16302B;--green:#8FD4A6;--green-2:#4E8A64;--green-soft:#17301F;
+ --blue:#A9C1FF;--blue-2:#6F88CF;--blue-soft:#1D2742;--sun-soft:#3A2F14;
+ --tomato:#E88468;--tomato-ink:#F2A58F;--moss:#A7D98A;--moss-ink:#A7D98A;--cobalt:#8FADF5;--ochre:#EBC068;--ochre-ink:#EBC068}
+/* filled controls turn light, so their text turns dark */
+html[data-theme="2052"] :is(.btn:not(.btn-ghost),.demo-num,.choice input:checked+span,.btn-soft:hover,.skip,.why-chip,.area[aria-checked="true"] .area-icon){color:#12151C}
+html[data-theme="2052"] .btn:not(.btn-ghost):hover{background:#fff;color:#12151C}
+html[data-theme="2052"] :is(.name-row input,.choice span){border-color:#5A6684}
+/* the ink band and footer stay dark, one step below the page */
+html[data-theme="2052"] :is(.band-ink,.stats div,.footer){background:#0C0E13}
+html[data-theme="2052"] .band-ink .eyebrow{color:#7FD6C3}
+html[data-theme="2052"] .note{border-color:#6B5520}html[data-theme="2052"] .credit-card{border-color:#2C5A50}
+html[data-theme="2052"] .mapstrip i:not([class]){background:#38415A}html[data-theme="2052"] .mlist.est li{background:rgba(255,255,255,.05)}
+/* line drawings: ink and dark accent strokes become light; filled shapes keep their colours */
+html[data-theme="2052"] main svg [stroke="#1B2130"]{stroke:#D5DAE6}
+html[data-theme="2052"] main svg [stroke="#0C7563"]{stroke:#7FD6C3}
+html[data-theme="2052"] main svg [stroke="#A63A13"]{stroke:#F2A58F}
+html[data-theme="2052"] main svg [stroke="#8A5A00"]{stroke:#EBC068}
+html[data-theme="2052"] main svg [stroke="#2C4CA8"]{stroke:#A9C1FF}
+html[data-theme="2052"] main .step-ic svg [fill="#fff"],html[data-theme="2052"] main .open-art [fill="#fff"]{fill:#1A1F29}

@@ -5,6 +5,7 @@
   /workspace/why-next-site.html (single self-contained file: CSS, JS and data inlined)
 Run: python3 site/build/build_site.py  [--noindex to add a robots noindex meta]"""
 import json, os, re, html, subprocess, sys
+import home_data  # age picker, first labs and subject columns
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(SITE)
 subprocess.run([sys.executable, os.path.join(SITE, 'build/build_data.py')], check=True)
@@ -67,7 +68,9 @@ tok.update({
   'credit': e(S['credit']),
   'reelCount': sum(len(v) for v in json.load(open(os.path.join(SITE, '..', 'learn/reels/manifest.json'))).values()),
 })
+tok.update(home_data.tokens(ROOT))
 tpl = open(os.path.join(SITE, 'src/index.html'), encoding='utf-8').read()
+tpl = tpl.replace('<!--HERO-->', open(os.path.join(SITE, 'src/partials/hero.html'), encoding='utf-8').read().rstrip())
 tpl = tpl.replace('id="kt-card" aria-live="polite">', f'id="kt-card" aria-live="polite" data-start="{k0}">')
 def fill(m):
     k = m.group(1) or m.group(2)
@@ -75,27 +78,27 @@ def fill(m):
     return str(tok[k])
 out = re.sub(r'\{\{\{(\w+)\}\}\}|\{\{(\w+)\}\}', fill, tpl)
 assert '{{' not in out.replace('{{name}}', ''), 'unfilled token'
-css = open(os.path.join(SITE, 'assets/styles.css'), encoding='utf-8').read() + '\n' + open(os.path.join(SITE, 'assets/polish.css'), encoding='utf-8').read()
-js_inf = open(os.path.join(SITE, 'assets/infer.js'), encoding='utf-8').read()
-js_soft = open(os.path.join(SITE, 'assets/soften.js'), encoding='utf-8').read()
+CSS = ('styles', 'polish', 'home', 'night')  # in cascade order
+JS = ('soften', 'infer', 'app', 'home')
+read_asset = lambda name: open(os.path.join(SITE, 'assets', name), encoding='utf-8').read()
+css = '\n'.join(read_asset(n + '.css') for n in CSS)
 import base64
 nunito_b64 = base64.b64encode(open(os.path.join(SITE, 'assets/fonts/nunito-latin-wght.woff2'), 'rb').read()).decode()
 font_b64 = base64.b64encode(open(os.path.join(SITE, 'assets/fonts/fraunces-latin-wght.woff2'), 'rb').read()).decode()
 ROBOTS = '<meta name="robots" content="noindex">' if '--noindex' in sys.argv else ''
-js_app = open(os.path.join(SITE, 'assets/app.js'), encoding='utf-8').read()
 def multi(base, viewer):
     attr = ' data-viewer="%s"' % viewer + (' data-base="%s"' % base if base else '')
     return (out.replace('<!--ROBOTS-->', ROBOTS).replace('<!--HTMLATTR-->', attr).replace('%%VIEWER%%', viewer)
-            .replace('<!--CSS-->', '<link rel="preload" href="%sassets/fonts/fraunces-latin-wght.woff2" as="font" type="font/woff2" crossorigin>\n<link rel="preload" href="%sassets/fonts/nunito-latin-wght.woff2" as="font" type="font/woff2" crossorigin>\n<link rel="stylesheet" href="%sassets/styles.css">\n<link rel="stylesheet" href="%sassets/polish.css">' % (base, base, base, base))
+            .replace('<!--CSS-->', '<link rel="preload" href="%sassets/fonts/fraunces-latin-wght.woff2" as="font" type="font/woff2" crossorigin>\n<link rel="preload" href="%sassets/fonts/nunito-latin-wght.woff2" as="font" type="font/woff2" crossorigin>' % (base, base) + ''.join('\n<link rel="stylesheet" href="%sassets/%s.css">' % (base, n) for n in CSS))
             .replace('<!--DATA-->', '')
-            .replace('<!--JS-->', ''.join('<script src="%sassets/%s.js" defer></script>\n' % (base, n) for n in ('soften', 'infer', 'app')).rstrip()))
+            .replace('<!--JS-->', ''.join('<script src="%sassets/%s.js" defer></script>\n' % (base, n) for n in JS).rstrip()))
 open(os.path.join(SITE, 'index.html'), 'w', encoding='utf-8').write(multi('', '../out/viewer.html'))
 # Repo root index.html: the GitHub Pages homepage (https://pandeyaby.github.io/why-next/), assets served from site/
 open(os.path.join(SITE, '..', 'index.html'), 'w', encoding='utf-8').write(multi('site/', 'out/viewer.html'))
 safe_json = demo_raw.replace('</', '<\\/')
 single = (out.replace('<!--ROBOTS-->', ROBOTS).replace('<!--HTMLATTR-->', '').replace('%%VIEWER%%', 'https://pandeyaby.github.io/why-next/out/viewer.html').replace('<!--CSS-->', '<style>\n' + css.replace('url("fonts/fraunces-latin-wght.woff2")', 'url(data:font/woff2;base64,' + font_b64 + ')').replace('url("fonts/nunito-latin-wght.woff2")', 'url(data:font/woff2;base64,' + nunito_b64 + ')') + '\n</style>')
              .replace('<!--DATA-->', '<script type="application/json" id="whynext-data">' + safe_json + '</script>')
-             .replace('<!--JS-->', '<script>\n' + js_soft + '\n</script>\n<script>\n' + js_inf + '\n</script>\n<script>\n' + js_app + '\n</script>'))
+             .replace('<!--JS-->', '\n'.join('<script>\n' + read_asset(n + '.js') + '\n</script>' for n in JS)))
 dest = os.environ.get('WHYNEXT_SINGLE_FILE', '/workspace/why-next-site.html')  # CI points this at a temp dir
 open(dest, 'w', encoding='utf-8').write(single)
 print('index.html', os.path.getsize(os.path.join(SITE, '..', 'index.html')), 'bytes; site/index.html', os.path.getsize(os.path.join(SITE, 'index.html')), 'bytes;', dest, os.path.getsize(dest), 'bytes')

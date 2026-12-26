@@ -4,15 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Why Next? A free learning map for ages 2–18</title>
-<meta name="description" content="Why Next? is a free, open learning map for ages 2–18. See what your child is ready to learn next, and why each step comes first.">
+<meta name="description" content="Free hands-on labs for ages 2–18. Pick an age, start a lab in one tap, and see why each step matters and what comes next.">
 <meta name="theme-color" content="#FFF8EE">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23C2461C'/%3E%3Cpath d='M14.5 15.2a5.6 5.6 0 0 1 11 1.3c0 3.6-5.3 4.2-5.3 7.6' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round'/%3E%3Ccircle cx='20.2' cy='29.6' r='2.2' fill='white'/%3E%3C/svg%3E">
-<script>document.documentElement.classList.add('js')</script>
+<script>(function(d){d.classList.add('js');try{if(localStorage.getItem('whynext.look')==='2052')d.setAttribute('data-theme','2052')}catch(e){}})(document.documentElement)</script>
 <link rel="preload" href="site/assets/fonts/fraunces-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="site/assets/fonts/nunito-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site/assets/styles.css">
 <link rel="stylesheet" href="site/assets/polish.css">
+<link rel="stylesheet" href="site/assets/home.css">
+<link rel="stylesheet" href="site/assets/night.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -27,12 +29,14 @@
     <a class="brand" href="#top"><span>Why next<i class="brand-q">?</i></span></a>
     <nav aria-label="Main">
       <ul class="nav-links">
+        <li><a href="#start">Ages</a></li>
         <li><a href="#subj-maths">Maths</a></li>
         <li><a href="#subj-science">Science</a></li>
         <li><a href="#subj-english">English</a></li>
         <li><a href="#kitchen">For parents</a></li>
       </ul>
     </nav>
+    <button class="look-btn" type="button" hidden>Night mode</button>
     <a class="btn btn-sm btn-ghost nav-cta" href="out/viewer.html">Open the map</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" hidden>
       <svg class="i-open" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -43,6 +47,7 @@
   <div class="menu-panel" id="menu" hidden>
     <nav aria-label="Mobile">
       <ul>
+        <li><a href="#start">Ages</a></li>
         <li><a href="#subj-maths">Maths</a></li>
         <li><a href="#subj-science">Science</a></li>
         <li><a href="#subj-english">English</a></li>
@@ -50,35 +55,56 @@
       </ul>
       <a class="btn" href="out/viewer.html">Explore the map <svg width="16" height="16" class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </nav>
+    <button class="look-btn" type="button" hidden>Night mode</button>
   </div>
 </header>
 
 <main id="main">
-<!-- HERO -->
-<section class="hero2" aria-labelledby="hero-h">
-  <div class="wrap hero2-grid">
-    <div>
-      <h1 id="hero-h">One small step,<br>then the next one.</h1>
-      <p class="hero2-lede">1,313 short lessons for ages 2 to 18 that build on each other. Your child learns the idea; you get a note on how to help at home.</p>
-      <div class="hero2-cta"><a class="btn" href="out/viewer.html">Pick up where you left off</a><a class="btn btn-ghost" href="out/viewer.html">See all the lessons</a></div>
-      <nav class="ages" aria-label="Start at an age">
-        <a href="out/viewer.html#t=mt_WcfaSfVT33">2–4</a><a href="out/viewer.html#t=mt_N8CpN1EJrP">5–7</a><a href="out/viewer.html#t=mt_Kr3IyA6m-O">8–11</a><a href="out/viewer.html#t=mt_hCVPYlF-7Y">11–14</a><a href="out/viewer.html#t=mt_1VmTUxBrNd">14–18</a>
-      </nav>
+<section class="home" id="start" aria-labelledby="hero-h">
+  <div class="wrap home-grid">
+    <div class="home-copy">
+      <h1 id="hero-h">Learn how to think, one small step at a time.</h1>
+      <p class="home-lede">1,235 hands-on labs for ages 2 to 18. See how things work, check whether a claim is true, and make up your own mind. You’ll need all three in a world full of AI answers.</p>
+      <p class="home-free">Free, with no sign-up.</p>
+      <p class="home-resume" id="resume" hidden><a class="btn" href="out/viewer.html">Continue your last lesson</a></p>
+      <div class="age-pick">
+        <p class="age-q" id="age-q">Who’s learning? Pick an age.</p>
+        <div class="age-bs" id="age-bs"><a class="age-b" id="tab-2-4" href="#ages-2-4"><span class="vh">Ages </span>2–4</a><a class="age-b" id="tab-5-7" href="#ages-5-7"><span class="vh">Ages </span>5–7</a><a class="age-b" id="tab-7-11" href="#ages-7-11"><span class="vh">Ages </span>7–11</a><a class="age-b" id="tab-11-14" href="#ages-11-14"><span class="vh">Ages </span>11–14</a><a class="age-b" id="tab-14-16" href="#ages-14-16"><span class="vh">Ages </span>14–16</a><a class="age-b" id="tab-16-18" href="#ages-16-18"><span class="vh">Ages </span>16–18</a></div>
+        <p class="age-all"><a href="out/viewer.html">Not sure? See everything</a></p>
+      </div>
     </div>
-    <a class="today" href="out/viewer.html#t=mt_WcfaSfVT33" aria-label="Try a lesson: One-to-one counting, maths for ages 2 to 4">
-      <span class="k">Maths · Ages 2–4</span>
-      <span class="today-h">One-to-one counting</span>
-      <span class="today-p">Let’s count the dots. Touch each one once.</span>
-      <span class="dots" aria-hidden="true"><b class="f">1</b><b class="f">2</b><b></b><b></b><b></b></span>
-      <span class="prog" aria-hidden="true"><i></i></span>
-      <span class="note"><b>For you:</b> count stairs or socks together, and make a mistake now and then so they can catch you.</span>
-    </a>
+    <div class="play" id="play" aria-labelledby="play-h">
+      <h2 class="play-k" id="play-h">Have a go right now</h2>
+      <div class="play-m" id="play-count">
+        <p class="play-h">How many dots?</p>
+        <p class="play-p">Touch each one once and count out loud.</p>
+        <div class="dots" id="dots"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+        <p class="play-fb" id="dots-fb" role="status"></p>
+        <p class="play-next"><a href="out/viewer.html#t=mt_WcfaSfVT33&amp;go=lab">Go on to the lab: One-to-one counting</a></p>
+      </div>
+      <div class="play-m" id="play-claim">
+        <p class="play-h">Would you believe it?</p>
+        <p class="play-p">A chatbot says:</p>
+        <blockquote>“0.25 is bigger than 0.5, because 25 is bigger than 5.”</blockquote>
+        <div class="claim-bs" id="claim-bs"></div>
+        <p class="play-fb" id="claim-fb" role="status"></p>
+        <p class="play-next"><a href="out/viewer.html#t=mt_pyMD_SIiYO&amp;go=lab">Go on to the lab: Always, sometimes or never? Testing a maths claim</a></p>
+      </div>
+    </div>
+    <div class="age-panels" id="age-panels">
+<section class="picks" id="ages-2-4" aria-labelledby="ah-2-4"><div class="picks-top"><h2 id="ah-2-4">Ages 2–4: three good first labs</h2><p>Sit together. You read, they tap.</p></div><ul><li><a class="pick" data-strand="how" href="out/viewer.html#t=mt_Vw2uPbCosk&amp;go=lab"><span class="pick-k">See how it works</span><span class="pick-h">Plants need water and light</span><span class="pick-do">Look after a droopy plant and find out what it needs.</span><span class="pick-why"><b>Why it matters:</b> They see that one thing causes another. Next comes “Growing from a seed”.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 3–4</span></span></a></li><li><a class="pick" data-strand="true" href="out/viewer.html#t=mt_Auhb0IEFGd&amp;go=lab"><span class="pick-k">Check if it’s true</span><span class="pick-h">Guessing how many, then counting</span><span class="pick-do">Guess how many are in the jar, then count to check.</span><span class="pick-why"><b>Why it matters:</b> A guess is fine, and checking it is better. Next comes “One-to-one counting”.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 3–4</span></span></a></li><li><a class="pick" data-strand="own" href="out/viewer.html#t=mt_jm8Dviv3Bh&amp;go=lab"><span class="pick-k">Make it yours</span><span class="pick-h">Having my own ideas</span><span class="pick-do">Copy a tower, then build one nobody has seen before.</span><span class="pick-why"><b>Why it matters:</b> Their own idea counts, even when it wobbles. Next comes “Think, pair, share”.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 3–4</span></span></a></li></ul><p class="picks-all"><a href="out/viewer.html#age=2-4">See all 201 labs for ages 2–4</a></p></section>
+<section class="picks" id="ages-5-7" aria-labelledby="ah-5-7"><div class="picks-top"><h2 id="ah-5-7">Ages 5–7: three good first labs</h2><p>Do the first one side by side, then let them show you the next.</p></div><ul><li><a class="pick" data-strand="how" href="out/viewer.html#t=mt_1JFUNQDwAJ&amp;go=lab"><span class="pick-k">See how it works</span><span class="pick-h">Solid, liquid and gas words</span><span class="pick-do">Heat the ice, tilt the jar, lift the lid. Watch what moves.</span><span class="pick-why"><b>Why it matters:</b> It explains puddles, steam and frozen windows. Next comes “Heating and cooling changes”.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 5–7</span></span></a></li><li><a class="pick" data-strand="true" href="out/viewer.html#t=mt_obF-6VYRya&amp;go=lab"><span class="pick-k">Check if it’s true</span><span class="pick-h">Changing your mind with evidence</span><span class="pick-do">Test “big things sink” in a tank, then decide what to believe.</span><span class="pick-why"><b>Why it matters:</b> Changing your mind because of evidence is a strength. Next comes “Could there be another explanation?”.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 6–8</span></span></a></li><li><a class="pick" data-strand="own" href="out/viewer.html#t=mt_hi8cVycbwn&amp;go=lab"><span class="pick-k">Make it yours</span><span class="pick-h">Sketching a design: shape for the job</span><span class="pick-do">Try out roofs, wheels and cups, then pick the sketch that works.</span><span class="pick-why"><b>Why it matters:</b> A drawing lets you test an idea before you build it. Next comes “Comparing Design Solutions”.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 5–8</span></span></a></li></ul><p class="picks-all"><a href="out/viewer.html#age=5-7">See all 265 labs for ages 5–7</a></p></section>
+<section class="picks" id="ages-7-11" aria-labelledby="ah-7-11"><div class="picks-top"><h2 id="ah-7-11">Ages 7–11: three good first labs</h2><p>They can do these alone. Ask them to teach you one afterwards.</p></div><ul><li><a class="pick" data-strand="how" href="out/viewer.html#t=mt_wQ89AEXhz3&amp;go=lab"><span class="pick-k">See how it works</span><span class="pick-h">Times tables for 3, 4 and 8</span><span class="pick-do">Double the 2s to get the 4s, and climb up to 8 × 7.</span><span class="pick-why"><b>Why it matters:</b> If you forget a fact, you can work it out again. Next comes “Written Multiplication &amp; Division”.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 7–8</span></span></a></li><li><a class="pick" data-strand="true" href="out/viewer.html#t=mt_X0Tr8IYaEd&amp;go=lab"><span class="pick-k">Check if it’s true</span><span class="pick-h">Correlation vs Causation</span><span class="pick-do">Ice cream and sunburn rise together. Find out what’s really going on.</span><span class="pick-why"><b>Why it matters:</b> Plenty of claims in the news fall for this trap. Next comes “Science Can Be Revised”.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 8–10</span></span></a></li><li><a class="pick" data-strand="own" href="out/viewer.html#t=mt_RhntJz7p_6&amp;go=lab"><span class="pick-k">Make it yours</span><span class="pick-h">Stop, Think, Then Choose</span><span class="pick-do">Stop at your first idea, find three more, then choose one and say why.</span><span class="pick-why"><b>Why it matters:</b> The first idea is rarely the only one. Next comes “Difficult Ethical Choices”.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 7–9</span></span></a></li></ul><p class="picks-all"><a href="out/viewer.html#age=7-11">See all 436 labs for ages 7–11</a></p></section>
+<section class="picks" id="ages-11-14" aria-labelledby="ah-11-14"><div class="picks-top"><h2 id="ah-11-14">Ages 11–14: three good first labs</h2><p>Made for working through on your own. Start with the one you’d argue about.</p></div><ul><li><a class="pick" data-strand="how" href="out/viewer.html#t=mt_Jvg_r4yWaY&amp;go=lab"><span class="pick-k">See how it works</span><span class="pick-h">Energy stores and transfers</span><span class="pick-do">Let the skater go and watch the energy move, while the total stays put.</span><span class="pick-why"><b>Why it matters:</b> One idea that explains engines, food and falling. Next comes “Kinetic Energy, Mass and Speed”.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 11–12</span></span></a></li><li><a class="pick" data-strand="true" href="out/viewer.html#t=mt_JiZ3H90Xg8&amp;go=lab"><span class="pick-k">Check if it’s true</span><span class="pick-h">Risk, Uncertainty, and Cognitive Bias</span><span class="pick-do">Watch the news inflate a fear, then work out the real risk.</span><span class="pick-why"><b>Why it matters:</b> Your brain takes shortcuts. You can learn to catch them. Next comes “Online Identity and Misinformation”.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 11–12</span></span></a></li><li><a class="pick" data-strand="own" href="out/viewer.html#t=mt_NCrbQe0LdB&amp;go=lab"><span class="pick-k">Make it yours</span><span class="pick-h">Honest Conversations and Conflict Repair</span><span class="pick-do">Turn “you always do that” into something a friend can hear.</span><span class="pick-why"><b>Why it matters:</b> No app can repair a friendship for you. Next comes “Leadership Styles and Influence”.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 12–13</span></span></a></li></ul><p class="picks-all"><a href="out/viewer.html#age=11-14">See all 120 labs for ages 11–14</a></p></section>
+<section class="picks" id="ages-14-16" aria-labelledby="ah-14-16"><div class="picks-top"><h2 id="ah-14-16">Ages 14–16: three good first labs</h2><p>For you, not your teacher. Pick one and try to break it.</p></div><ul><li><a class="pick" data-strand="how" href="out/viewer.html#t=mt_dx_t8RtPt5&amp;go=lab"><span class="pick-k">See how it works</span><span class="pick-h">Covalent bonding</span><span class="pick-do">Tap two atoms to share electrons and build real molecules.</span><span class="pick-why"><b>Why it matters:</b> Most of what you touch is held together this way. Next comes “Alkenes”.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 14–16</span></span></a></li><li><a class="pick" data-strand="true" href="out/viewer.html#t=mt_oVa6O3-Vck&amp;go=lab"><span class="pick-k">Check if it’s true</span><span class="pick-h">Knowing what you don&#x27;t know</span><span class="pick-do">Chart how sure you are against how often you’re right.</span><span class="pick-why"><b>Why it matters:</b> Sounding certain and being right are different things. Next comes “Using help wisely, including AI tools”.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 14–16</span></span></a></li><li><a class="pick" data-strand="own" href="out/viewer.html#t=mt_JbsNfWnYQT&amp;go=lab"><span class="pick-k">Make it yours</span><span class="pick-h">Disagreeing respectfully</span><span class="pick-do">Make the other side’s case so well that they’d agree with it.</span><span class="pick-why"><b>Why it matters:</b> You can’t answer a view you haven’t understood. Next comes “Teamwork and conflict in groups”.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 14–16</span></span></a></li></ul><p class="picks-all"><a href="out/viewer.html#age=14-16">See all 103 labs for ages 14–16</a></p></section>
+<section class="picks" id="ages-16-18" aria-labelledby="ah-16-18"><div class="picks-top"><h2 id="ah-16-18">Ages 16–18: three good first labs</h2><p>Short enough for a free period, and useful well after the exams.</p></div><ul><li><a class="pick" data-strand="how" href="out/viewer.html#t=mt_Y5xC--f9Eh&amp;go=lab"><span class="pick-k">See how it works</span><span class="pick-h">From average to instantaneous rate</span><span class="pick-do">Drop a phone, shrink the time gap and catch its speed at one instant.</span><span class="pick-why"><b>Why it matters:</b> This is where calculus starts. Next comes “The derivative from first principles”.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 16–18</span></span></a></li><li><a class="pick" data-strand="true" href="out/viewer.html#t=mt_8uFvTbk7EA&amp;go=lab"><span class="pick-k">Check if it’s true</span><span class="pick-h">Using help wisely, including AI tools</span><span class="pick-do">Catch a confident AI’s algebra slip, then choose a check that works.</span><span class="pick-why"><b>Why it matters:</b> You’ll be handed fluent wrong answers all your life.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 16–17</span></span></a></li><li><a class="pick" data-strand="own" href="out/viewer.html#t=mt_3sQ7ndzhV0&amp;go=lab"><span class="pick-k">Make it yours</span><span class="pick-h">Credit, debt and interest</span><span class="pick-do">Watch interest grow, then escape the minimum-payment trap.</span><span class="pick-why"><b>Why it matters:</b> It’s your money, so it should be your decision.</span><span class="pick-f"><span class="pick-go">Start this lab <span aria-hidden="true">→</span></span><span class="pick-a">ages 16–18</span></span></a></li></ul><p class="picks-all"><a href="out/viewer.html#age=16-18">See all 110 labs for ages 16–18</a></p></section>
+    </div>
   </div>
   <div class="wrap subj">
-    <section id="subj-maths" aria-labelledby="sm-h"><h2 id="sm-h"><span class="sdot s-maths" aria-hidden="true"></span>Maths</h2><p>From counting to the unit circle.</p><ul><li><a href="out/viewer.html#t=mt_Kr3IyA6m-O">Fractions on a number line</a><em>8–11</em></li><li><a href="out/viewer.html#t=mt_hCVPYlF-7Y">Square and cube numbers</a><em>11–14</em></li><li><a href="out/viewer.html#t=mt_1VmTUxBrNd">Pythagoras’ theorem</a><em>14–18</em></li></ul></section>
-    <section id="subj-science" aria-labelledby="ss-h"><h2 id="ss-h"><span class="sdot s-science" aria-hidden="true"></span>Science</h2><p>Look closely, then ask why.</p><ul><li><a href="out/viewer.html#t=mt_Vw2uPbCosk">Plants need water and light</a><em>5–7</em></li><li><a href="out/viewer.html#t=mt_UKmtuAsSLN">Reversible changes</a><em>8–11</em></li><li><a href="out/viewer.html#t=mt_dx_t8RtPt5">Covalent bonding</a><em>14–18</em></li></ul></section>
-    <section id="subj-english" aria-labelledby="se-h"><h2 id="se-h"><span class="sdot s-english" aria-hidden="true"></span>English</h2><p>Saying it, then writing it.</p><ul><li><a href="out/viewer.html#t=mt_yBJyCfhtem">Basic nouns and verbs</a><em>5–7</em></li><li><a href="out/viewer.html#t=mt_N8CpN1EJrP">Building sentences</a><em>5–7</em></li><li><a href="out/viewer.html#t=mt_0QJoKWABdC">Fronted adverbials and commas</a><em>8–11</em></li></ul></section>
-    <section aria-labelledby="sn-h"><h2 id="sn-h"><span class="sdot s-next" aria-hidden="true"></span>Next up</h2><p>A few good next steps.</p><ul><li><a href="out/viewer.html#t=mt_cFltwUQi-d">Fractions of amounts</a><em>8–11</em></li><li><a href="out/viewer.html#t=mt_-c4Ca_nBzX">Probability as a fraction</a><em>11–14</em></li><li><a href="out/viewer.html#t=mt_Jvg_r4yWaY">Energy stores and transfers</a><em>14–18</em></li></ul></section>
+<section id="subj-maths" aria-labelledby="sh-maths"><h2 id="sh-maths"><span class="sdot s-maths" aria-hidden="true"></span>Maths</h2><p>From counting to the unit circle.</p><ul><li><a href="out/viewer.html#t=mt_Kr3IyA6m-O">Fractions on a number line</a><em>7–8</em></li><li><a href="out/viewer.html#t=mt_hCVPYlF-7Y">Square and cube numbers</a><em>11–14</em></li><li><a href="out/viewer.html#t=mt_1VmTUxBrNd">Pythagoras&#x27; theorem</a><em>13–14</em></li></ul><p class="subj-all"><a href="out/viewer.html#subject=maths">All 364 maths labs</a></p></section>
+<section id="subj-science" aria-labelledby="sh-science"><h2 id="sh-science"><span class="sdot s-science" aria-hidden="true"></span>Science</h2><p>Look closely, then ask why.</p><ul><li><a href="out/viewer.html#t=mt_Vw2uPbCosk">Plants need water and light</a><em>3–4</em></li><li><a href="out/viewer.html#t=mt_UKmtuAsSLN">Reversible changes</a><em>9–10</em></li><li><a href="out/viewer.html#t=mt_dx_t8RtPt5">Covalent bonding</a><em>14–16</em></li></ul><p class="subj-all"><a href="out/viewer.html#subject=science">All 387 science labs</a></p></section>
+<section id="subj-english" aria-labelledby="sh-english"><h2 id="sh-english"><span class="sdot s-english" aria-hidden="true"></span>English</h2><p>Say it, then write it.</p><ul><li><a href="out/viewer.html#t=mt_N8CpN1EJrP">Building sentences</a><em>4–6</em></li><li><a href="out/viewer.html#t=mt_0QJoKWABdC">Fronted Adverbials and Commas</a><em>8–9</em></li><li><a href="out/viewer.html#t=mt_Pns7r9fFS6">Rhetoric in non-fiction: ethos, pathos, logos</a><em>14–16</em></li></ul><p class="subj-all"><a href="out/viewer.html#subject=english">All 254 English labs</a></p></section>
+<section id="subj-people" aria-labelledby="sh-people"><h2 id="sh-people"><span class="sdot s-people" aria-hidden="true"></span>People</h2><p>Feelings, friends and choices.</p><ul><li><a href="out/viewer.html#t=mt_RhntJz7p_6">Stop, Think, Then Choose</a><em>7–9</em></li><li><a href="out/viewer.html#t=mt_NCrbQe0LdB">Honest Conversations and Conflict Repair</a><em>12–13</em></li><li><a href="out/viewer.html#t=mt_JbsNfWnYQT">Disagreeing respectfully</a><em>14–16</em></li></ul><p class="subj-all"><a href="out/viewer.html#subject=people">All 140 labs about people</a></p></section>
   </div>
 </section>
 
@@ -305,5 +331,6 @@
 <script src="site/assets/soften.js" defer></script>
 <script src="site/assets/infer.js" defer></script>
 <script src="site/assets/app.js" defer></script>
+<script src="site/assets/home.js" defer></script>
 </body>
 </html>
