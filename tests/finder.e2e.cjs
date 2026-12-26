@@ -83,6 +83,7 @@ const SCREENS = [['desktop', { viewport: { width: 1280, height: 900 } }], ['iPho
     await test(`${vp}: "Find a lab" goes back to the start page with the finder in view`, async () => {
       if (vp !== 'desktop') await p.click('#sheetBtn'); await p.click('#homeBtn');
       await p.waitForFunction(() => { const y = document.getElementById('finder').getBoundingClientRect().top; return y > -30 && y < 200 }); assert.strictEqual(await p.evaluate(() => location.hash), '');
+      if (vp !== 'desktop') assert.deepStrictEqual([await p.textContent('#sheetBtn'), await p.getAttribute('#sheetBtn', 'aria-expanded')], ['All topics', 'false']);
     });
     await test(`${vp}: the age filter narrows the topic list and its empty state clears it`, async () => {
       if (vp !== 'desktop') await p.click('#sheetBtn'); const g = await p.evaluate(() => FINDER.AGES[0]); await p.selectOption('#ageSel', g.id);
