@@ -32,7 +32,7 @@ Status: draft (`whynext-0.6`). Topics, age bands and links were written and self
 - **Weekly tidy-up:** see [`JANITOR.md`](JANITOR.md). It only ever opens a PR and never merges.
 
 ## Open the viewer
-Download or clone the repo and open `out/viewer.html` (or the single file `out/viewer-offline.html`) in any modern browser. Choose a topic on the left to see its prerequisite chain with the reason for each link, the cluster summary for its subject and age, and the topics it unlocks.
+Download or clone the repo and open `out/viewer.html` (or the single file `out/viewer-offline.html`) in any modern browser. The start page asks for an age and a subject and offers labs that open in one tap; each says what it leads to. Or choose a topic on the left to see its prerequisite chain with the reason for each link, the cluster summary for its subject and age, and the topics it unlocks.
 
 ## Validate
 Requires Node 18+ (no dependencies).

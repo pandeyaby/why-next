@@ -1,0 +1,78 @@
+/* First screen of the home page: what it is, pick an age, three first labs, and a quick go. Loaded after polish.css. */
+.home{padding:clamp(28px,4vw,56px) 0 0}
+.home-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);grid-template-areas:"copy play" "panels panels";gap:36px 56px;align-items:start;padding-bottom:56px}
+.home-copy{grid-area:copy}.play{grid-area:play}.age-panels{grid-area:panels}
+.home h1{font-size:clamp(36px,4.6vw,56px);line-height:1.08;margin:0;text-wrap:balance}
+.home-lede{font-size:19px;line-height:1.55;color:var(--muted);margin:18px 0 6px;max-width:56ch}
+.home-free{margin:0;font-weight:700}
+.home-resume{margin:18px 0 0}.home-resume[hidden]{display:none}
+
+/* age picker: big enough for a small finger, two rows of three on a phone */
+.age-pick{margin-top:26px}
+.age-q{font:560 22px/1.2 var(--serif);margin:0 0 12px}
+.age-bs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.age-b{display:grid;place-items:center;min-height:64px;padding:8px 4px;border:2px solid var(--ink);border-radius:8px;background:var(--paper);color:var(--ink);font:600 21px/1 var(--serif);text-decoration:none;white-space:nowrap;transition:background-color .15s ease,color .15s ease}
+.age-b:active{transform:scale(.98)}
+.age-b[aria-selected=true]{background:var(--ink);color:var(--paper)}
+.age-all{margin:8px 0 0}.age-all a,.picks-all a,.subj-all a,.play-next a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+
+/* three first labs for the chosen age */
+.picks+.picks{margin-top:40px}.picks[hidden]{display:none}
+.picks-top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 24px;margin-bottom:16px}
+.picks h2{font-size:clamp(24px,2.6vw,30px);margin:0}.picks-top p{margin:0;color:var(--muted)}
+.picks ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.picks li{display:flex}
+.pick{--c:var(--cobalt);display:flex;flex-direction:column;gap:8px;width:100%;padding:20px 22px;background:var(--paper);border:1.5px solid var(--line);border-top:6px solid var(--c);border-radius:16px;color:var(--ink);text-decoration:none;transition:border-color .15s ease}
+.pick[data-strand=true]{--c:var(--tomato)}.pick[data-strand=own]{--c:var(--moss)}
+.pick:active{transform:scale(.99)}
+.pick-k{font-size:14px;font-weight:800;color:var(--muted)}
+.pick-h{font:560 23px/1.18 var(--serif);overflow-wrap:anywhere}
+.pick-do{line-height:1.45}
+.pick-why{font-size:15px;line-height:1.45;color:var(--muted)}.pick-why b{color:var(--ink)}
+.pick-f{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:8px}
+.pick-go{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:8px;background:var(--ink);color:var(--paper);font-weight:700}
+.pick-a{font-size:14px;color:var(--muted);white-space:nowrap}
+.picks-all{margin:12px 0 0}
+
+/* have a go */
+.play{padding:24px 26px;background:var(--paper);border:1.5px solid var(--line);border-radius:16px}
+.play-k{font-size:26px;margin:0 0 12px}
+.play-sw{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;margin-bottom:18px;background:var(--cream-2);border-radius:8px}
+.play-sw button{min-height:44px;padding:6px 8px;border:0;border-radius:6px;background:transparent;color:var(--ink);font:700 15px/1.2 var(--sans);cursor:pointer}
+.play-sw button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.play-m[hidden]{display:none}.play-m+.play-m{margin-top:20px}
+.play-h{font:560 22px/1.2 var(--serif);margin:0 0 4px}.play-p{margin:0;color:var(--muted)}
+.dots{display:grid;grid-template-columns:repeat(5,minmax(0,64px));gap:12px;margin:18px 0 12px}
+.dots>*{width:100%;aspect-ratio:1;min-height:0;padding:0;display:grid;place-items:center;border:2.5px solid var(--tomato);border-radius:50%;background:transparent;color:var(--tomato-ink);font:600 24px/1 var(--serif)}
+.dots button{cursor:pointer}.dots button:active{transform:scale(.94)}
+.dots .f{background:var(--tomato-ink);border-color:var(--tomato-ink);color:var(--paper)}
+.play blockquote{margin:10px 0 14px;padding:14px 16px;border-radius:16px 16px 16px 2px;background:var(--cream-2);font:500 20px/1.35 var(--serif)}
+.claim-bs{display:grid;gap:8px}
+.claim-bs button{min-height:52px;padding:10px 16px;border:2px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:700 17px/1.3 var(--sans);text-align:left;cursor:pointer}
+.claim-bs button[aria-pressed=true]{border-color:var(--ink)}
+.play-fb{min-height:1.5em;margin:12px 0 0;font-weight:700;line-height:1.45}.play-fb.good{color:var(--moss-ink)}.play-fb.try{color:var(--tomato-ink)}
+.play-next{margin:6px 0 0}
+
+/* day / night switch in the header */
+.look-btn{min-height:44px;padding:8px 14px;border:1.5px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);font:700 15px/1 var(--sans);cursor:pointer;white-space:nowrap}
+.look-btn[hidden]{display:none}
+.menu-panel .look-btn{width:100%;margin-top:12px}
+.nav .btn-sm{min-height:44px}.menu-btn svg{flex:none}
+.subj-all{padding-top:6px}.subj ul{margin-bottom:0}
+
+@media (hover:hover) and (pointer:fine){
+  .age-b:hover{background:var(--cream-2);color:var(--ink)}.age-b[aria-selected=true]:hover{background:var(--ink);color:var(--paper)}
+  .pick:hover{border-color:var(--c);color:var(--ink)}.claim-bs button:hover,.look-btn:hover{border-color:var(--ink)}
+}
+@media (max-width:900px){
+  .home-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "panels" "play";gap:32px}
+  .picks ul{grid-template-columns:minmax(0,1fr)}
+  .age-panels{scroll-margin-top:84px}
+}
+@media (max-width:560px){
+  .home h1{font-size:34px}.home-lede{font-size:17px;margin-top:12px}
+  .age-pick{margin-top:18px}.age-bs{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .pick{padding:16px 18px}.play{padding:20px 18px}.dots{gap:8px}
+  .home-grid{gap:20px}.nav-in>.look-btn{display:none}   /* it sits in the menu here */
+}
+@media (prefers-reduced-motion:reduce){.age-b,.pick{transition:none}.age-b:active,.pick:active,.dots button:active{transform:none}}

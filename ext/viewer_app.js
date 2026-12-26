@@ -7,16 +7,17 @@ let sel=null;
 const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ');
 const hayOf=new Map();const hay=n=>{let h=hayOf.get(n.id);if(h==null||(n.desc&&!h.d)){h={t:' '+norm(n.n+' '+(n.desc||'')+' '+n.s+' '+n.d)+' ',d:!!n.desc};hayOf.set(n.id,h)}return h.t};
 const matches=(n,ws)=>{const h=hay(n);return ws.every(w=>h.includes(w)||(w.length>3&&w.endsWith('s')&&h.includes(w.slice(0,-1))))};
-function renderList(){const qRaw=document.getElementById('q').value.trim(),ws=norm(qRaw).split(' ').filter(Boolean),q=ws.length>0,old=document.getElementById('showOld').checked,only=document.getElementById('onlyLes').checked;LEARN.refreshNext();
- let h='',dom='',cnt=0;for(const n of DATA.nodes){if(only&&!LEARN.has(n.id))continue;if(!q&&!n.new&&!old&&!LEARN.has(n.id)&&!LEARN.isNext(n.id))continue;if(q&&!matches(n,ws))continue;cnt++;
+function renderList(){const qRaw=document.getElementById('q').value.trim(),ws=norm(qRaw).split(' ').filter(Boolean),q=ws.length>0,old=document.getElementById('showOld').checked,only=document.getElementById('onlyLes').checked,ageSel=document.getElementById('ageSel'),group=FINDER.AGES.find(g=>g.id===ageSel.value);LEARN.refreshNext();
+ let h='',dom='',cnt=0;for(const n of DATA.nodes){if(only&&!LEARN.has(n.id))continue;if(!q&&!n.new&&!old&&!LEARN.has(n.id)&&!LEARN.isNext(n.id))continue;if(q&&!matches(n,ws))continue;if(!FINDER.inGroup(n,group))continue;cnt++;
  const d=n.s+' / '+n.d;if(d!==dom){h+=`${dom?'</div>':''}<div class="grp"><div class="dom">${esc(d)}</div>`;dom=d}
  h+=`<div class="item${sel===n.id?' sel':''}" role="button" tabindex="0" data-id="${n.id}"${sel===n.id?' aria-current="true"':''}><span class="nm ${n.new?'new':'old'}">${esc(n.n)}</span><span class="lbs"><span class="age">${n.a[0]}–${n.a[1]}</span>${LEARN.badge(n.id)}</span></div>`}
- document.getElementById('list').innerHTML=h?h+'</div>':`<div class="empty" style="padding:12px"><p><b>No topics match “${esc(qRaw)}”.</b></p><p class="muted">Try one shorter word${only?', or include topics without lessons':''}.</p><button type="button" class="lbtn sm" data-clear="1">Clear search</button>${only?'<button type="button" class="lbtn sm" data-alltopics="1">Show all topics</button>':''}</div>`;
+ document.getElementById('list').innerHTML=h?h+'</div>':`<div class="empty" style="padding:12px"><p><b>No topics match${q?` “${esc(qRaw)}”`:''}${group?` for ages ${group.label}`:''}.</b></p><p class="muted">Try ${q?'one shorter word':'another age'}${only?', or include topics without lessons':''}.</p>${q?'<button type="button" class="lbtn sm" data-clear="1">Clear search</button>':''}${group?'<button type="button" class="lbtn sm" data-allages="1">Show all ages</button>':''}${only?'<button type="button" class="lbtn sm" data-alltopics="1">Show all topics</button>':''}</div>`;
  const qc=document.getElementById('qcount');if(qc)qc.textContent=q?(cnt?`${cnt} topic${cnt>1?'s':''} found`:'No topics found'):''}
 document.getElementById('list').onclick=e=>{const it=e.target.closest('.item');if(it){select(it.dataset.id,true);return}
- const qi=document.getElementById('q');if(e.target.closest('[data-clear]')){qi.value='';renderList();qi.focus()}else if(e.target.closest('[data-alltopics]')){document.getElementById('onlyLes').checked=false;renderList();qi.focus()}};
+ const qi=document.getElementById('q');if(e.target.closest('[data-clear]')){qi.value='';renderList();qi.focus()}else if(e.target.closest('[data-allages]')){document.getElementById('ageSel').value='';renderList();qi.focus()}else if(e.target.closest('[data-alltopics]')){document.getElementById('onlyLes').checked=false;renderList();qi.focus()}};
 document.getElementById('list').onkeydown=e=>{const it=e.target.closest('.item');if(it&&(e.key==='Enter'||e.key===' ')){e.preventDefault();select(it.dataset.id,true);const l=document.getElementById('learn');if(l)l.focus()}};
 document.getElementById('q').oninput=()=>{renderList();if(!WN.all)WN.loadAll().then(renderList)};document.getElementById('showOld').onchange=renderList;document.getElementById('onlyLes').onchange=renderList;
+{const a=document.getElementById('ageSel');a.innerHTML='<option value="">All ages</option>'+FINDER.AGES.map(g=>`<option value="${g.id}">Ages ${g.label}</option>`).join('');a.onchange=renderList}
 function ancestors(id,hardOnly){const s=new Set([id]),st=[id];while(st.length){const u=st.pop();for(const e of PRE.get(u)||[]){if(hardOnly&&!e.h)continue;if(!s.has(e.p)){s.add(e.p);st.push(e.p)}}}return s}
 function tree(id,seen,depth){const es=(PRE.get(id)||[]).slice().sort((a,b)=>b.h-a.h);if(!es.length)return'';let h='<ul class="tree">';
  for(const e of es){const p=N.get(e.p),br=isBridge(e),rep=seen.has(e.p);seen.add(e.p);
@@ -43,28 +44,48 @@ const needFor=id=>[...new Set([...ancestors(id,false)].map(u=>N.get(u).k))];
 /* #t=<topic id> deep-links a topic; on phones a picked topic scrolls into view (the list sits above it). */
 /* subject art slot (assets/art/subject-*.webp); removed quietly if the file is missing (e.g. the offline file) */
 function subjIcon(s){if(window.WN_OFFLINE)return'';s=String(s||'');const k=/math/i.test(s)?'maths':/scien|chem|phys|bio/i.test(s)?'science':/english|read|writ|phon/i.test(s)?'english':/comput/i.test(s)?'computing':/learn/i.test(s)?'learning-to-learn':/personal|social|health|pshe/i.test(s)?'personal-social':'';return k?`<img class="subj-ic" src="../assets/art/subject-${k}.webp" alt="" width="44" height="44" onerror="this.remove()">`:''}
-function select(id,user){const moved=sel!==id&&(sel!=null||user===true);sel=id;try{const H=document.documentElement;H.classList.add('wn-lesson');if(H.classList.contains('wn-sheet')){H.classList.remove('wn-sheet');if(user===true)scrollTo(0,0)}}catch(e){}try{const bn=N.get(id),a0=bn&&bn.a?+bn.a[0]:99,band=a0<=4?'early':a0<=10?'primary':a0<=13?'middle':'senior',dt=document.getElementById('detail');if(dt)dt.dataset.band=band}catch(e){}renderList();try{history.replaceState(null,'','#t='+encodeURIComponent(id))}catch(e){}
- if(moved&&window.matchMedia&&matchMedia('(max-width: 800px)').matches)setTimeout(()=>{const d=document.getElementById('detail');if(d)d.scrollIntoView({block:'start'});setTimeout(()=>{if(typeof UX!=='undefined'&&UX.revealHead)UX.revealHead();},80)},0);const lz=LEARN.L[id]&&LEARN.L[id]._lz;if(lz)WN.lbload(N.get(id).k).then(()=>{if(sel===id&&!LEARN.L[id]._lz)select(id)},()=>{const b=document.getElementById('lzwait');if(b)b.textContent='This lesson could not load. Check your connection and pick it again.'});
+/* The page has two states. Start page (html.wn-home): welcome, lab finder, profile, then a suggested lesson.
+   Lesson (a topic was picked or linked to): the lesson moves to the top of <main>, everything else follows it. */
+const onHome=()=>document.documentElement.classList.contains('wn-home');
+function showHome(){document.documentElement.classList.add('wn-home');document.getElementById('howto').before(document.getElementById('detail'))}
+function showLesson(){document.documentElement.classList.remove('wn-home');const m=document.getElementById('main'),d=document.getElementById('detail');if(m.firstElementChild!==d)m.prepend(d)}
+/* user: true = the learner tapped it; 'again' = redraw the same topic; 'suggested' = the start page's own pick. */
+function select(id,user){const picked=user!=='again'&&user!=='suggested',moved=picked&&(sel!==id||onHome())&&(sel!=null||user===true);if(picked)showLesson();sel=id;try{const H=document.documentElement;H.classList.add('wn-lesson');if(H.classList.contains('wn-sheet')){H.classList.remove('wn-sheet');if(user===true)scrollTo(0,0)}}catch(e){}try{const bn=N.get(id),a0=bn&&bn.a?+bn.a[0]:99,band=a0<=4?'early':a0<=10?'primary':a0<=13?'middle':'senior',dt=document.getElementById('detail');if(dt)dt.dataset.band=band}catch(e){}renderList();if(!onHome())try{history.replaceState(null,'','#t='+encodeURIComponent(id))}catch(e){}
+ if(moved&&window.matchMedia&&matchMedia('(max-width: 800px)').matches){const at=performance.now();setTimeout(()=>{const d=document.getElementById('detail');if(d)d.scrollIntoView({block:'start'});setTimeout(()=>{if(typeof UX!=='undefined'&&UX.revealHead)UX.revealHead(at);},80)},0)}const lz=LEARN.L[id]&&LEARN.L[id]._lz;if(lz)WN.lbload(N.get(id).k).then(()=>{if(sel===id&&!LEARN.L[id]._lz)select(id,'again')},()=>{const b=document.getElementById('lzwait');if(b)b.textContent='This lesson could not load. Check your connection and pick it again.'});
  document.getElementById('detail').innerHTML=`<div class="card" id="dcard"></div>${lz?'<section class="learn card"><p class="muted" id="lzwait" role="status">Loading the lesson…</p></section>':LEARN_PANEL.panel(id)}<div id="dclu"></div><div class="card cv"><b>Hard-prerequisite graph</b><div id="dgraph"></div></div>
- <div class="card cv"><b>Prerequisite chain</b> <span class="muted">(click ▸ to expand)</span><div id="dtree"></div></div>`;
- if(!lz)LEARN_PANEL.mount(id);document.getElementById('main').scrollTop=0;fill(id,true);
- if(!LEARN.L[id]&&WN.flag(id))WN.lload(N.get(id).k).then(()=>{if(sel===id&&LEARN.L[id])select(id)});
- const need=needFor(id);if(!WN.has(need))WN.load(need).then(()=>{if(sel===id)fill(id)})}
+ <div class="card"><b>Prerequisite chain</b> <span class="muted">(click ▸ to expand)</span><div id="dtree"></div></div>`;
+ if(!lz)LEARN_PANEL.mount(id);if(!onHome()&&user!=='again')document.getElementById('main').scrollTop=0;fill(id,true);
+ if(!LEARN.L[id]&&WN.flag(id))WN.lload(N.get(id).k).then(()=>{if(sel===id&&LEARN.L[id])select(id,'again')});
+ const need=needFor(id);(WN.has(need)?Promise.resolve():WN.load(need).then(()=>{if(sel===id)fill(id)})).then(()=>loadReasons(id),()=>{})}
+/* The reason a topic is needed is stored with the topic it opens, so those chunks load after the lesson (not for a mere suggestion). */
+function loadReasons(id){if(onHome())return;const ks=[...new Set(FINDER.unlocks(id).slice(0,2).map(e=>N.get(e.t).k))];if(!WN.has(ks))WN.load(ks).then(()=>{const b=document.getElementById('dopens');if(sel===id&&b)b.outerHTML=opens(id)},()=>{})}
+/* "Why this matters": the two main topics this one opens up, each with its reason, and the rest folded away. */
+function opens(id){const all=FINDER.unlocks(id);if(!all.length)return'';const link=e=>`<button type="button" class="linkish" data-id="${e.t}">${esc(FINDER.lessonTitle(e.t))}</button>`,rest=all.slice(2);
+ return `<section id="dopens" aria-labelledby="dopH"><h3 id="dopH">Why this matters: it opens the door to</h3><ul>${all.slice(0,2).map(e=>`<li>${link(e)}${e.r?`<span class="why">${esc(e.r)}</span>`:''}</li>`).join('')}</ul>${rest.length?`<details><summary>${rest.length} more topic${rest.length>1?'s':''} it leads to</summary><p>${rest.map(link).join(' ')}</p></details>`:''}</section>`}
 function fill(id,quick){const n=N.get(id),anc=ancestors(id,false),ok=WN.has(needFor(id)),wait='<p class="muted">Loading details…</p>';
- const clu=(DATA.clusters||{})[n.s+'|'+n.d+'|'+n.a[0]];const prim=[...anc].filter(u=>!N.get(u).new&&N.get(u).a[0]<=10).length;const users=(POST.get(id)||[]).map(e=>N.get(e.t));
+ const clu=(DATA.clusters||{})[n.s+'|'+n.d+'|'+n.a[0]];const prim=[...anc].filter(u=>!N.get(u).new&&N.get(u).a[0]<=10).length;
  document.getElementById('dcard').innerHTML=`<h2 style="margin:0 0 4px" class="dtitle">${subjIcon(n.s)}${esc(n.n)}</h2>
- <span class="tag ${n.new?'new':'old'}">${n.new?'Why Next? topic':'earlier topic'}</span><span class="tag">${esc(n.s)} / ${esc(n.d)}</span><span class="tag">ages ${n.a[0]}–${n.a[1]}</span>${LEARN.badge(id)}
+ <span class="tag">${esc(n.s)}</span><span class="tag">ages ${n.a[0]}–${n.a[1]}</span>${LEARN.badge(id)}
  ${n.desc==null?wait:`<p>${gloss(n.desc)}</p>`}
+ ${opens(id)}
  <details class="teach"><summary>For teachers and parents: evidence, standards and map data</summary>${(n.ev||[]).length?'<b>Evidence</b><ul>'+n.ev.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>':''}
- <b>Standards:</b> ${(n.st||[]).length?n.st.map(esc).join(', '):'<span class="muted">none</span>'}<br><span class="muted">Type: ${n.ty.toLowerCase()} · source: ${n.new?'Why Next?':'Marble Skill Taxonomy v1 (upstream)'} · centrality ${n.c} (how connected it is in the map)</span><br>
- <span class="muted">${anc.size-1} earlier topics lead here (${prim} of them for ages 10 and under).</span></details>
- ${users.length?`<br><b>Unlocks:</b> ${users.map(u=>`<span class="nm ${u.new?'new':'old'}" data-id="${u.id}">${esc(u.n)}</span>`).join(' · ')}`:''}`;
+ <b>Standards:</b> ${(n.st||[]).length?n.st.map(esc).join(', '):'<span class="muted">none</span>'}<br><span class="muted">Area: ${esc(n.s)} / ${esc(n.d)} · type: ${n.ty.toLowerCase()} · source: ${n.new?'Why Next?':'Marble Skill Taxonomy v1 (upstream)'} · centrality ${n.c} (how connected it is in the map)</span><br>
+ <span class="muted">${anc.size-1} earlier topics lead here (${prim} of them for ages 10 and under).</span></details>`;
  document.getElementById('dclu').innerHTML=clu?`<div class="card"><b>Cluster: ${esc(n.s)} / ${esc(n.d)}, from age ${n.a[0]}</b><p style="margin:6px 0 0">${esc(clu)}</p></div>`:'';
  const below=()=>{if(sel!==id)return;document.getElementById('dgraph').innerHTML=graph(id);mapZoom();document.getElementById('dtree').innerHTML=ok?tree(id,new Set([id]),0)||'<p class="muted">No prerequisites in this view.</p>':wait};
  quick?setTimeout(below,0):below()}
 document.getElementById('detail').onclick=e=>{if(e.target.closest('.learn'))return;const t=e.target.closest('.tog');if(t){const li=t.parentElement,box=li.querySelector(':scope>div[style]');if(box){const o=box.style.display!=='none';box.style.display=o?'none':'block';t.textContent=o?'▸':'▾'}return}
- const g=e.target.closest('[data-id]');if(g)select(g.dataset.id)};
-if(/[#&]t=/.test(location.hash))document.documentElement.classList.add('wn-deep');LEARN.home();renderList();const wantReels=location.hash==='#reels',deep=(/[#&]t=([^&]+)/.exec(location.hash)||[])[1],first=(deep&&N.get(decodeURIComponent(deep)))||LEARN.nextList(0).find(n=>LEARN.has(n.id))||DATA.nodes.find(n=>n.new&&n.n==='Solving quadratics by factorising')||DATA.nodes.find(n=>n.new);WN.load(needFor(first.id)).then(()=>select(first.id),()=>select(first.id));
+ const g=e.target.closest('[data-id]');if(g)select(g.dataset.id,true)};
+/* Boot: #t=<id> opens that lesson (add &go=lab to land on its lab); anything else is the start page with a suggested lesson. */
+function linkedTopic(){const m=/[#&]t=([^&]+)/.exec(location.hash);if(!m)return null;try{return N.get(decodeURIComponent(m[1]))||null}catch(e){return null}}
+function boot(){const linked=linkedTopic(),toLab=/[#&]go=lab(&|$)/.test(location.hash);
+ linked?showLesson():showHome();FINDER.start();LEARN.home();renderList();
+ const first=linked||LEARN.nextList(0).find(n=>LEARN.has(n.id))||DATA.nodes.find(n=>n.new);
+ const open=()=>{if(sel!=null)return;select(first.id,linked?undefined:'suggested');if(linked&&toLab)UX.landOnLab(first.id)};WN.load(needFor(first.id)).then(open,open)}
+const wantReels=location.hash==='#reels';boot();
+document.getElementById('homeBtn').onclick=()=>FINDER.open();
+/* The home page is a sibling of out/, so its link only works when the site is served over http(s). */
+if(/^https?:$/.test(location.protocol))document.getElementById('siteLink').hidden=false;
 /* #reels (linked from the homepage): bring the home reel strip into view once it has filled. */
 if(wantReels){const t0=Date.now(),seek=()=>{const h=document.getElementById('homeReels');if(h&&!h.hidden&&h.children.length){(h.previousElementSibling||h).scrollIntoView({block:'start'});return}if(Date.now()-t0<8000)setTimeout(seek,200)};seek()}
 
@@ -84,4 +105,4 @@ function mapZoom(){const g=document.getElementById('dgraph'),sv=g&&g.querySelect
 // After first paint, quietly fetch lesson bodies and the visuals bundle so opening a lesson is instant.
 {const w=()=>WN.warm().then(()=>{window.WN_WARM=1},()=>{});const iw=()=>setTimeout(()=>(window.requestIdleCallback||setTimeout)(w,{timeout:2000}),window.WN_OFFLINE?0:3500);if(document.readyState==='complete')iw();else addEventListener('load',iw)}
 
-;(function(){const H=document.documentElement,side=document.getElementById('side');if(!side)return;const b=document.createElement('button');b.type='button';b.id='sheetBtn';b.className='sheetbtn';b.setAttribute('aria-expanded','false');b.textContent='All topics';(side.querySelector('header')||side).insertBefore(b,(side.querySelector('header')||side).firstChild);const set=o=>{H.classList.toggle('wn-sheet',o);b.setAttribute('aria-expanded',String(o));b.textContent=o?'Close topics':'All topics'};b.addEventListener('click',()=>set(!H.classList.contains('wn-sheet')));const q=document.getElementById('q');if(q)q.addEventListener('focus',()=>set(true));new MutationObserver(()=>b.setAttribute('aria-expanded',String(H.classList.contains('wn-sheet')))).observe(H,{attributes:true,attributeFilter:['class']})})();
+;(function(){const H=document.documentElement,side=document.getElementById('side');if(!side)return;const b=document.createElement('button');b.type='button';b.id='sheetBtn';b.className='sheetbtn';b.setAttribute('aria-expanded','false');b.textContent='All topics';(side.querySelector('header')||side).insertBefore(b,(side.querySelector('header')||side).firstChild);const label=()=>{const o=H.classList.contains('wn-sheet');b.setAttribute('aria-expanded',String(o));b.textContent=o?'Close topics':'All topics'},set=o=>{H.classList.toggle('wn-sheet',o);label()};b.addEventListener('click',()=>set(!H.classList.contains('wn-sheet')));const q=document.getElementById('q');if(q)q.addEventListener('focus',()=>set(true));new MutationObserver(label).observe(H,{attributes:true,attributeFilter:['class']})})();

@@ -118,7 +118,7 @@ for _f in glob.glob("learn/reels/*"):
 REEL_HOST = "https://etzqrmcwnxpbysnltdxt.supabase.co/storage/v1/object/public/why-next-reels/"
 _reels = "window.WN_REELS=" + json.dumps(_rm, separators=(",", ":")) + ";window.WN_RHOST=" + json.dumps(REEL_HOST) + ";window.WN_RPARTS=" + json.dumps({k: f"https://cdn.jsdelivr.net/gh/pandeyaby/why-next@{v['sha']}/" for k, v in _parts.items()}, separators=(",", ":")) + ";\n"
 learn_js = _reels + learn_js
-css = "".join(open(f"learn/{f}").read() for f in ("learn.css", "vis.css", "fx.css", "theme.css", "touch.css", "guide.css", "ux.css", "paper.css"))
+css = "".join(open(f"learn/{f}").read() for f in ("learn.css", "vis.css", "fx.css", "theme.css", "touch.css", "guide.css", "ux.css", "paper.css", "finder.css"))
 
 # Split build: the page shell plus small cacheable scripts; per-domain detail chunks load on demand.
 J = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -150,6 +150,7 @@ stubs, bodies = {}, [{} for _ in dom_keys]
 for tid, les in lessons.items():
     st_ = {k: v for k, v in les.items() if k not in BODY}
     st_.update(_lz=1, np=len(les.get("practice", [])), md=(les.get("mastery") or {}).get("draw", 1))
+    if "lab" not in les: st_["nl"] = 1  # lets the lab finder skip it before the body loads
     stubs[tid] = st_
     bodies[K[(by[tid]["subject"], by[tid]["domain"])]][tid] = {k: les[k] for k in BODY if k in les}
 lb_js = [f"WN.lb({k},{J(c)});\n" if c else "" for k, c in enumerate(bodies)]

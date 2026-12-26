@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Why Next? A free learning map for ages 2–18</title>
-<meta name="description" content="Why Next? is a free, open learning map for ages 2–18. See what your child is ready to learn next, and why each step comes first.">
+<meta name="description" content="Free hands-on labs for ages 2–18. Pick an age, start a lab in one tap, and see why each step matters and what comes next.">
 <meta name="theme-color" content="#FFF8EE">
 <!--ROBOTS-->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23C2461C'/%3E%3Cpath d='M14.5 15.2a5.6 5.6 0 0 1 11 1.3c0 3.6-5.3 4.2-5.3 7.6' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round'/%3E%3Ccircle cx='20.2' cy='29.6' r='2.2' fill='white'/%3E%3C/svg%3E">
-<script>document.documentElement.classList.add('js')</script>
+<script>(function(d){d.classList.add('js');try{if(localStorage.getItem('whynext.look')==='2052')d.setAttribute('data-theme','2052')}catch(e){}})(document.documentElement)</script>
 <!--CSS-->
 </head>
 <body>
@@ -24,12 +24,14 @@
     <a class="brand" href="#top"><span>Why next<i class="brand-q">?</i></span></a>
     <nav aria-label="Main">
       <ul class="nav-links">
+        <li><a href="#start">Ages</a></li>
         <li><a href="#subj-maths">Maths</a></li>
         <li><a href="#subj-science">Science</a></li>
         <li><a href="#subj-english">English</a></li>
         <li><a href="#kitchen">For parents</a></li>
       </ul>
     </nav>
+    <button class="look-btn" type="button" hidden>Night mode</button>
     <a class="btn btn-sm btn-ghost nav-cta" href="%%VIEWER%%">Open the map</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" hidden>
       <svg class="i-open" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -40,6 +42,7 @@
   <div class="menu-panel" id="menu" hidden>
     <nav aria-label="Mobile">
       <ul>
+        <li><a href="#start">Ages</a></li>
         <li><a href="#subj-maths">Maths</a></li>
         <li><a href="#subj-science">Science</a></li>
         <li><a href="#subj-english">English</a></li>
@@ -47,37 +50,12 @@
       </ul>
       <a class="btn" href="%%VIEWER%%">Explore the map <svg width="16" height="16" class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </nav>
+    <button class="look-btn" type="button" hidden>Night mode</button>
   </div>
 </header>
 
 <main id="main">
-<!-- HERO -->
-<section class="hero2" aria-labelledby="hero-h">
-  <div class="wrap hero2-grid">
-    <div>
-      <h1 id="hero-h">One small step,<br>then the next one.</h1>
-      <p class="hero2-lede">{{lessons}} short lessons for ages 2 to 18 that build on each other. Your child learns the idea; you get a note on how to help at home.</p>
-      <div class="hero2-cta"><a class="btn" href="%%VIEWER%%">Pick up where you left off</a><a class="btn btn-ghost" href="%%VIEWER%%">See all the lessons</a></div>
-      <nav class="ages" aria-label="Start at an age">
-        <a href="%%VIEWER%%#t=mt_WcfaSfVT33">2–4</a><a href="%%VIEWER%%#t=mt_N8CpN1EJrP">5–7</a><a href="%%VIEWER%%#t=mt_Kr3IyA6m-O">8–11</a><a href="%%VIEWER%%#t=mt_hCVPYlF-7Y">11–14</a><a href="%%VIEWER%%#t=mt_1VmTUxBrNd">14–18</a>
-      </nav>
-    </div>
-    <a class="today" href="%%VIEWER%%#t=mt_WcfaSfVT33" aria-label="Try a lesson: One-to-one counting, maths for ages 2 to 4">
-      <span class="k">Maths · Ages 2–4</span>
-      <span class="today-h">One-to-one counting</span>
-      <span class="today-p">Let’s count the dots. Touch each one once.</span>
-      <span class="dots" aria-hidden="true"><b class="f">1</b><b class="f">2</b><b></b><b></b><b></b></span>
-      <span class="prog" aria-hidden="true"><i></i></span>
-      <span class="note"><b>For you:</b> count stairs or socks together, and make a mistake now and then so they can catch you.</span>
-    </a>
-  </div>
-  <div class="wrap subj">
-    <section id="subj-maths" aria-labelledby="sm-h"><h2 id="sm-h"><span class="sdot s-maths" aria-hidden="true"></span>Maths</h2><p>From counting to the unit circle.</p><ul><li><a href="%%VIEWER%%#t=mt_Kr3IyA6m-O">Fractions on a number line</a><em>8–11</em></li><li><a href="%%VIEWER%%#t=mt_hCVPYlF-7Y">Square and cube numbers</a><em>11–14</em></li><li><a href="%%VIEWER%%#t=mt_1VmTUxBrNd">Pythagoras’ theorem</a><em>14–18</em></li></ul></section>
-    <section id="subj-science" aria-labelledby="ss-h"><h2 id="ss-h"><span class="sdot s-science" aria-hidden="true"></span>Science</h2><p>Look closely, then ask why.</p><ul><li><a href="%%VIEWER%%#t=mt_Vw2uPbCosk">Plants need water and light</a><em>5–7</em></li><li><a href="%%VIEWER%%#t=mt_UKmtuAsSLN">Reversible changes</a><em>8–11</em></li><li><a href="%%VIEWER%%#t=mt_dx_t8RtPt5">Covalent bonding</a><em>14–18</em></li></ul></section>
-    <section id="subj-english" aria-labelledby="se-h"><h2 id="se-h"><span class="sdot s-english" aria-hidden="true"></span>English</h2><p>Saying it, then writing it.</p><ul><li><a href="%%VIEWER%%#t=mt_yBJyCfhtem">Basic nouns and verbs</a><em>5–7</em></li><li><a href="%%VIEWER%%#t=mt_N8CpN1EJrP">Building sentences</a><em>5–7</em></li><li><a href="%%VIEWER%%#t=mt_0QJoKWABdC">Fronted adverbials and commas</a><em>8–11</em></li></ul></section>
-    <section aria-labelledby="sn-h"><h2 id="sn-h"><span class="sdot s-next" aria-hidden="true"></span>Next up</h2><p>A few good next steps.</p><ul><li><a href="%%VIEWER%%#t=mt_cFltwUQi-d">Fractions of amounts</a><em>8–11</em></li><li><a href="%%VIEWER%%#t=mt_-c4Ca_nBzX">Probability as a fraction</a><em>11–14</em></li><li><a href="%%VIEWER%%#t=mt_Jvg_r4yWaY">Energy stores and transfers</a><em>14–18</em></li></ul></section>
-  </div>
-</section>
+<!--HERO-->
 
 <!-- PROBLEM -->
 <section class="band" aria-labelledby="lost-h">
