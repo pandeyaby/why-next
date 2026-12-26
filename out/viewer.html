@@ -346,8 +346,8 @@ body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-ri
 .gd{bottom:calc(12px + env(safe-area-inset-bottom));max-height:min(78dvh,620px)}
 /* A long unbroken search word wraps in the "No topics match" note instead of running off screen. */
 #list .empty,#list .empty b{overflow-wrap:anywhere}
-/* Safety net: anything without its own reduced-motion rule still stops moving. */
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+/* Safety net: anything without its own reduced-motion rule still stops moving. Transitions are 0s, not .01ms: on `*` a tiny duration starts one on every element, and off-screen ones then hold the old theme colours. */
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:0s!important;scroll-behavior:auto!important}}
 /* break-ui: a 40-letter name with no spaces widened the whole page; a long goal name pushed its select off a 320px screen. */
 .lhome summary b{overflow-wrap:anywhere}.pform label{min-width:0;max-width:100%}.pform select,.pform input{max-width:100%}
 /* Guide: corner button + panel. Glass in the 2052 theme, plain light card in classic; all motion off under reduced motion. */
