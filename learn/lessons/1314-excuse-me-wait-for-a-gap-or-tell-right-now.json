@@ -1,0 +1,271 @@
+{
+ "topicId": "mt_cZbw957Ebv",
+ "title": "Excuse me: wait for a gap, or tell right now",
+ "audience": "family",
+ "keyIdea": "When a grown-up is busy talking, touch their arm gently, wait for a quiet gap, then say \"Excuse me\" and what you need. Most things can wait. If someone is hurt or something is dangerous, tell a grown-up right now, loud and clear.",
+ "explain": {
+  "kid": [
+   "Mum is talking. You need her. Touch her arm, gently.",
+   "Wait for a gap. A gap is when the talking stops for a moment. Then say, \"Excuse me.\"",
+   "A drawing or a snack can wait. You will get your turn.",
+   "Someone hurt? Something not safe? Do not wait. Tell a grown-up right now."
+  ],
+  "adult": [
+   "Ages 4 to 5. Your child learns to get your attention without talking over you, and to know which news cannot wait. Development Matters 2021 links both listening and managing feelings to this age.",
+   "A common mistake is to think \"wait\" means wait for everything. A child may stand quietly while a pan smokes or a friend is hurt. Say clearly that hurt and danger never wait.",
+   "Another slip is to tug or repeat your name until you stop. Agree a signal: a gentle hand on your arm. Put your own hand over it to say, \"I know you are there.\" Then turn to them at the next pause.",
+   "In the lab your child finds the quiet gap, puts four moves in order, sorts six cards, picks quiet things to do while waiting and checks what Sam says."
+  ]
+ },
+ "familyTip": "Next time you are on the phone, let your child rest a hand on your arm. Cover it with yours, finish your sentence, then listen.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Sort each one: can it wait, or tell now?",
+  "opts": {
+   "bins": [
+    "can wait",
+    "tell now"
+   ],
+   "items": [
+    [
+     "show a drawing",
+     0
+    ],
+    [
+     "ask for a snack",
+     0
+    ],
+    [
+     "share a joke",
+     0
+    ],
+    [
+     "a friend is hurt",
+     1
+    ],
+    [
+     "a pan is smoking",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagexcuse",
+  "caption": "Flagship lab: find the gap, say excuse me, and sort what can wait.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Gran is chatting. You want to show your painting. What do you do first?",
+   "choices": [
+    "Touch her arm gently",
+    "Shout \"Look!\"",
+    "Pull the phone away"
+   ],
+   "answer": 0,
+   "hint": "Think of the quiet signal that says: I need you.",
+   "explain": "Touch her arm gently. Then wait for the gap before you speak."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "You have {a} things to tell Dad. {b} of them is about someone hurt. How many can wait for a gap?",
+   "answer": "a-b",
+   "params": {
+    "a": [
+     3,
+     6
+    ],
+    "b": [
+     1,
+     1
+    ]
+   },
+   "hint": "Take away the one about someone hurt. That one cannot wait.",
+   "explain": "Take {b} away from {a}. That leaves {=a-b} things that can wait."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "A friend has bumped her head. Your teacher is talking. What now?",
+   "choices": [
+    "Tell the teacher right now",
+    "Wait until she has finished",
+    "Keep it to yourself"
+   ],
+   "answer": 0,
+   "hint": "Is someone hurt? Then think about waiting.",
+   "explain": "Tell right now. Someone hurt does not wait for a gap."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "Mum stops talking {a} times in her chat. You miss {b} of those gaps. How many gaps can you still use?",
+   "answer": "a-b",
+   "params": {
+    "a": [
+     3,
+     6
+    ],
+    "b": [
+     1,
+     2
+    ]
+   },
+   "hint": "Start with all the gaps. Take away the ones that went by.",
+   "explain": "{a} gaps take away {b} leaves {=a-b} gaps you can still use."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "When should you say \"Excuse me\"?",
+   "choices": [
+    "When the talking stops for a moment",
+    "While the other person is in the middle of a word",
+    "Over and over until they look"
+   ],
+   "answer": 0,
+   "hint": "Listen for the quiet part.",
+   "explain": "Say it in the gap, when the talking stops. Then they can hear you."
+  }
+ ],
+ "mastery": {
+  "passMark": 3,
+  "draw": 4,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "What is a gap in talking?",
+    "choices": [
+     "A short quiet moment",
+     "The loudest word",
+     "A long shout"
+    ],
+    "answer": 0,
+    "hint": "It is when no one is saying anything.",
+    "explain": "A gap is a short quiet moment. It is your chance to speak."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "Which one can wait?",
+    "choices": [
+     "You want to play a game",
+     "The baby is at the top of the stairs",
+     "Your brother is bleeding"
+    ],
+    "answer": 0,
+    "hint": "Which one has no danger and no hurt?",
+    "explain": "A game can wait. A baby on the stairs and bleeding cannot."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "Which one cannot wait?",
+    "choices": [
+     "Something is burning",
+     "You found a pretty stone",
+     "You want some juice"
+    ],
+    "answer": 0,
+    "hint": "Think about which one is dangerous.",
+    "explain": "Something burning is dangerous. Tell a grown-up right now."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "You touched Dad's arm and he is still talking. What helps?",
+    "choices": [
+     "Keep waiting for the gap",
+     "Tug much harder",
+     "Shout in his ear"
+    ],
+    "answer": 0,
+    "hint": "He knows you are there. What comes next?",
+    "explain": "Keep waiting. Your hand has told him you need him."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Which words help when the gap comes?",
+    "choices": [
+     "\"Excuse me, can you help?\"",
+     "\"Stop talking!\"",
+     "\"Dad, Dad, Dad, Dad!\""
+    ],
+    "answer": 0,
+    "hint": "Pick the kind, clear words.",
+    "explain": "\"Excuse me\" and what you need is kind and easy to hear."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "What is a quiet thing to do while you wait?",
+    "choices": [
+     "Say your idea in your head",
+     "Sing as loudly as you can",
+     "Climb on the grown-up"
+    ],
+    "answer": 0,
+    "hint": "It should not break into the talk.",
+    "explain": "Holding your idea in your head is quiet, so the talk can finish."
+   },
+   {
+    "type": "mc",
+    "id": "m7",
+    "prompt": "Someone is in danger. How do you tell a grown-up?",
+    "choices": [
+     "Straight away, loud and clear",
+     "In a tiny whisper later",
+     "After their long chat"
+    ],
+    "answer": 0,
+    "hint": "Danger needs help fast, so think about speed.",
+    "explain": "Say it straight away, loud and clear, even if they are talking."
+   },
+   {
+    "type": "numeric",
+    "id": "m8",
+    "prompt": "A friend says \"Excuse me\" in {a} gaps. You say it in {b} gaps. How many times is it said altogether?",
+    "answer": "a+b",
+    "params": {
+     "a": [
+      1,
+      3
+     ],
+     "b": [
+      1,
+      2
+     ]
+    },
+    "hint": "Count your friend's turns, then add yours.",
+    "explain": "{a} and {b} more makes {=a+b} times altogether."
+   },
+   {
+    "type": "numeric",
+    "id": "m9",
+    "prompt": "You want to tell Gran {a} things. {b} of them can wait for a gap. How many must you tell right now?",
+    "answer": "a-b",
+    "params": {
+     "a": [
+      4,
+      6
+     ],
+     "b": [
+      2,
+      3
+     ]
+    },
+    "hint": "Take away the things that can wait.",
+    "explain": "{a} things take away {b} that can wait leaves {=a-b} to tell right now."
+   }
+  ]
+ }
+}
