@@ -33,3 +33,5 @@ def extend8(CLUSTERS):
     # wave 104
     CLUSTERS[("Friendship & Cooperation", 4)] = CLUSTERS[("Friendship & Cooperation", 4)][:-1] + ", and to wait for a gap and say 'excuse me', but to speak up at once if someone is hurt or in danger."
     CLUSTERS[("Scientific Inquiry", 10)] = "Your child is using a fair test to find out what makes iron rust, changing one thing at a time, and seeing how paint, oil or zinc keep water and air away."
+    # wave 105
+    CLUSTERS[("Learning to Learn", 6)] = CLUSTERS[("Learning to Learn", 6)][:-1] + ", and checking a claim that sounds right by trying it and seeing."
