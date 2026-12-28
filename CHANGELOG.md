@@ -1,5 +1,9 @@
 # Changelog
 
+This is the upstream Marble Skill Taxonomy dataset changelog (kept with the
+`UPSTREAM_*` files). Why Next? product changes live in git history and
+[`out/REVIEW.md`](out/REVIEW.md); the map version label is `whynext-0.6`.
+
 All notable changes to the Marble Skill Taxonomy dataset are documented here.
 Dataset releases are versioned independently of the taxonomy `version` field
 (the underlying taxonomy is `v1`).
