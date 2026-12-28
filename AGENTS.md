@@ -13,7 +13,7 @@ Why Next is not a generic web app. Prefer the left column when tempted by the ri
 | Sanitize every `localStorage` / `@AppStorage` read; model new persistence in `verify/` | Trust `JSON.parse`; wipe the whole store when one entry is bad |
 | "Learn next" = hard prereqs + age-band assume/skip + goal distance (`learn_core.js`, `goals.json`) | Drop in a generic spaced-repetition or recommendation widget |
 | Lessons pass schema, FK readability, and exhaustive param checks (`lesson_checks.py`); flagships pass `lesson_pipeline.py` | Merge free-form CMS content that only "looks fine" |
-| Keep the split viewer (`out/viewer.html` + `out/wn/*.js`) and commit it when validators say so | Replace the viewer with a bundler/SSR rewrite |
+| Keep the split viewer (`out/viewer.html` + `out/wn/*.js`); after any `learn/*.js` edit run `python3 ext/make_viewer.py` (or `scripts/check_viewer_fresh.py`) and commit the rebuilt files — never hand-patch `out/wn/` | Replace the viewer with a bundler/SSR rewrite; edit generated `out/wn/fl_*.js` by hand |
 | Serve reels from orphan `reels-part-N` branches + mirrors (T1/T5); keep media out of the code tree | Commit mp4s onto `main` |
 | Guide: offline KB first; live Gemini only via `/api/guide` (no key in the page) | Put API keys or model calls in browser-only code |
 

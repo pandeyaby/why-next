@@ -178,7 +178,10 @@ def gather():
 
 
 def checks(full=False):
+    # Viewer freshness first: catches a stale out/wn after a hand-edit of
+    # learn/flag_*.js in a few seconds (CI run 51842832931, 2026-12-25).
     rows = [
+        run_check("viewer_fresh", [sys.executable, "scripts/check_viewer_fresh.py"]),
         run_check("validate_lessons", [sys.executable, "learn/validate_lessons.py"]),
         run_check("goal_coverage", [sys.executable, "learn/goal_coverage.py"]),
         run_check("guide_eval_offline", ["node", "scripts/eval/guide_eval.mjs", "--offline"]),
