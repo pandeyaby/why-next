@@ -1,0 +1,250 @@
+{
+ "topicId": "mt_N5Z8QsGHMW",
+ "title": "Designing probability simulations",
+ "audience": "learner",
+ "keyIdea": "A simulation copies a chance situation with a random device such as coins, dice or random numbers. Match the device's outcomes to the situation so that the chances stay the same, repeat many trials, and estimate the probability by successes divided by trials. A model can look neat and still be wrong: treating HH, HT and TT as equally likely gives 1/3 for two heads, but HT and TH are different outcomes, so the chance is 1/4. More trials usually bring the relative frequency closer to the probability, but a short run can wobble.",
+ "explain": {
+  "kid": [
+   "A simulation uses something random, like coins or dice, to copy a chance situation. You match outcomes so the chances stay the same.",
+   "For two children, toss two coins. HH can mean two girls, TT two boys, and HT or TH one of each. Two girls then has chance 1/4.",
+   "Repeat the trial many times. The estimate is the number of successes divided by the number of trials.",
+   "A tempting model lists HH, HT and TT as equally likely and gives 1/3. That merges HT and TH, so it is the wrong chance."
+  ],
+  "adult": [
+   "Ages 12 to 14. This is the design of a probability simulation: choose a random device, map its outcomes onto the situation without changing the probabilities, repeat, and estimate by relative frequency.",
+   "A common mistake is to treat the unordered outcomes of two coins as equally likely. HH, HT and TT are not equally likely, because HT and TH are distinct ordered outcomes. The probabilities are 1/4, 1/2 and 1/4.",
+   "Another slip is to treat a short simulation as exact, or to drop trials that do not fit the expected result. The relative frequency is an estimate, and it usually settles closer as the number of trials grows.",
+   "In the lab the learner matches three situations to models, orders the design steps, runs 20 two-coin trials, compares a bad model with a good one, and checks four claims."
+  ]
+ },
+ "familyTip": "Toss two coins 20 times and count how often both show heads. Compare the share with 1/4, then talk about why listing HH, HT and TT as three equal cases would not match.",
+ "status": "self-checked",
+ "visual": {
+  "type": "sorter",
+  "caption": "Does this model keep the chances, or change them?",
+  "opts": {
+   "bins": [
+    "Keeps the chances",
+    "Changes the chances"
+   ],
+   "items": [
+    [
+     "Two coins for two children, HT and TH kept apart",
+     0
+    ],
+    [
+     "HH, HT and TT treated as equally likely",
+     1
+    ],
+    [
+     "A coin for boy or girl, heads and tails equally likely",
+     0
+    ],
+    [
+     "One coin toss to stand for two children",
+     1
+    ]
+   ]
+  }
+ },
+ "lab": {
+  "type": "flagprobsim",
+  "caption": "Flagship lab: match a random device to a chance situation, run trials, and compare a bad model with a good one.",
+  "opts": {
+   "step": 0
+  }
+ },
+ "practice": [
+  {
+   "type": "mc",
+   "id": "p1",
+   "prompt": "Two fair coins are tossed. What is the probability that both show heads?",
+   "choices": [
+    "1/4",
+    "1/3",
+    "1/2"
+   ],
+   "answer": 0,
+   "hint": "List HH, HT, TH and TT. They are equally likely.",
+   "explain": "There are four equally likely outcomes, and only HH is two heads, so the probability is 1/4."
+  },
+  {
+   "type": "numeric",
+   "id": "p2",
+   "prompt": "A simulation of two heads runs 20 trials and gets two heads {b} times. What is the estimated probability, as a decimal?",
+   "answer": "b/20",
+   "params": {
+    "b": [
+     1,
+     5
+    ]
+   },
+   "hint": "Divide the number of successes by the number of trials.",
+   "explain": "{b} successes divided by 20 trials is {=b/20}."
+  },
+  {
+   "type": "mc",
+   "id": "p3",
+   "prompt": "Why is treating HH, HT and TT as equally likely a bad model?",
+   "choices": [
+    "HT and TH are different outcomes",
+    "Coins cannot show heads",
+    "1/3 can never be a probability"
+   ],
+   "answer": 0,
+   "hint": "Count ordered outcomes, not just the labels.",
+   "explain": "HT and TH are different, so one head and one tail is twice as likely as two heads."
+  },
+  {
+   "type": "numeric",
+   "id": "p4",
+   "prompt": "In {a} trials, a simulated event happens {b} times. How many trials did not show the event?",
+   "answer": "a-b",
+   "params": {
+    "a": [
+     20,
+     50
+    ],
+    "b": [
+     3,
+     12
+    ]
+   },
+   "hint": "Subtract the successes from all the trials.",
+   "explain": "{a} trials take away {b} successes leaves {=a-b} trials without the event."
+  },
+  {
+   "type": "mc",
+   "id": "p5",
+   "prompt": "What should a simulation do with the chances in the real situation?",
+   "choices": [
+    "Keep the same chances",
+    "Make every outcome equally likely",
+    "Use only the first trial"
+   ],
+   "answer": 0,
+   "hint": "The match is about probability, not appearance.",
+   "explain": "A good simulation matches outcomes so that the chances stay the same."
+  }
+ ],
+ "mastery": {
+  "passMark": 3,
+  "draw": 4,
+  "pool": [
+   {
+    "type": "mc",
+    "id": "m1",
+    "prompt": "Which device can simulate one child, boy or girl, if each is equally likely?",
+    "choices": [
+     "A fair coin",
+     "A die, counting only a 6",
+     "Two coins, counting only HH"
+    ],
+    "answer": 0,
+    "hint": "You need two outcomes with equal chance.",
+    "explain": "A fair coin has two equally likely sides, so it can stand for boy or girl."
+   },
+   {
+    "type": "mc",
+    "id": "m2",
+    "prompt": "A spinner has 3 equal parts. Which die rule matches one spin?",
+    "choices": [
+     "1-2, 3-4 and 5-6 for the three parts",
+     "Heads for one part and tails for the others",
+     "1 for one part and ignore the rest"
+    ],
+    "answer": 0,
+    "hint": "Each part needs the same chance, 1/3.",
+    "explain": "Pairing two faces with each part gives each part probability 2/6 = 1/3."
+   },
+   {
+    "type": "mc",
+    "id": "m3",
+    "prompt": "After 8 trials the share of two heads is 1/2. What is the best reading?",
+    "choices": [
+     "A short run can wobble",
+     "The probability must be 1/2",
+     "The coins are not fair"
+    ],
+    "answer": 0,
+    "hint": "Small numbers of trials vary a lot.",
+    "explain": "A short run can land far from 1/4. More trials usually settle closer."
+   },
+   {
+    "type": "mc",
+    "id": "m4",
+    "prompt": "How do you estimate a probability from a simulation?",
+    "choices": [
+     "Successes divided by trials",
+     "Trials divided by successes",
+     "Successes divided by the number of coins"
+    ],
+    "answer": 0,
+    "hint": "Relative frequency uses all the trials.",
+    "explain": "The estimate is the number of successes divided by the number of trials."
+   },
+   {
+    "type": "mc",
+    "id": "m5",
+    "prompt": "Which list shows the equally likely outcomes of two fair coins?",
+    "choices": [
+     "HH, HT, TH, TT",
+     "HH, HT, TT",
+     "H, T"
+    ],
+    "answer": 0,
+    "hint": "The order of the two coins matters.",
+    "explain": "HT and TH are different outcomes, so there are four equally likely results."
+   },
+   {
+    "type": "mc",
+    "id": "m6",
+    "prompt": "What is wrong with dropping trials you dislike?",
+    "choices": [
+     "It biases the estimate",
+     "It makes the estimate exact",
+     "It keeps the chances the same"
+    ],
+    "answer": 0,
+    "hint": "Every trial is part of the record.",
+    "explain": "Removing trials you dislike changes the share, so the estimate is biased."
+   },
+   {
+    "type": "numeric",
+    "id": "m7",
+    "prompt": "A model gives {b} successes in {a} trials. If the same share happened again in the next {a} trials, how many successes would those next trials have?",
+    "answer": "b",
+    "params": {
+     "a": [
+      10,
+      30
+     ],
+     "b": [
+      2,
+      8
+     ]
+    },
+    "hint": "The same share in the same number of trials means the same count.",
+    "explain": "The same share in another {a} trials gives {b} successes again."
+   },
+   {
+    "type": "numeric",
+    "id": "m8",
+    "prompt": "You run {a} trials and then {b} more trials. How many trials are there in all?",
+    "answer": "a+b",
+    "params": {
+     "a": [
+      5,
+      15
+     ],
+     "b": [
+      5,
+      15
+     ]
+    },
+    "hint": "Add the two sets of trials.",
+    "explain": "{a} trials plus {b} trials is {=a+b} trials."
+   }
+  ]
+ }
+}
