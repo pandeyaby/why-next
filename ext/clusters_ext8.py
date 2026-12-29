@@ -35,3 +35,5 @@ def extend8(CLUSTERS):
     CLUSTERS[("Scientific Inquiry", 10)] = "Your child is using a fair test to find out what makes iron rust, changing one thing at a time, and seeing how paint, oil or zinc keep water and air away."
     # wave 105
     CLUSTERS[("Learning to Learn", 6)] = CLUSTERS[("Learning to Learn", 6)][:-1] + ", and checking a claim that sounds right by trying it and seeing."
+    # wave 106
+    CLUSTERS[("English Thinking", 8)] = CLUSTERS[("English Thinking", 8)][:-1] + ", and moving the word only to see which part of a sentence it limits."

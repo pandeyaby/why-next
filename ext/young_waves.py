@@ -97,3 +97,4 @@ import src_young102  # noqa: F401  (wave 102: young Maths, will might or won't; 
 import src_young103  # noqa: F401  (wave 103: young Science, high and low sounds; Learning to Learn, sure or not sure yet)
 import src_young104  # noqa: F401  (wave 104: young PSD, excuse me; Science, rusting)
 import src_young105  # noqa: F401  (wave 105: young Learning to Learn, sounds right? try it and see)
+import src_young106  # noqa: F401  (wave 106: young English, where you put only changes the meaning)
