@@ -39,3 +39,5 @@ def extend8(CLUSTERS):
     CLUSTERS[("English Thinking", 8)] = CLUSTERS[("English Thinking", 8)][:-1] + ", and moving the word only to see which part of a sentence it limits."
     # wave 107
     CLUSTERS[("Empathy & Social Awareness", 3)] = CLUSTERS[("Empathy & Social Awareness", 3)][:-1] + ", and to check what a friend can see and help that friend see it too."
+    # wave 108
+    CLUSTERS[("Algebra", 5)] = "Your child is learning that each cut across a ribbon makes one more piece, and that a loop of ribbon breaks this rule."
