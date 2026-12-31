@@ -169,6 +169,12 @@ async function finishAll(p) {
     const steps = await m.$$eval('.fl-dot', d => d.length);
     for (let s = 0; s < steps; s++) { await go(m, s); const w = await m.evaluate(() => { const f = document.querySelector('.vis.flag'); return [f.scrollWidth, f.clientWidth, document.documentElement.scrollWidth, innerWidth] }); assert.ok(w[0] <= w[1] + 1 && w[2] <= w[3] + 1, `step ${s}: ${w}`) }
   });
+  await test('phone: the reply to a wrong pick scrolls into view when it would be below the screen', async () => {
+    await go(m, await m.$$eval('.fl-dot', d => d.length - 1)); const { toy } = await state(m), other = await m.evaluate(t => Object.keys(SHADOW3D.TOYS).findLast(n => n !== t), toy), b = await m.$(`.fl-chal [data-toy="${other}"]`);
+    // put the answer buttons at the bottom of what the child can see, just above the search bar
+    await b.evaluate(e => { e.scrollIntoView({ block: 'end', behavior: 'instant' }); scrollBy({ top: 90, behavior: 'instant' }) }); await b.click();
+    await m.waitForFunction(() => { const f = document.querySelector('.fl-chal .fl-fb'), r = f.getBoundingClientRect(); return [r.top + 4, r.bottom - 4].every(y => f.contains(document.elementFromPoint(r.left + 12, y))) }, null, { timeout: 4000 });
+  });
   await test('no page errors on the phone', async () => assert.deepStrictEqual(m.errors, []));
   await m.context().close();
 

@@ -906,6 +906,7 @@ function challenge() {
     b.onclick = () => {
       const good = n === toy && enough(), msg = good ? 'Yes! It is the ' + say(toy) + '. More clues, better answer. Go and look!' : why(n, toy);
       out.textContent = (good ? '\u2713 ' : '\u2717 ') + msg + ' ';
+      out.scrollIntoView({ block: 'nearest' });
       if (!good) return A.sound.miss();
       for (const z of row.children) z.disabled = true;
       A.win(); S.open = true; place({ ...BEHIND, fov: WIDE }); buttons(); describe();
