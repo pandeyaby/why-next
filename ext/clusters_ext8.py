@@ -41,3 +41,5 @@ def extend8(CLUSTERS):
     CLUSTERS[("Empathy & Social Awareness", 3)] = CLUSTERS[("Empathy & Social Awareness", 3)][:-1] + ", and to check what a friend can see and help that friend see it too."
     # wave 108
     CLUSTERS[("Algebra", 5)] = "Your child is learning that each cut across a ribbon makes one more piece, and that a loop of ribbon breaks this rule."
+    # wave 109
+    CLUSTERS[("English Thinking", 5)] = "Your child is learning that swapping two animals in a sentence changes who does the action."
