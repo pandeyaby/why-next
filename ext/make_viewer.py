@@ -85,10 +85,13 @@ res = json.load(open("learn/resources.json"))
 learn = json.dumps({"lessons": lessons, "goals": json.load(open("learn/goals.json")), "resources": res["resources"],
                     "resourcesVerified": res["verifiedOn"]}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 from learn_js import LEARN_JS  # the bundled file list lives in ext/learn_js.py
-learn_js = "".join(open(f"learn/{f}").read() for f in LEARN_JS)
+from learn_js_labs import LAB_PARTS
+# The source of one bundled file, with its extra parts (if any) in front of it.
+part_src = lambda f: "".join(open(f"learn/{p}").read() for p in LAB_PARTS.get(f, ()) + (f,))
+learn_js = "".join(part_src(f) for f in LEARN_JS)
 # Flagship labs are big; the split build lazy-loads each one (plus the shared kit) the first time its lesson opens.
 FLAGS = [f for f in LEARN_JS if f.startswith("flag_") and f != "flag_kit.js"]
-flag_src = {f: open(f"learn/{f}").read() for f in ["flag_kit.js"] + FLAGS}
+flag_src = {f: part_src(f) for f in ["flag_kit.js"] + FLAGS}
 flag_type = {f: re.search(r"VIS\.reg\('([a-z0-9]+)'", flag_src[f]).group(1) for f in FLAGS}
 VISB = [f for f in LEARN_JS if f.startswith("vis_") and f != "vis_core.js"]
 vis_bundle = "".join(open(f"learn/{f}").read() for f in VISB)
