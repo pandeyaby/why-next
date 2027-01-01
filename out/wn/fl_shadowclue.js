@@ -643,7 +643,7 @@ SHADOW3D.flat = (() => {
   }
   return { create };
 })();
-/* Shadow lab 3D engine, part 6 of 6: poses for each named shadow, light lines, clue cards, and touch and mouse handling.
+/* Shadow lab 3D engine, part 6 of 6: poses for each named shadow, light lines, clue cards, the phone layout, and touch and mouse handling.
    The poses are only used to set a scene up. The outline maths in shadow3d_shapes.js still decides what each shadow is called. */
 Object.assign(SHADOW3D, (() => {
   const { WORLD, between, turn, qmul, firstHit } = SHADOW3D, UP = [0, 0, 0, 1], QUARTER = turn([0, 1, 0], Math.PI / 2);
@@ -701,14 +701,37 @@ Object.assign(SHADOW3D, (() => {
     g.fillStyle = lit ? '#2a2118' : '#fff'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText(label, x + pic + (A.narrow ? 11 : 14), y + h / 2 + 1);
     return w + 6;
   }
-  return { POSE, MIXED, sunlines, hands, clueCard };
+
+  // On a phone the picture comes first and stays in view (vis.css, .s3-first) while the question, buttons and answers scroll under it.
+  // The parts are moved in the page, not just drawn in another order, so reading and tab order match what the child sees.
+  function pictureFirst(A, glass, stops) {
+    const wrap = A.stage.parentElement, story = wrap.querySelector('.fl-story'), dots = wrap.querySelector('.fl-top'), phone = matchMedia('(max-width:760px)');
+    const arrange = () => {
+      A.fig.classList.toggle('s3-first', phone.matches);
+      if (phone.matches) { wrap.prepend(glass); wrap.append(dots) } else { A.stage.prepend(glass); story.prepend(dots) }
+    };
+    // The page only scrolls by itself once the child has used the lab, never while the lesson is opening.
+    A.fig.addEventListener('click', () => { A.used = true }, { capture: true, once: true });
+    arrange(); phone.addEventListener('change', arrange); stops.push(() => phone.removeEventListener('change', arrange));
+  }
+  // Keep what the child needs next beside the picture on a phone: the heading of a new step, and always the question or the task.
+  // Waits for the next frame, because the kit adds the question and the task after it has told the lab about them.
+  function keepInView(A, glass) {
+    if (!A.fig.classList.contains('s3-first')) return;
+    requestAnimationFrame(() => {
+      const edge = glass.getBoundingClientRect().bottom, title = A.fig.querySelector('.fl-h'), card = [...A.fig.querySelectorAll('.fl-pred,.fl-task')].pop();
+      if (title.getBoundingClientRect().top < edge) title.scrollIntoView({ block: 'start' });
+      if (card && A.used) card.scrollIntoView({ block: 'nearest' });
+    });
+  }
+  return { POSE, MIXED, sunlines, hands, clueCard, pictureFirst, keepInView };
 })());
 /* Flagship - One shadow can fool you (Waves, Light & Sound, ages 5-7). A real-time 3D garden at sunset.
    A toy stands between the low Sun and a hanging sheet. The child predicts, then turns the toy and walks round the sheet
    to check. A shadow is the outline of a thing as seen from the Sun, so one shadow is one clue, not the answer.
    The 3D engine is in learn/shadow3d_*.js. Without WebGL2 the same steps run on a flat picture. */
 (() => {
-const { TOYS, WORLD, gl, flat, outline, classify, cast, sunlines, stand, projector, turn, qmul, qangle, slerp, basis, POSE, MIXED, hands, clueCard } = SHADOW3D;
+const { TOYS, WORLD, gl, flat, outline, classify, cast, sunlines, stand, projector, turn, qmul, qangle, slerp, basis, POSE, MIXED, hands, clueCard, pictureFirst, keepInView } = SHADOW3D;
 const NAMES = Object.keys(TOYS), STEP = Math.PI / 6;
 const say = n => TOYS[n].name, an = s => 'a ' + s;
 const FRONT = { az: 0, el: .06 }, BEHIND = { az: 2.55, el: .16 }, FROM_SUN = { az: Math.PI, el: WORLD.SUN_EL };
@@ -808,7 +831,7 @@ function describe() {
 }
 function judge() {
   const x = STEPS[A.step]; if (locked() || A.isDone || !x.goal || !x.goal()) return;
-  A.done(x.yay()); describe();
+  A.done(x.yay()); describe(); keepInView(A, glass);
 }
 
 /* ---------- drawing ---------- */
@@ -919,7 +942,7 @@ function challenge() {
 /* ---------- the story ---------- */
 const guess = (n, yes, no) => (A.pred[n] === STEPS[n].predict.ans ? yes : no) + ' ';
 const STEPS = [
- {h:'What is hiding?', p:'The evening Sun shines on a sheet. Something behind it makes a round shadow. Do not look yet. Guess first!',
+ {h:'What is hiding?', p:'The evening Sun shines on a sheet. Something behind it makes a round shadow. Guess before you look!',
   predict:{q:'What is behind the sheet?', opts:['A ball','A can','I need more clues'], ans:2}, task:'Walk round the sheet and look', show:() => play([() => place(BEHIND)]),
   start:() => open('can', POSE.can.circle, FRONT), goal:() => Math.cos(cam.az) < -.45, yay:() => guess(0, 'Good thinking!', 'Now you have seen it.') + 'It is a can. One end points at the Sun, so its shadow is a circle.'},
  {h:'Turn the can', p:'The end of the can points at the Sun. The can blocks the light, so the sheet stays dark there.',
@@ -936,7 +959,7 @@ const STEPS = [
   start:() => open('hat', MIXED, BEHIND), goal:() => Object.values(S.made).some(s => s.size > 1), yay:() => { const [shape, s] = Object.entries(S.made).find(e => e[1].size > 1), [a, b] = [...s]; return 'The ' + say(a) + ' and the ' + say(b) + ' both made ' + an(shape) + '. One shadow could not tell them apart.' }},
  {h:'Challenge', p:'Never look straight at the real Sun. It can hurt your eyes. Look at the shadows instead.', start:() => challenge()}
 ];
-for (const x of STEPS) { x.go = () => { plan = []; x.start() }; x.onPredict = () => { buttons(); A.redraw() } }
+for (const x of STEPS) { x.go = () => { plan = []; x.start() }; x.onPredict = () => { buttons(); keepInView(A, glass); A.redraw() } }
 
 /* ---------- start and stop ---------- */
 function useFlat() {
@@ -961,12 +984,12 @@ function showSpeed() {
   A.every((dt, now) => { n++; ms += S.ms || 0; if (now - from > 1000) { S.fps = n * 1000 / (now - from); readout.textContent = `${S.fps.toFixed(1)} fps, script ${(ms / n).toFixed(2)} ms\n${R.width} x ${R.height}, level ${R.level}\n${R.renderer()}`; n = ms = 0; from = now } return true });
 }
 function init(a) {
-  A = a; glass = view.el('div', { class: 's3-glass' }); A.cv.replaceWith(glass); glass.append(A.cv);
+  A = a; glass = view.el('div', { class: 's3-glass' }); A.cv.replaceWith(glass); glass.append(A.cv); pictureFirst(A, glass, view.stops);
   if (!useGl()) useFlat();
   makeButtons(); gestures(); A.every(tick); A.cv.__S = { S, cam, goal, scene, get R() { return R }, set low(v) { low = v }, get low() { return low } };
   if (/[?&]fps=1/.test(location.search)) showSpeed();
   view.stops.push(() => { gone = true; R.dispose() });
 }
-FK.shell(view, { steps: STEPS, ratio: .6, tall: 1, draw, onStep: buttons, init }).start();
+FK.shell(view, { steps: STEPS, ratio: .6, tall: .75, draw, onStep: () => { buttons(); keepInView(A, glass) }, init }).start();
 });
 })();
