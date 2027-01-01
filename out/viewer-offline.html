@@ -4381,8 +4381,9 @@ Object.assign(SHADOW3D, (() => {
 
   // On a phone the picture comes first and stays in view (vis.css, .s3-first) while the question, buttons and answers scroll under it.
   // The parts are moved in the page, not just drawn in another order, so reading and tab order match what the child sees.
+  const phone = matchMedia('(max-width:760px)');
   function pictureFirst(A, glass, stops) {
-    const wrap = A.stage.parentElement, story = wrap.querySelector('.fl-story'), dots = wrap.querySelector('.fl-top'), phone = matchMedia('(max-width:760px)');
+    const wrap = A.stage.parentElement, story = wrap.querySelector('.fl-story'), dots = wrap.querySelector('.fl-top');
     const arrange = () => {
       A.fig.classList.toggle('s3-first', phone.matches);
       if (phone.matches) { wrap.prepend(glass); wrap.append(dots) } else { A.stage.prepend(glass); story.prepend(dots) }
@@ -4401,14 +4402,14 @@ Object.assign(SHADOW3D, (() => {
       if (card && A.used) card.scrollIntoView({ block: 'nearest' });
     });
   }
-  return { POSE, MIXED, sunlines, hands, clueCard, pictureFirst, keepInView };
+  return { POSE, MIXED, sunlines, hands, clueCard, pictureFirst, keepInView, phone };
 })());
 /* Flagship - One shadow can fool you (Waves, Light & Sound, ages 5-7). A real-time 3D garden at sunset.
    A toy stands between the low Sun and a hanging sheet. The child predicts, then turns the toy and walks round the sheet
    to check. A shadow is the outline of a thing as seen from the Sun, so one shadow is one clue, not the answer.
    The 3D engine is in learn/shadow3d_*.js. Without WebGL2 the same steps run on a flat picture. */
 (() => {
-const { TOYS, WORLD, gl, flat, outline, classify, cast, sunlines, stand, projector, turn, qmul, qangle, slerp, basis, POSE, MIXED, hands, clueCard, pictureFirst, keepInView } = SHADOW3D;
+const { TOYS, WORLD, gl, flat, outline, classify, cast, sunlines, stand, projector, turn, qmul, qangle, slerp, basis, POSE, MIXED, hands, clueCard, pictureFirst, keepInView, phone } = SHADOW3D;
 const NAMES = Object.keys(TOYS), STEP = Math.PI / 6;
 const say = n => TOYS[n].name, an = s => 'a ' + s;
 const FRONT = { az: 0, el: .06 }, BEHIND = { az: 2.55, el: .16 }, FROM_SUN = { az: Math.PI, el: WORLD.SUN_EL };
@@ -4667,7 +4668,7 @@ function init(a) {
   if (/[?&]fps=1/.test(location.search)) showSpeed();
   view.stops.push(() => { gone = true; R.dispose() });
 }
-FK.shell(view, { steps: STEPS, ratio: .6, tall: .75, draw, onStep: () => { buttons(); keepInView(A, glass) }, init }).start();
+FK.shell(view, { steps: STEPS, ratio: .6, get tall() { return phone.matches ? .75 : 1 }, draw, onStep: () => { buttons(); keepInView(A, glass) }, init }).start();
 });
 })();
 /* Flagship - Who does it? Word order in a sentence (English, ages 5-6).

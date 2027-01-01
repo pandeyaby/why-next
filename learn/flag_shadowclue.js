@@ -3,7 +3,7 @@
    to check. A shadow is the outline of a thing as seen from the Sun, so one shadow is one clue, not the answer.
    The 3D engine is in learn/shadow3d_*.js. Without WebGL2 the same steps run on a flat picture. */
 (() => {
-const { TOYS, WORLD, gl, flat, outline, classify, cast, sunlines, stand, projector, turn, qmul, qangle, slerp, basis, POSE, MIXED, hands, clueCard, pictureFirst, keepInView } = SHADOW3D;
+const { TOYS, WORLD, gl, flat, outline, classify, cast, sunlines, stand, projector, turn, qmul, qangle, slerp, basis, POSE, MIXED, hands, clueCard, pictureFirst, keepInView, phone } = SHADOW3D;
 const NAMES = Object.keys(TOYS), STEP = Math.PI / 6;
 const say = n => TOYS[n].name, an = s => 'a ' + s;
 const FRONT = { az: 0, el: .06 }, BEHIND = { az: 2.55, el: .16 }, FROM_SUN = { az: Math.PI, el: WORLD.SUN_EL };
@@ -262,6 +262,6 @@ function init(a) {
   if (/[?&]fps=1/.test(location.search)) showSpeed();
   view.stops.push(() => { gone = true; R.dispose() });
 }
-FK.shell(view, { steps: STEPS, ratio: .6, tall: .75, draw, onStep: () => { buttons(); keepInView(A, glass) }, init }).start();
+FK.shell(view, { steps: STEPS, ratio: .6, get tall() { return phone.matches ? .75 : 1 }, draw, onStep: () => { buttons(); keepInView(A, glass) }, init }).start();
 });
 })();

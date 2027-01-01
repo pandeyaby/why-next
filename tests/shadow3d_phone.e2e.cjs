@@ -41,5 +41,12 @@ async function openLab(browser, options = {}) {
     await n.setViewportSize({ width: 844, height: 390 }); await n.waitForFunction(() => document.querySelector('.fl-stage > .s3-glass') && document.querySelector('.fl-story > .fl-top')); assert.strictEqual((await state(n)).toy, toy);
     assert.deepStrictEqual(n.errors, []); await n.context().close();
   });
+  await test('wider screens keep the big picture beside the story: only a phone gets the lower one', async () => {
+    const d = await openLab(browser), size = () => d.$eval('.fl-cv', c => { const r = c.getBoundingClientRect(); return r.height / r.width });
+    assert.ok(!await d.$('.s3-first'), 'desktop layout'); assert.ok(Math.abs(await size() - 1) < .02, 'the narrow desktop column has a square picture, got ' + await size());
+    await d.setViewportSize({ width: 390, height: 664 }); await d.waitForFunction(() => { const r = document.querySelector('.s3-first .fl-cv')?.getBoundingClientRect(); return r && Math.abs(r.height / r.width - .75) < .02 });
+    await d.setViewportSize({ width: 1200, height: 900 }); await d.waitForFunction(() => { const r = document.querySelector('.fl-stage > .s3-glass .fl-cv')?.getBoundingClientRect(); return r && Math.abs(r.height / r.width - 1) < .02 });
+    assert.deepStrictEqual(d.errors, []); await d.context().close();
+  });
   await browser.close(); console.log(failures ? `${failures} failed` : 'shadow3d phone layout ok'); process.exit(failures ? 1 : 0);
 })();

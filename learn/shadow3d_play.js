@@ -59,8 +59,9 @@ Object.assign(SHADOW3D, (() => {
 
   // On a phone the picture comes first and stays in view (vis.css, .s3-first) while the question, buttons and answers scroll under it.
   // The parts are moved in the page, not just drawn in another order, so reading and tab order match what the child sees.
+  const phone = matchMedia('(max-width:760px)');
   function pictureFirst(A, glass, stops) {
-    const wrap = A.stage.parentElement, story = wrap.querySelector('.fl-story'), dots = wrap.querySelector('.fl-top'), phone = matchMedia('(max-width:760px)');
+    const wrap = A.stage.parentElement, story = wrap.querySelector('.fl-story'), dots = wrap.querySelector('.fl-top');
     const arrange = () => {
       A.fig.classList.toggle('s3-first', phone.matches);
       if (phone.matches) { wrap.prepend(glass); wrap.append(dots) } else { A.stage.prepend(glass); story.prepend(dots) }
@@ -79,5 +80,5 @@ Object.assign(SHADOW3D, (() => {
       if (card && A.used) card.scrollIntoView({ block: 'nearest' });
     });
   }
-  return { POSE, MIXED, sunlines, hands, clueCard, pictureFirst, keepInView };
+  return { POSE, MIXED, sunlines, hands, clueCard, pictureFirst, keepInView, phone };
 })());
