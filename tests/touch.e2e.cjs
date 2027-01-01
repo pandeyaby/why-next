@@ -1,9 +1,12 @@
 // Touch e2e: on a phone profile, every draggable visual (each lesson whose picture has a drag handle, and the
 // card sorter) is dragged with real touch events and must react; swiping over a picture still scrolls the page;
 // pinch-zoom is allowed; and lesson controls are at least 44 × 44 px.
+// It visits every lesson, so scripts/run_e2e.mjs runs it in pieces: WN_SHARD=2/6 takes every 6th lesson from the 2nd. Without it, all lessons.
 const path = require('path'), assert = require('assert');
 const { chromium, devices } = require('playwright');
 const URL = 'file://' + path.resolve(__dirname, '../out/viewer.html') + '?seed=5';
+const SHARD = (process.env.WN_SHARD || '1/1').match(/^([1-9]\d*)\/([1-9]\d*)$/); assert.ok(SHARD && +SHARD[1] <= +SHARD[2], 'WN_SHARD must look like 2/6');
+const mine = list => list.filter((_, i) => i % SHARD[2] === SHARD[1] - 1);
 let failures = 0;
 async function test(name, fn) { try { await fn(); console.log('ok  ', name) } catch (e) { failures++; console.log('FAIL', name, '\n     ', e.message.split('\n').slice(0, 30).join('\n      ')) } }
 async function touchDrag(cdp, x, y, dx, dy) {
@@ -22,7 +25,7 @@ async function touchDrag(cdp, x, y, dx, dy) {
   await p.goto(URL);await p.waitForFunction("window.WN_WARM"); const ids = await p.evaluate(() => Object.keys(LEARN.L)); const dragged = [], none = [];
   await test('every draggable visual responds to a touch drag', async () => {
     const bad = [];
-    for (const id of ids) {
+    for (const id of mine(ids)) {
       await p.evaluate(id => select(id), id); await p.waitForSelector('#vbox .vis');
       // visuals load lazily since 8e3ddf2 and may re-render once: wait for the idle loader, then for the description to hold for 150 ms (some visuals animate, so not the whole markup)
       await p.evaluate(() => window.wnIdle && window.wnIdle());
@@ -39,6 +42,8 @@ async function touchDrag(cdp, x, y, dx, dy) {
       else { const binEl = await p.$('#vbox .vis-bin'); await card.evaluate(e => e.scrollIntoView({ block: 'start' })); await p.evaluate(() => scrollBy(0, -60)); await p.waitForTimeout(50); const bin = await binEl.boundingBox(); const r2 = await card.boundingBox(); if (r2) Object.assign(r, r2); await touchDrag(cdp, r.x + r.width / 2, r.y + r.height / 2, bin.x + bin.width / 2 - r.x - r.width / 2, bin.y + 30 - r.y - r.height / 2);
         const moved = await p.$eval('#vbox .vis-bin', b => b.querySelectorAll('.vis-card').length); if (!moved) bad.push(id + ' (sorter) ' + JSON.stringify([r, bin])); else dragged.push(id) }
     }
+    assert.strictEqual(dragged.length + none.length + bad.length, mine(ids).length, 'every lesson of this piece was visited'); assert.ok(mine(ids).length, 'this piece has lessons');
+    console.log(`      piece ${SHARD[0]}: ${mine(ids).length} of ${ids.length} lessons`);
     console.log(`      touch-dragged ${dragged.length} visuals; ${none.length} have no drag (buttons/sliders only)`); assert.deepStrictEqual(bad, []);
   });
   await test('a straight-down drag on a counter moves it into a group and does not scroll the page', async () => {
@@ -67,7 +72,7 @@ async function touchDrag(cdp, x, y, dx, dy) {
   await test('pinch-zoom is allowed (no maximum-scale or user-scalable=no)', async () => { const m = await p.getAttribute('meta[name=viewport]', 'content'); assert.ok(!/user-scalable\s*=\s*no|maximum-scale/.test(m), m) });
   await test('lesson controls are at least 44 × 44 px', async () => {
     const small = [];
-    for (const id of ids.filter((_, i) => i % 7 === 0)) { await p.evaluate(id => select(id), id); await p.waitForSelector('#vbox .vis'); await p.waitForTimeout(700);
+    for (const id of mine(ids.filter((_, i) => i % 7 === 0))) { await p.evaluate(id => select(id), id); await p.waitForSelector('#vbox .vis'); await p.waitForTimeout(700);
       small.push(...await p.$$eval('.learn button, .learn input, .learn select, .learn .vis-card', es => es.filter(e => { const q = e.getBoundingClientRect(); return q.width && (q.width < 44 || q.height < 44) && !e.closest('svg') && !e.classList.contains('vis-el') }).map(e => (e.textContent || e.className).trim().slice(0, 20)))) }
     assert.deepStrictEqual([...new Set(small)], []);
   });

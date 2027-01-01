@@ -23,7 +23,7 @@ Interactive lessons inside `out/viewer.html`. Clicking a topic opens a Learn pan
 
 **Content review:** see `REVIEW.md`. `readability.py` holds the Flesch–Kincaid targets that the validator enforces.
 
-**Tests:** `npm ci && npx playwright install --only-shell chromium && npm run test:learn` runs `tests/learn.e2e.cjs` (headless Chromium plus an axe-core scan). It also runs as the `learn-e2e` job in CI.
+**Tests:** `npm ci && npx playwright install --only-shell chromium && npm run test:learn` runs every `tests/*.e2e.cjs` (headless Chromium plus an axe-core scan) one after another through `scripts/run_e2e.mjs`; `npm run test:learn -- touch ux` runs just those. CI shares the same tests out over several machines (`learn-e2e-part`), and the `learn-e2e` job is green only when every test ran exactly once and passed. A new test file is picked up by itself.
 
 Content status: the lessons were written and checked by the author, but no teacher has reviewed them yet.
 

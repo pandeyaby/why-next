@@ -36,10 +36,16 @@ jobs:
         env:
           WHYNEXT_SINGLE_FILE: ${{ runner.temp }}/why-next-site.html
         run: sh scripts/check_deterministic.sh
-  learn-e2e:
-    # Headless Chromium tests of the Learn panel across every lesson (about 9-11 min and growing with lessons), including an axe accessibility scan.
+  learn-e2e-part:
+    # Headless Chromium tests of the Learn panel across every lesson, including an axe accessibility scan.
+    # scripts/run_e2e.mjs shares the test files out over these parts. Each part has its own machine, because several tests time animations.
+    # To add a part, extend the list and the number in --part below.
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -48,4 +54,30 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx playwright install --with-deps --only-shell chromium
-      - run: npm run test:learn
+      - run: node scripts/run_e2e.mjs --part=${{ matrix.part }}/6 --out=e2e-part-${{ matrix.part }}.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e2e-part-${{ matrix.part }}
+          path: e2e-part-${{ matrix.part }}.json
+          overwrite: true
+  learn-e2e:
+    # The one result to look at: green only when every part passed and every test ran exactly once.
+    needs: learn-e2e-part
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: e2e-part-*
+          path: e2e-parts
+          merge-multiple: true
+      - run: node scripts/run_e2e.mjs --verify=e2e-parts
+      - name: Every part must have passed
+        if: always()
+        run: test "${{ needs.learn-e2e-part.result }}" = success
