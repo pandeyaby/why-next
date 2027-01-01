@@ -43,3 +43,5 @@ def extend8(CLUSTERS):
     CLUSTERS[("Algebra", 5)] = "Your child is learning that each cut across a ribbon makes one more piece, and that a loop of ribbon breaks this rule."
     # wave 109
     CLUSTERS[("English Thinking", 5)] = "Your child is learning that swapping two animals in a sentence changes who does the action."
+    # wave 110
+    CLUSTERS[("Waves, Light & Sound", 5)] = CLUSTERS[("Waves, Light & Sound", 5)][:-1] + ", and that one shadow is only a clue: turning a thing can change its shadow, and different things can make the same one."

@@ -1,0 +1,145 @@
+{
+  "topicId": "mt_K5xkLytmta",
+  "title": "One shadow can fool you",
+  "audience": "family",
+  "keyIdea": "A shadow shows the outline of a thing from the light's side. A can, a ball and a party hat can all make a circle, so one shadow is only one clue.",
+  "explain": {
+    "kid": [
+      "The Sun shines on a can. The can blocks some of the light. The dark shape left on the sheet is its shadow.",
+      "Point the end of the can at the Sun and the shadow is a circle. Turn the can sideways and the shadow is a rectangle.",
+      "A ball can make a circle too. So can a party hat. One shadow cannot tell you which thing made it. Turn the thing and look for more clues."
+    ],
+    "adult": [
+      "Ages 5 to 7. Light travels in straight lines, so on a sheet that faces the light, a shadow has the outline you would see from the light's side. A shadow leaves out colour, detail and depth.",
+      "A common mistake is to think that a shadow is a small copy of the thing, so a round shadow must come from a ball. Another is to think that every thing has just one shadow. Let your child guess first, then turn the thing to check.",
+      "In the lab the Sun is very low, so its light is almost level and the shadow is about as big as the toy. On the ground, a low Sun gives a long, stretched shadow. A lamp close to a thing makes its shadow bigger. Never let a child look straight at the Sun."
+    ]
+  },
+  "familyTip": "Play 'What is it?' with a torch and a wall. One person hides behind a sheet and holds up a can, a cup or a spoon. The other sees only the shadow and may say 'Turn it!' before each guess. Count how many shadows you need to be sure.",
+  "status": "self-checked",
+  "visual": {
+    "type": "sorter",
+    "caption": "Can this thing make a circle shadow if you turn it the right way?",
+    "opts": {
+      "bins": ["Can make a circle", "Cannot make a circle"],
+      "items": [["A ball", 0], ["A tin can", 0], ["A party hat", 0], ["A shoe box", 1], ["A coin", 0], ["A brick", 1]]
+    }
+  },
+  "lab": {
+    "type": "flagshadowclue",
+    "caption": "Flagship 3D lab: turn a hidden toy in the evening Sun and use its shadows as clues.",
+    "opts": { "step": 0, "first": true }
+  },
+  "practice": [
+    {
+      "type": "mc", "id": "p1",
+      "prompt": "You see a circle shadow on a sheet. What made it?",
+      "choices": ["A ball, for sure", "It could be a ball, a can or a party hat", "A box, for sure"],
+      "answer": 1,
+      "hint": "Think of every toy that is round from one side.",
+      "explain": "A ball, a can and a party hat can all make a circle. One shadow is only one clue."
+    },
+    {
+      "type": "mc", "id": "p2",
+      "prompt": "The end of a can points at the Sun. Its shadow is a circle. You turn the can sideways. What is its shadow now?",
+      "choices": ["A rectangle", "Still a circle", "A triangle"],
+      "answer": 0,
+      "hint": "Think how the can looks from the Sun when it lies on its side.",
+      "explain": "From the Sun you now see the side of the can. Its outline is a rectangle, so the shadow is a rectangle."
+    },
+    {
+      "type": "numeric", "id": "p3",
+      "prompt": "{a} balls and {b} boxes stand in the Sun. You turn each one every way you can. How many of them can make a circle shadow?",
+      "answer": "a",
+      "params": { "a": [2, 6], "b": [1, 5] },
+      "hint": "A box has straight edges on every side. A ball is round from every side.",
+      "explain": "Only the {a} balls can make a circle. A box has straight edges, however you turn it."
+    },
+    {
+      "type": "numeric", "id": "p4",
+      "prompt": "Zara turns a hidden toy. She sees {a} circle shadows and {b} triangle shadows. How many shadows does she see in all?",
+      "answer": "a+b",
+      "params": { "a": [1, 4], "b": [1, 4] },
+      "hint": "Add the circle shadows and the triangle shadows.",
+      "explain": "{a} and {b} make {=a+b}. The toy makes both shapes, so it is not a ball. A ball only makes circles."
+    },
+    {
+      "type": "mc", "id": "p5",
+      "prompt": "You turn a ball round and round in the Sun. What does its shadow on the sheet do?",
+      "choices": ["It turns into a square", "It goes away", "It stays a circle"],
+      "answer": 2,
+      "hint": "Is there any side where a ball does not look round?",
+      "explain": "A ball is round from every side, so its shadow stays a circle however you turn it."
+    }
+  ],
+  "mastery": {
+    "passMark": 3,
+    "draw": 4,
+    "pool": [
+      {
+        "type": "mc", "id": "m1",
+        "prompt": "Which two toys can both make a circle shadow?",
+        "choices": ["A can and a ball", "A box and a brick", "A box and a ball"],
+        "answer": 0,
+        "hint": "Look for toys that are round from at least one side.",
+        "explain": "A can has round ends and a ball is round all over, so both can make a circle."
+      },
+      {
+        "type": "mc", "id": "m2",
+        "prompt": "Ben sees a round shadow and says, 'It must be a ball.' What is the best thing to do next?",
+        "choices": ["Agree, because balls are round", "Ask him to turn the thing and look again", "Say it must be a can"],
+        "answer": 1,
+        "hint": "How could you get one more clue?",
+        "explain": "Turning the thing gives a new shadow and a new clue. If the shape changes, it is not a ball."
+      },
+      {
+        "type": "mc", "id": "m3",
+        "prompt": "A hidden toy makes a circle. Then you turn it and it makes a triangle. Which toy could it be?",
+        "choices": ["A ball", "A box", "A party hat"],
+        "answer": 2,
+        "hint": "The toy must fit both clues, not just one of them.",
+        "explain": "A party hat has a round base and a pointed side. It can make both a circle and a triangle."
+      },
+      {
+        "type": "mc", "id": "m4",
+        "prompt": "Why is there a dark shape on the sheet behind the toy?",
+        "choices": ["The toy blocks the light", "The toy paints the sheet", "The sheet is dirty there"],
+        "answer": 0,
+        "hint": "Think about where the light from the Sun can and cannot go.",
+        "explain": "Light cannot go through the toy. The part of the sheet behind it gets less light, so it looks dark."
+      },
+      {
+        "type": "numeric", "id": "m5",
+        "prompt": "You have {a} toys. {b} of them can make a circle shadow. How many cannot?",
+        "answer": "a-b",
+        "params": { "a": [5, 9], "b": [1, 4] },
+        "hint": "Take the toys that can make a circle away from all the toys.",
+        "explain": "{a} take away {b} is {=a-b}. So {=a-b} toys cannot make a circle."
+      },
+      {
+        "type": "mc", "id": "m6",
+        "prompt": "You look at a toy from just where the Sun is. Can you see the toy's shadow on the sheet?",
+        "choices": ["Yes, all of it", "Only the left half", "No, the toy hides it"],
+        "answer": 2,
+        "hint": "The light that would reach the sheet there is stopped by the toy.",
+        "explain": "From the Sun's place, the toy covers its own shadow. The shadow has the same outline as the toy."
+      },
+      {
+        "type": "numeric", "id": "m7",
+        "prompt": "Mia plays {a} rounds of 'What is it?' She looks at {b} shadows in each round. How many shadows does she look at in all?",
+        "answer": "a*b",
+        "params": { "a": [2, 4], "b": [2, 3] },
+        "hint": "Count {b} shadows for each round, {a} times.",
+        "explain": "{a} rounds with {b} shadows each make {=a*b} shadows. More clues help her to be sure."
+      },
+      {
+        "type": "mc", "id": "m8",
+        "prompt": "A hidden toy makes a rectangle shadow. Can it be a ball?",
+        "choices": ["Yes, if you squash the light", "No, a ball only makes a circle", "Yes, balls make every shape"],
+        "answer": 1,
+        "hint": "Remember what happened when you turned the ball a long way.",
+        "explain": "However you turn a ball, its shadow on the sheet is a circle. So a rectangle tells you it is not a ball."
+      }
+    ]
+  }
+}
