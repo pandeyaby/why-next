@@ -1,0 +1,256 @@
+{
+  "topicId": "mt_ui-1YiZsPA",
+  "title": "Find the missing attempts: survivorship bias",
+  "audience": "learner",
+  "keyIdea": "Successes that are still on show can be real and still give a wrong picture. To judge how well something works, count every attempt, including the ones that failed.",
+  "explain": {
+    "kid": [
+      "A display may show only the things that worked. Looking at those alone can make you think the thing works better than it does. This is called survivorship bias.",
+      "Each item on show can be real. But the failed attempts may have been thrown away or never shown. Before you trust the display, ask how many attempts there were in all.",
+      "Compare designs by checking how many of each design worked out of all that tried. If you cannot find the missing attempts, say you are not sure yet."
+    ],
+    "adult": [
+      "Ages 9 to 10. Survivorship bias is a form of selection bias: conclusions are drawn from the cases that remain, while cases that failed or dropped out are no longer visible.",
+      "A common mistake is to treat a display as complete evidence because each item in it is genuine. Another is to copy a feature shared by successful cases without checking whether failed cases had the same feature.",
+      "Ask your child to name the question being answered. A display of successes can answer 'What is on show now?', but it cannot by itself answer 'How often does this work?'"
+    ]
+  },
+  "familyTip": "Each person launches five paper planes. Show a visitor only the three that flew furthest, and listen to what the visitor says. Then bring out every plane and decide together whether the visitor's view changes.",
+  "status": "self-checked",
+  "visual": {
+    "type": "sorter",
+    "caption": "Which tower attempts help you test whether this tower design is strong? Sort them.",
+    "opts": {
+      "bins": [
+        "Include in the test",
+        "Not part of this test"
+      ],
+      "items": [
+        [
+          "A tower of this design that stood",
+          0
+        ],
+        [
+          "A tower of this design that fell",
+          0
+        ],
+        [
+          "A different design that stood",
+          1
+        ],
+        [
+          "A tower of this design that fell on a second try",
+          0
+        ],
+        [
+          "A different design that fell",
+          1
+        ]
+      ]
+    }
+  },
+  "lab": {
+    "type": "flagsurvivorship",
+    "caption": "Flagship lab: open the harbour display to find the boats that sank.",
+    "opts": {
+      "step": 0
+    }
+  },
+  "practice": [
+    {
+      "type": "mc",
+      "id": "p1",
+      "prompt": "What is survivorship bias?",
+      "choices": [
+        "Judging all attempts from only the ones that remain",
+        "Trying an idea again after it fails",
+        "Counting every attempt in a fair record"
+      ],
+      "answer": 0,
+      "hint": "Think about which attempts are missing from view.",
+      "explain": "Survivorship bias is judging all attempts from only the ones that remain, often the successes."
+    },
+    {
+      "type": "numeric",
+      "id": "p2",
+      "prompt": "A wall shows {a} paintings that won prizes. The club entered {b} other paintings that did not win. How many paintings were entered to give a fair picture of the contest?",
+      "answer": "a+b",
+      "params": {
+        "a": [
+          2,
+          5
+        ],
+        "b": [
+          2,
+          6
+        ]
+      },
+      "hint": "Add the paintings that did not win to the ones on the wall.",
+      "explain": "The full record has {a} + {b} = {=a+b} paintings, because every entry counts."
+    },
+    {
+      "type": "mc",
+      "id": "p3",
+      "prompt": "A video says, 'I asked three famous singers how they started. They all sang at school.' What should you ask before deciding that singing at school makes people famous?",
+      "choices": [
+        "Did the video have good music?",
+        "Did other children sing at school and not become famous?",
+        "Were the three singers happy to talk?"
+      ],
+      "answer": 1,
+      "hint": "The video only asked people who became famous.",
+      "explain": "You need to know about people who sang at school and did not become famous. Famous singers alone cannot tell you how often school singing leads to fame."
+    },
+    {
+      "type": "numeric",
+      "id": "p4",
+      "prompt": "A shop shows {a} clocks that still work. In a full check, {b} more clocks of the same kind are broken. How many clocks must the full check include?",
+      "answer": "a+b",
+      "params": {
+        "a": [
+          3,
+          7
+        ],
+        "b": [
+          1,
+          4
+        ]
+      },
+      "hint": "Include the broken clocks as well as the working ones.",
+      "explain": "{a} working clocks and {b} broken clocks make {=a+b} clocks in the full check."
+    },
+    {
+      "type": "mc",
+      "id": "p5",
+      "prompt": "The park has only old stone buildings from long ago. Mia says, 'People long ago built only with stone.' What is wrong with Mia's idea?",
+      "choices": [
+        "Wooden buildings may have rotted away, so she cannot see them",
+        "Stone buildings are always fake",
+        "Old buildings cannot be made of stone"
+      ],
+      "answer": 0,
+      "hint": "Think about which materials last for a long time.",
+      "explain": "Wooden buildings may have disappeared over time. The stone buildings that remain do not show everything people built."
+    }
+  ],
+  "mastery": {
+    "passMark": 3,
+    "draw": 4,
+    "pool": [
+      {
+        "type": "mc",
+        "id": "m1",
+        "prompt": "An app shows five people who got fit by running at dawn. What would help you check how often this plan works?",
+        "choices": [
+          "Ask those five people again",
+          "Find out about people who tried the plan and stopped",
+          "Choose the person who looks happiest"
+        ],
+        "answer": 1,
+        "hint": "Look for people who tried and are not shown.",
+        "explain": "People who stopped are part of everyone who tried. Their results help give a fair picture."
+      },
+      {
+        "type": "numeric",
+        "id": "m2",
+        "prompt": "{a} red kites flew well. {b} red kites crashed. How many red kites were tried?",
+        "answer": "a+b",
+        "params": {
+          "a": [
+            2,
+            6
+          ],
+          "b": [
+            1,
+            5
+          ]
+        },
+        "hint": "Count the kites that crashed as tries too.",
+        "explain": "{a} + {b} = {=a+b} red kites were tried."
+      },
+      {
+        "type": "mc",
+        "id": "m3",
+        "prompt": "A club keeps records of every plant it grows, even plants that die. Why is this useful?",
+        "choices": [
+          "It makes every plant grow",
+          "It shows only the best plants",
+          "It lets the club see how often its plants really grow"
+        ],
+        "answer": 2,
+        "hint": "Think about what a full record includes.",
+        "explain": "A full record lets the club see how often its plants really grow, because dead plants are counted too."
+      },
+      {
+        "type": "mc",
+        "id": "m4",
+        "prompt": "Harbour A shows 4 wooden boats that arrived. Harbour B shows 3 plastic boats that arrived. Ben says wooden boats arrive more often. Why might Ben be wrong?",
+        "choices": [
+          "He does not know how many boats of each kind were launched",
+          "Four is always less than three",
+          "Plastic boats cannot float"
+        ],
+        "answer": 0,
+        "hint": "Compare arrivals with all the launches of each kind.",
+        "explain": "Ben needs the number launched of each kind. More arrivals on show does not mean a bigger share arrived."
+      },
+      {
+        "type": "mc",
+        "id": "m5",
+        "prompt": "A shelf holds all the trophies won by the school team. Which question can the shelf answer by itself?",
+        "choices": [
+          "How many games did the team lose?",
+          "Which trophies has the team put on the shelf?",
+          "How many other schools tried to win?"
+        ],
+        "answer": 1,
+        "hint": "Match the evidence to the question.",
+        "explain": "The shelf shows which trophies are on it. It does not show lost games or other schools' attempts."
+      },
+      {
+        "type": "numeric",
+        "id": "m6",
+        "prompt": "A class launched {a} model cars. {b} of them reached the finish. How many did not reach the finish?",
+        "answer": "a-b",
+        "params": {
+          "a": [
+            6,
+            10
+          ],
+          "b": [
+            2,
+            5
+          ]
+        },
+        "hint": "Take the cars that finished away from all the cars launched.",
+        "explain": "{a} − {b} = {=a-b} cars did not reach the finish."
+      },
+      {
+        "type": "mc",
+        "id": "m7",
+        "prompt": "A book lists winners who wake up early. An AI tool says, 'This proves that waking up early makes you a winner.' What is the best reply?",
+        "choices": [
+          "Yes, the book lists real winners",
+          "Yes, AI tools check everything",
+          "No: check people who wake up early and do not win"
+        ],
+        "answer": 2,
+        "hint": "The list includes only winners.",
+        "explain": "The book leaves out people who wake up early and do not win. Those people could show that the claim is wrong."
+      },
+      {
+        "type": "mc",
+        "id": "m8",
+        "prompt": "You want to test a new way to grow beans. What is the best plan?",
+        "choices": [
+          "Write down every seed and follow what happens to each",
+          "Photograph only the tallest bean plants",
+          "Count only the plants still alive at the end"
+        ],
+        "answer": 0,
+        "hint": "Start your record before you know the results.",
+        "explain": "Writing down every seed and following each one keeps failed attempts in the record."
+      }
+    ]
+  }
+}
