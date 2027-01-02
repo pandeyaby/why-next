@@ -28,10 +28,10 @@ OPTS = {
     "gaslab": {"n": I, "temp": N, "vol": N}, "reactlab": {"acid": I, "indicator": B}, "wavelab": {"a": N, "f": N, "v": N, "target": L}, "platelab": {"mode": S, "speed": N, "years": N}, "celllab": {"kind": S}, "cyclelab": {"heat": N, "cold": N}, "chainlab": {"chain": L}, "bodylab": {"system": S}, "ecolab": {"prey": S, "pred": S, "food": S, "b": N, "k": N, "d": N, "e": N, "n0": N, "p0": N}, "forcelab": {"f": N, "m": N, "mu": N, "zone": L},
     "formula": {"name": S, "expr": S, "vars": dict, "pic": S, "what": S, "unit": S},
 }
-# Every flagship lab takes one option, its starting step. Register a new lab by adding its name to learn/flag_labs.json
+# Every flagship lab takes its starting step, and "first": true to put the lab before the reading. Register a new lab by adding its name to learn/flag_labs.json
 # (split out of this file on 2026-11-09: the inline list had reached the 20 KB pre-commit limit).
 FLAGS = tuple(json.loads((Path(__file__).resolve().parent / "flag_labs.json").read_text()))
-OPTS.update({k: {"step": I} for k in FLAGS})
+OPTS.update({k: {"step": I, "first": B} for k in FLAGS})
 SAFE_F = re.compile(r"^[x0-9+\-*/(). ]+$")
 SUB = str.maketrans("₀₁₂₃₄₅₆₇₈₉", "0123456789")
 

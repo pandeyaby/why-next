@@ -1,0 +1,232 @@
+{
+  "topicId": "mt_1KMuOnQ0rn",
+  "title": "Each cut makes one more piece",
+  "audience": "family",
+  "keyIdea": "A straight ribbon starts as one piece. Each cut all the way across adds one more piece. A loop is different: its first cut just opens it.",
+  "explain": {
+    "kid": [
+      "Here is one straight ribbon. It is one piece, with no cuts.",
+      "Cut it once and you get two pieces. Cut again and you get three. Each cut makes one more piece.",
+      "A ribbon joined into a loop is not the same. One cut just opens the loop."
+    ],
+    "adult": [
+      "Ages 5 to 6. This lesson links cutting with counting on and taking away. The number of pieces in one straight ribbon is always one more than the number of cuts, wherever the cuts are made.",
+      "A common mistake is to say that three cuts make three pieces, forgetting the piece you started with. Another slip is to use the same rule for a closed loop. The first cut opens a loop without adding a piece.",
+      "Each cut in the lab goes all the way across one piece. Use paper strips and safe scissors with an adult to check the idea at home. The pieces can be any length; this lesson counts them rather than making equal shares."
+    ]
+  },
+  "familyTip": "Let your child plan how to cut a paper strip into four pieces, then help them cut with safe scissors. Swap roles: you make cuts, and your child says how many pieces there will be.",
+  "status": "self-checked",
+  "visual": {
+    "type": "sorter",
+    "caption": "Sort each cut ribbon by how many pieces it has.",
+    "opts": {
+      "bins": [
+        "3 pieces",
+        "4 pieces"
+      ],
+      "items": [
+        [
+          "straight ribbon, 2 cuts",
+          0
+        ],
+        [
+          "ribbon loop, 3 cuts",
+          0
+        ],
+        [
+          "straight ribbon, 3 cuts",
+          1
+        ],
+        [
+          "ribbon loop, 4 cuts",
+          1
+        ]
+      ]
+    }
+  },
+  "lab": {
+    "type": "flagribboncuts",
+    "caption": "Flagship lab: cut and join straight ribbons and ribbon loops.",
+    "opts": {
+      "step": 0
+    }
+  },
+  "practice": [
+    {
+      "type": "mc",
+      "id": "p1",
+      "prompt": "Each cut makes one more piece. You cut one straight ribbon 2 times. How many pieces do you get?",
+      "choices": [
+        "2 pieces",
+        "3 pieces",
+        "4 pieces"
+      ],
+      "answer": 1,
+      "hint": "Start with one piece before you count the cuts.",
+      "explain": "3 pieces. The ribbon starts as 1 piece, and 2 cuts add 2 more pieces."
+    },
+    {
+      "type": "numeric",
+      "id": "p2",
+      "prompt": "You make {a} cuts across one straight ribbon. How many pieces are there?",
+      "answer": "a+1",
+      "params": {
+        "a": [
+          1,
+          8
+        ]
+      },
+      "hint": "Start at 1 and count on for each cut.",
+      "explain": "Start with 1 piece. After {a} cuts, there are {=a+1} pieces."
+    },
+    {
+      "type": "mc",
+      "id": "p3",
+      "prompt": "Mia wants 4 pieces from one straight ribbon. Kit says, 'Make 4 cuts.' Is Kit right?",
+      "choices": [
+        "Yes, each cut makes one whole ribbon",
+        "No, Mia needs 3 cuts",
+        "No, Mia needs 5 cuts"
+      ],
+      "answer": 1,
+      "hint": "Try starting with one piece and add one for each cut.",
+      "explain": "No, Mia needs 3 cuts. One piece and 3 cuts make 4 pieces."
+    },
+    {
+      "type": "numeric",
+      "id": "p4",
+      "prompt": "You need {a} pieces from one straight ribbon. How many cuts do you need?",
+      "answer": "a-1",
+      "params": {
+        "a": [
+          2,
+          9
+        ]
+      },
+      "hint": "You already have one piece before cutting.",
+      "explain": "There is 1 piece at the start, so you need {a} − 1 = {=a-1} cuts."
+    },
+    {
+      "type": "mc",
+      "id": "p5",
+      "prompt": "You cut a ribbon loop once. What do you get?",
+      "choices": [
+        "One open strip",
+        "Two separate pieces",
+        "No pieces"
+      ],
+      "answer": 0,
+      "hint": "The cut opens the place where the ends were joined.",
+      "explain": "One open strip. The first cut opens a loop but leaves it in one piece."
+    }
+  ],
+  "mastery": {
+    "passMark": 3,
+    "draw": 4,
+    "pool": [
+      {
+        "type": "mc",
+        "id": "m1",
+        "prompt": "One straight ribbon has no cuts. How many pieces is it?",
+        "choices": [
+          "No pieces",
+          "One piece",
+          "Two pieces"
+        ],
+        "answer": 1,
+        "hint": "Count the ribbon before you cut it.",
+        "explain": "One piece. The whole ribbon counts as a piece even before any cuts."
+      },
+      {
+        "type": "numeric",
+        "id": "m2",
+        "prompt": "A straight paper strip has {a} cuts across it. How many pieces does it have?",
+        "answer": "a+1",
+        "params": {
+          "a": [
+            2,
+            10
+          ]
+        },
+        "hint": "Add one for the piece you started with.",
+        "explain": "The strip began as 1 piece. With {a} cuts, it has {=a+1} pieces."
+      },
+      {
+        "type": "numeric",
+        "id": "m3",
+        "prompt": "You cut one ribbon loop {a} times. The first cut opens the loop. How many pieces are there now?",
+        "answer": "a",
+        "params": {
+          "a": [
+            1,
+            6
+          ]
+        },
+        "hint": "The first cut of a loop does not add a piece.",
+        "explain": "Cutting this loop {a} times gives {a} pieces, because the first cut only opens it."
+      },
+      {
+        "type": "mc",
+        "id": "m4",
+        "prompt": "Leo cuts a straight ribbon near one end. Ana cuts the same kind of ribbon in the middle. Who gets more pieces?",
+        "choices": [
+          "Leo gets more",
+          "Ana gets more",
+          "Both get the same number"
+        ],
+        "answer": 2,
+        "hint": "Count the cuts, not the lengths of the pieces.",
+        "explain": "Both get the same number: 2 pieces. Where you cut changes the lengths, not how many pieces one cut makes."
+      },
+      {
+        "type": "numeric",
+        "id": "m5",
+        "prompt": "Four friends each need one piece of straight ribbon. How many cuts are needed to cut one ribbon into those pieces?",
+        "answer": 3,
+        "hint": "Think about how many pieces you have before the first cut.",
+        "explain": "3 cuts are needed. The ribbon starts as 1 piece, and 3 cuts make 4 pieces."
+      },
+      {
+        "type": "mc",
+        "id": "m6",
+        "prompt": "A straight ribbon is cut into 3 pieces. You join two of the pieces back together. How many pieces are left?",
+        "choices": [
+          "1 piece",
+          "2 pieces",
+          "3 pieces"
+        ],
+        "answer": 1,
+        "hint": "Joining two pieces turns them into one.",
+        "explain": "2 pieces are left. Joining undoes one cut, so 3 pieces become 2."
+      },
+      {
+        "type": "mc",
+        "id": "m7",
+        "prompt": "Zoe says every ribbon needs 2 cuts to make 3 pieces. Which ribbon shows that Zoe is not always right?",
+        "choices": [
+          "A straight red ribbon",
+          "A straight blue ribbon",
+          "A ribbon joined into a loop"
+        ],
+        "answer": 2,
+        "hint": "Think about what the first cut does to a loop.",
+        "explain": "A ribbon joined into a loop needs 3 cuts to make 3 pieces. The straight-ribbon rule does not fit a loop."
+      },
+      {
+        "type": "numeric",
+        "id": "m8",
+        "prompt": "You want {a} pieces from one straight string. How many cuts should you make?",
+        "answer": "a-1",
+        "params": {
+          "a": [
+            3,
+            10
+          ]
+        },
+        "hint": "Take away the one piece you already have.",
+        "explain": "Make {a} − 1 = {=a-1} cuts to get {a} pieces."
+      }
+    ]
+  }
+}

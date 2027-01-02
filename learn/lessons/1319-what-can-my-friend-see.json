@@ -1,0 +1,252 @@
+{
+  "topicId": "mt_aYolJIex25",
+  "title": "What can my friend see? Help them see it too",
+  "audience": "family",
+  "keyIdea": "You can see a toy and your friend may not. Your friend can see it when nothing is between their eyes and the toy. Move what is in the way, or help your friend move, then ask, \"Can you see it?\"",
+  "explain": {
+    "kid": [
+      "You can see the duck. Can your friend see it too?",
+      "A big box between your friend and the duck hides the duck from your friend. You may still see it.",
+      "Move the box, or help your friend go to a new seat. Then ask, \"Can you see it?\""
+    ],
+    "adult": [
+      "Ages 3 to 4. This lesson practises visual perspective-taking: realising that another person may not see what you can see. Development Matters 2021 describes 3- and 4-year-olds playing with other children and gradually understanding others.",
+      "A common mistake is to think that a friend can see something because you can see it yourself. Another slip is to think that a box hides a toy from everyone. The box only blocks the person who is behind it.",
+      "Read the steps aloud to your child. Let them drag the box, then try moving Pip to another seat. Ask them to point to the space between each friend and the toy. This model looks only at whether something blocks the view."
+    ]
+  },
+  "familyTip": "Put a toy in the middle of the table and sit on different sides with your child and a teddy. Stand a big book up as a wall. Take turns to ask, 'Can you see the toy?' Then let your child help the teddy see it.",
+  "status": "self-checked",
+  "visual": {
+    "type": "sorter",
+    "caption": "Sort each one: who cannot see the toy?",
+    "opts": {
+      "bins": [
+        "Pip cannot see",
+        "Kit cannot see"
+      ],
+      "items": [
+        [
+          "box between Pip and toy",
+          0
+        ],
+        [
+          "box between Kit and toy",
+          1
+        ],
+        [
+          "big book in front of Pip",
+          0
+        ],
+        [
+          "big book in front of Kit",
+          1
+        ]
+      ]
+    }
+  },
+  "lab": {
+    "type": "flagfriendsees",
+    "caption": "Flagship lab: move the box or a friend to see who can see the toy.",
+    "opts": {
+      "step": 0
+    }
+  },
+  "practice": [
+    {
+      "type": "mc",
+      "id": "p1",
+      "prompt": "You can see a ball. A box is between Pip and the ball. Can Pip see the ball?",
+      "choices": [
+        "Yes, because I can see it",
+        "No, the box is in the way",
+        "Yes, balls are always seen"
+      ],
+      "answer": 1,
+      "hint": "Look at what is between Pip and the ball.",
+      "explain": "No, the box is in the way. You can see the ball, but the box hides it from Pip."
+    },
+    {
+      "type": "numeric",
+      "id": "p2",
+      "prompt": "{a} friends sit by a toy. A box hides the toy from {b}. How many of these friends can see the toy?",
+      "answer": "a-b",
+      "params": {
+        "a": [
+          2,
+          5
+        ],
+        "b": [
+          1,
+          1
+        ]
+      },
+      "hint": "Take away the friend who cannot see the toy.",
+      "explain": "{a} friends, and {b} cannot see the toy. So {=a-b} can see it."
+    },
+    {
+      "type": "mc",
+      "id": "p3",
+      "prompt": "Kit cannot see your tower. A big bag is in Kit's way. What helps Kit?",
+      "choices": [
+        "Move the bag away",
+        "Shut your eyes",
+        "Wave at Pip"
+      ],
+      "answer": 0,
+      "hint": "What is between Kit and the tower?",
+      "explain": "Move the bag away. Then nothing is between Kit and the tower."
+    },
+    {
+      "type": "numeric",
+      "id": "p4",
+      "prompt": "You and {a} friends look at a fish bowl. {b} friends move behind a big wall. How many friends can still see the fish?",
+      "answer": "a-b",
+      "params": {
+        "a": [
+          3,
+          6
+        ],
+        "b": [
+          2,
+          2
+        ]
+      },
+      "hint": "Count the friends who are not behind the wall.",
+      "explain": "Take {b} from {a}. That leaves {=a-b}. Your own view does not change what your friends see."
+    },
+    {
+      "type": "mc",
+      "id": "p5",
+      "prompt": "A heavy box hides a book from Pip. What else can Pip do?",
+      "choices": [
+        "Wait for the book to grow",
+        "Cover their eyes",
+        "Go to a new seat"
+      ],
+      "answer": 2,
+      "hint": "Pip can move, even if the box cannot.",
+      "explain": "Go to a new seat. From there, Pip may see the book with nothing in the way."
+    }
+  ],
+  "mastery": {
+    "passMark": 3,
+    "draw": 4,
+    "pool": [
+      {
+        "type": "mc",
+        "id": "m1",
+        "prompt": "A box hides a cup from Kit. You sit on the other side. Nothing is in front of you. Can you see the cup?",
+        "choices": [
+          "No, a box hides it from all",
+          "Yes, my way is clear",
+          "No, Kit has the cup"
+        ],
+        "answer": 1,
+        "hint": "Check the space between you and the cup.",
+        "explain": "Yes, my way is clear. The box hides the cup only from Kit."
+      },
+      {
+        "type": "mc",
+        "id": "m2",
+        "prompt": "Pip says, \"I can see the cake, so you can see it too.\" A big box hides the cake from you. Is Pip right?",
+        "choices": [
+          "Yes, Pip can see the cake",
+          "Yes, everyone sees the same",
+          "No, the box hides it from me"
+        ],
+        "answer": 2,
+        "hint": "Does Pip seeing the cake mean you can see it?",
+        "explain": "No, the box hides it from me. What one person sees may not be what another person sees."
+      },
+      {
+        "type": "mc",
+        "id": "m3",
+        "prompt": "You want to keep a gift as a surprise for Kit. Where do you put a big card?",
+        "choices": [
+          "Between Kit and the gift",
+          "Behind Kit's back",
+          "Under the gift on the floor"
+        ],
+        "answer": 0,
+        "hint": "The card must stop Kit from seeing the gift.",
+        "explain": "Between Kit and the gift. The big card blocks Kit's view."
+      },
+      {
+        "type": "mc",
+        "id": "m4",
+        "prompt": "Your friend moves to a new seat. How can you find out if your friend can see your drawing?",
+        "choices": [
+          "Say, \"I can see it\"",
+          "Ask, \"Can you see it?\"",
+          "Put the drawing away"
+        ],
+        "answer": 1,
+        "hint": "Your friend can tell you what they see.",
+        "explain": "Ask, \"Can you see it?\" Your friend can tell you, and you do not have to guess."
+      },
+      {
+        "type": "mc",
+        "id": "m5",
+        "prompt": "Pip and Kit sit on two sides of a doll. A box is between Pip and the doll. You move the box to an empty side. Who can see the doll?",
+        "choices": [
+          "Only Pip",
+          "Only Kit",
+          "Pip and Kit"
+        ],
+        "answer": 2,
+        "hint": "Is the box still between anyone and the doll?",
+        "explain": "Pip and Kit can both see the doll. The box is no longer in anyone's way."
+      },
+      {
+        "type": "numeric",
+        "id": "m6",
+        "prompt": "{a} children watch a duck. One child has a box in the way. How many children can see the duck?",
+        "answer": "a-b",
+        "params": {
+          "a": [
+            2,
+            5
+          ],
+          "b": [
+            1,
+            1
+          ]
+        },
+        "hint": "One child cannot see. Count the others.",
+        "explain": "{a} take away {b} leaves {=a-b} children who can see the duck."
+      },
+      {
+        "type": "numeric",
+        "id": "m7",
+        "prompt": "{a} friends cannot see a book because of some boxes. You move one box, and now {b} of them can see it. How many still cannot see it?",
+        "answer": "a-b",
+        "params": {
+          "a": [
+            2,
+            5
+          ],
+          "b": [
+            1,
+            1
+          ]
+        },
+        "hint": "Start with the friends who could not see. Take away the friend who can see now.",
+        "explain": "{a} take away {b} is {=a-b}. This many friends still cannot see the book."
+      },
+      {
+        "type": "mc",
+        "id": "m8",
+        "prompt": "You put your hands in front of your eyes. Can Kit, sitting next to you, still see the moon?",
+        "choices": [
+          "No, your hands cover the moon",
+          "No, Kit sees what you see",
+          "Yes, your hands cover your eyes"
+        ],
+        "answer": 2,
+        "hint": "Look at whose eyes are covered by hands.",
+        "explain": "Yes, your hands cover your eyes. Kit's view of the moon is still clear."
+      }
+    ]
+  }
+}

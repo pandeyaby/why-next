@@ -1,0 +1,260 @@
+{
+  "topicId": "mt_OHVeNZ3sU5",
+  "title": "Values and identity",
+  "audience": "learner",
+  "keyIdea": "Values are beliefs about what matters, such as honesty or caring for others. They are part of your identity and help you choose when you cannot do everything at once.",
+  "explain": {
+    "kid": [
+      "Values guide your choices over time. A value, like being honest, is different from a goal, like winning one race. Your values are one part of who you are.",
+      "You can learn values from family, friends, faith, culture and your own life. Two good values can pull you in different ways. Deciding what matters most to you now can help you choose.",
+      "Friends or online groups may push you towards their choice. Pause and ask what you care about, then try to find another option. People can hold different values, and your own values can change as you grow."
+    ],
+    "adult": [
+      "Ages 14 to 16. Shalom Schwartz describes values as beliefs that guide action, and people differ in how important each value is to them. Conflicts bring those priorities into view.",
+      "A common mistake is to assume that two people who name the same values will choose alike. Another slip is to treat the most popular choice as if it must match one's own values.",
+      "The lab's scores are a simple model, not a measure of character. Do not grade a teenager's personal priorities; ask where those priorities came from and what their choice costs."
+    ]
+  },
+  "familyTip": "Plan next weekend together. Each person names two values behind what they want to do and one experience that shaped a value. Then design a plan that respects as many of these as possible, and say what was given up.",
+  "status": "self-checked",
+  "visual": {
+    "type": "sorter",
+    "caption": "Sort each card: is it a lasting value or a goal you can finish?",
+    "opts": {
+      "bins": [
+        "A lasting value",
+        "A goal you can finish"
+      ],
+      "items": [
+        [
+          "Be honest with people",
+          0
+        ],
+        [
+          "Win Saturday's match",
+          1
+        ],
+        [
+          "Treat others fairly",
+          0
+        ],
+        [
+          "Save £50 for a bike",
+          1
+        ],
+        [
+          "Care for my family",
+          0
+        ],
+        [
+          "Finish this novel by Friday",
+          1
+        ]
+      ]
+    }
+  },
+  "lab": {
+    "type": "flagvaluechoices",
+    "caption": "Flagship lab: reorder values, move group pressure and compare plans for a free Saturday.",
+    "opts": {
+      "step": 0
+    }
+  },
+  "practice": [
+    {
+      "type": "mc",
+      "id": "p1",
+      "prompt": "How are values and identity linked?",
+      "choices": [
+        "Values are part of identity and guide the choices you make",
+        "Values are only the goals you finish in a week",
+        "Identity stays fixed, so values can never change"
+      ],
+      "answer": 0,
+      "hint": "Think about what helps describe the person you are.",
+      "explain": "Values are part of identity: they describe what matters to you and guide many choices."
+    },
+    {
+      "type": "numeric",
+      "id": "p2",
+      "prompt": "In a values model, honesty has weight {a}. An action supports honesty with +2 and fairness with +1. Fairness has weight {b}. What is the action's fit score?",
+      "answer": "a*2+b",
+      "params": {
+        "a": [
+          1,
+          3
+        ],
+        "b": [
+          1,
+          3
+        ]
+      },
+      "hint": "Multiply each effect by its weight, then add the results.",
+      "explain": "Honesty gives {a} × 2 and fairness gives {b}. The fit score is {=a*2+b}."
+    },
+    {
+      "type": "mc",
+      "id": "p3",
+      "prompt": "Ali and Bea both value family and freedom. Ali spends the weekend at home; Bea goes travelling alone. What best explains this?",
+      "choices": [
+        "One of them must be lying about their values",
+        "Values never influence what people do",
+        "They may put the same values in a different order"
+      ],
+      "answer": 2,
+      "hint": "People can share values but differ in which value matters most.",
+      "explain": "They may put the same values in a different order, so shared values can still lead to different choices."
+    },
+    {
+      "type": "numeric",
+      "id": "p4",
+      "prompt": "A values model gives your plan {a} points for your own values and {b} extra points for friends' pressure. How many points come from your own values?",
+      "answer": "a",
+      "params": {
+        "a": [
+          2,
+          5
+        ],
+        "b": [
+          1,
+          4
+        ]
+      },
+      "hint": "Leave out the extra points that come from pressure.",
+      "explain": "Only your own values give {a}. The extra {b} points come from your friends' pressure."
+    },
+    {
+      "type": "mc",
+      "id": "p5",
+      "prompt": "Where might a person learn to value caring for others?",
+      "choices": [
+        "Only from school rules",
+        "From family, friends, culture and personal experiences",
+        "Only from an online test"
+      ],
+      "answer": 1,
+      "hint": "Think of the different influences in someone's life.",
+      "explain": "Family, friends, culture and personal experiences can all shape a value such as caring for others."
+    }
+  ],
+  "mastery": {
+    "passMark": 3,
+    "draw": 4,
+    "pool": [
+      {
+        "type": "mc",
+        "id": "m1",
+        "prompt": "Which card names a value rather than a single goal?",
+        "choices": [
+          "Run 5 km on Sunday",
+          "Buy a new sketchbook",
+          "Be fair to other people"
+        ],
+        "answer": 2,
+        "hint": "A value can guide many choices over time.",
+        "explain": "Being fair to other people is a value that can guide many choices; the other cards are goals that can be finished."
+      },
+      {
+        "type": "mc",
+        "id": "m2",
+        "prompt": "Your team wants to hide a mistake to keep a prize. Honesty matters most to you. What is a fitting response?",
+        "choices": [
+          "Say what happened and suggest putting it right",
+          "Hide the mistake because most of the team agrees",
+          "Quit the team without saying anything"
+        ],
+        "answer": 0,
+        "hint": "Check the choice against the value you put first.",
+        "explain": "Saying what happened and suggesting a repair fits honesty, even though the team is pushing another way."
+      },
+      {
+        "type": "numeric",
+        "id": "m3",
+        "prompt": "An action supports family (+1), which has weight {a}. It goes against achievement (−1), which has weight {b}. What fit score does it get from these two values?",
+        "answer": "a-b",
+        "params": {
+          "a": [
+            3,
+            5
+          ],
+          "b": [
+            1,
+            2
+          ]
+        },
+        "hint": "Add the family weight and subtract the achievement weight.",
+        "explain": "The fit score is {a} − {b} = {=a-b}."
+      },
+      {
+        "type": "mc",
+        "id": "m4",
+        "prompt": "Your friend chooses to spend money on a cause you would not choose. Neither choice harms anyone. What is a fair response?",
+        "choices": [
+          "Tell your friend that their values are wrong",
+          "Ask what matters to them and listen, even if you differ",
+          "Make the same choice so you both agree"
+        ],
+        "answer": 1,
+        "hint": "Different people can reasonably rank values differently.",
+        "explain": "Asking what matters to your friend helps you understand their values while leaving you free to hold your own."
+      },
+      {
+        "type": "mc",
+        "id": "m5",
+        "prompt": "You want to help your brother and also finish a project today. What could you try before giving up on one value?",
+        "choices": [
+          "Drop whichever value is less popular",
+          "Wait until someone else decides for you",
+          "Look for a new plan that supports both, at least partly"
+        ],
+        "answer": 2,
+        "hint": "The first options you think of may not be the only ones.",
+        "explain": "A new plan, such as a shorter shared task followed by project time, may support both values at least partly."
+      },
+      {
+        "type": "numeric",
+        "id": "m6",
+        "prompt": "You listed {a} values. Of these, {b} came mostly from your family traditions. The rest came mostly from friends. How many came mostly from friends?",
+        "answer": "a-b",
+        "params": {
+          "a": [
+            4,
+            8
+          ],
+          "b": [
+            1,
+            3
+          ]
+        },
+        "hint": "Subtract the values from family traditions from the total.",
+        "explain": "{a} − {b} = {=a-b} of the values came mostly from friends."
+      },
+      {
+        "type": "mc",
+        "id": "m7",
+        "prompt": "An online quiz says your top value is success. You look back and see that most of your hard choices favoured caring for others. What should you do?",
+        "choices": [
+          "Accept the quiz because it gives a clear result",
+          "Reflect on the mismatch and decide for yourself what matters most",
+          "Stop caring about other people to match the quiz"
+        ],
+        "answer": 1,
+        "hint": "Compare the quiz result with evidence from your own actions.",
+        "explain": "Your choices are evidence too. Reflecting on the mismatch lets you decide for yourself rather than letting a quiz define you."
+      },
+      {
+        "type": "mc",
+        "id": "m8",
+        "prompt": "After joining a new club, you begin to care more about protecting nature. What does this show?",
+        "choices": [
+          "Values and identity can develop through new experiences",
+          "Your earlier values were all meaningless",
+          "Changing a value means you have no identity"
+        ],
+        "answer": 0,
+        "hint": "Think about whether people keep learning from new experiences.",
+        "explain": "Values and identity can develop through new experiences. Changing one priority does not erase the rest of who you are."
+      }
+    ]
+  }
+}

@@ -215,6 +215,10 @@ tr.vis-cue,.vis-el.vis-cue,mark.vis-cue,.vis-wl.vis-cue,canvas.vis-cue{outline:3
 @keyframes vspin{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.vis-spin{animation:none}}
 /* Card sorter on a phone: 3+ boxes in one row make the "Put here" buttons wider than their box (clipped at 360px), so use two columns. */
 @media (max-width:520px){.vis-sort{grid-template-columns:repeat(2,minmax(0,1fr))!important}.vis-binh{overflow-wrap:anywhere}.vis-put{min-width:0;white-space:normal}}
+/* One shadow can fool you: the 3D picture sits under the kit's canvas, which draws the clue cards. */
+.s3-glass{position:relative;align-self:flex-start;max-width:100%}.s3-pic{position:absolute;inset:0;width:100%;height:100%;border-radius:var(--wn-r2,8px)}.s3-glass .fl-cv{position:relative;background:none}
+.s3-row{align-items:center}.s3-row[hidden]{display:none}.s3-row b{min-width:2.8em}.s3-row .lbtn{padding:8px 14px}.s3-note{margin:0}.s3-row~.fl-chal .fl-fb{scroll-margin:110px}
+.s3-fps{margin:0;font-size:.8rem;white-space:pre-wrap;overflow-wrap:anywhere}
 /* Why Next? feedback and progress cues (gentle; off under prefers-reduced-motion) */
 .pring{vertical-align:middle}.pring .pr-bg{fill:none;stroke:#e5e7eb;stroke-width:3}.pring .pr-fg{fill:none;stroke:#7c3aed;stroke-width:3;stroke-linecap:round}.pring .pr-fg.done{stroke:#15803d}
 .qi.ok{animation:fxok .45s ease}.fb.bad{animation:fxno .35s ease}
@@ -640,7 +644,7 @@ html[data-theme] :is(h1,h2,h3,.dom,.fd-title){word-spacing:.05em}
 
 </style></head><body>
 <aside id="side" aria-label="Topics"><header><h1>Why Next?</h1>
-<small>A family-friendly learning map for ages 2–18: what to learn next, and why. <span id="cnt">1,315 lessons · 1,157 topics.</span> <a id="siteLink" href="../index.html" hidden>About Why Next?</a></small>
+<small>A family-friendly learning map for ages 2–18: what to learn next, and why. <span id="cnt">1,322 lessons · 1,163 topics.</span> <a id="siteLink" href="../index.html" hidden>About Why Next?</a></small>
 <button type="button" class="themebtn" id="homeBtn">Find a lab</button>
 <button type="button" class="themebtn" id="themeBtn" aria-pressed="false">Night mode</button>
 <label class="sr" for="q">Search topics</label><input id="q" type="search" placeholder="Search topics, e.g. fractions…" aria-describedby="qcount" autocomplete="off"><span id="qcount" class="sr" role="status" aria-live="polite"></span>
@@ -649,5 +653,5 @@ html[data-theme] :is(h1,h2,h3,.dom,.fd-title){word-spacing:.05em}
 <main id="main"><div id="uxTop"></div><div id="finder"></div><div id="learnHome"></div><div id="detail"></div><div class="card" id="howto"><b>How to use:</b> pick a topic on the left (or search for one) to open its lesson, then see what to learn first and why.
 <details class="howmap"><summary>How to read the map</summary><span class="legend"><span><span class="st h">hard</span> required</span><span><span class="st s">soft</span> helpful</span><span><span class="st b">bridge</span> link from a Why Next? topic into the upstream v1 map</span>
 <span style="color:var(--new)">■ Why Next? topic</span> <span style="color:var(--old)">■ upstream v1 topic</span></span>
-<p class="muted" id="stats">1157 Why Next? topics · 2643 Why Next? edges (615 bridge edges into upstream v1) · 1372 upstream v1 ancestor topics shown for context.</p></details><p style="margin:6px 0 0"><b>New: learn here too.</b> Topics marked <span class="dia" style="color:#7c3aed">◆</span> have a short interactive lesson. Set up a profile to get “learn next” picks.</p><p class="muted" style="font-size:12px;margin-bottom:0">Builds on the Marble Skill Taxonomy v1 © Generative Spark, Inc. (github.com/withmarbleapp/os-taxonomy), used under ODbL 1.0 (database) and CC BY-SA 4.0 (content); this derived dataset is released under the same terms and is not affiliated with or endorsed by Generative Spark, Inc.</p></div></main>
-<script defer src="wn/core.js?v=0bb507cf22"></script><script defer src="wn/learn.js?v=10c1dd93ce"></script><script defer src="wn/app.js?v=581edb9033"></script></body></html>
+<p class="muted" id="stats">1163 Why Next? topics · 2652 Why Next? edges (620 bridge edges into upstream v1) · 1372 upstream v1 ancestor topics shown for context.</p></details><p style="margin:6px 0 0"><b>New: learn here too.</b> Topics marked <span class="dia" style="color:#7c3aed">◆</span> have a short interactive lesson. Set up a profile to get “learn next” picks.</p><p class="muted" style="font-size:12px;margin-bottom:0">Builds on the Marble Skill Taxonomy v1 © Generative Spark, Inc. (github.com/withmarbleapp/os-taxonomy), used under ODbL 1.0 (database) and CC BY-SA 4.0 (content); this derived dataset is released under the same terms and is not affiliated with or endorsed by Generative Spark, Inc.</p></div></main>
+<script defer src="wn/core.js?v=0d6bf79d58"></script><script defer src="wn/learn.js?v=a029c69229"></script><script defer src="wn/app.js?v=581edb9033"></script></body></html>
