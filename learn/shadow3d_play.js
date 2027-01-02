@@ -1,4 +1,4 @@
-/* Shadow lab 3D engine, part 6 of 6: poses for each named shadow, light lines, clue cards, and touch and mouse handling.
+/* Shadow lab 3D engine, part 6 of 6: poses for each named shadow, light lines, clue cards, the phone layout, and touch and mouse handling.
    The poses are only used to set a scene up. The outline maths in shadow3d_shapes.js still decides what each shadow is called. */
 Object.assign(SHADOW3D, (() => {
   const { WORLD, between, turn, qmul, firstHit } = SHADOW3D, UP = [0, 0, 0, 1], QUARTER = turn([0, 1, 0], Math.PI / 2);
@@ -56,5 +56,29 @@ Object.assign(SHADOW3D, (() => {
     g.fillStyle = lit ? '#2a2118' : '#fff'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText(label, x + pic + (A.narrow ? 11 : 14), y + h / 2 + 1);
     return w + 6;
   }
-  return { POSE, MIXED, sunlines, hands, clueCard };
+
+  // On a phone the picture comes first and stays in view (vis.css, .s3-first) while the question, buttons and answers scroll under it.
+  // The parts are moved in the page, not just drawn in another order, so reading and tab order match what the child sees.
+  const phone = matchMedia('(max-width:760px)');
+  function pictureFirst(A, glass, stops) {
+    const wrap = A.stage.parentElement, story = wrap.querySelector('.fl-story'), dots = wrap.querySelector('.fl-top');
+    const arrange = () => {
+      A.fig.classList.toggle('s3-first', phone.matches);
+      if (phone.matches) { wrap.prepend(glass); wrap.append(dots) } else { A.stage.prepend(glass); story.prepend(dots) }
+    };
+    // The page only scrolls by itself once the child has used the lab, never while the lesson is opening.
+    A.fig.addEventListener('click', () => { A.used = true }, { capture: true, once: true });
+    arrange(); phone.addEventListener('change', arrange); stops.push(() => phone.removeEventListener('change', arrange));
+  }
+  // Keep what the child needs next beside the picture on a phone: the heading of a new step, and always the question or the task.
+  // Waits for the next frame, because the kit adds the question and the task after it has told the lab about them.
+  function keepInView(A, glass) {
+    if (!A.fig.classList.contains('s3-first')) return;
+    requestAnimationFrame(() => {
+      const edge = glass.getBoundingClientRect().bottom, title = A.fig.querySelector('.fl-h'), card = [...A.fig.querySelectorAll('.fl-pred,.fl-task')].pop();
+      if (title.getBoundingClientRect().top < edge) title.scrollIntoView({ block: 'start' });
+      if (card && A.used) card.scrollIntoView({ block: 'nearest' });
+    });
+  }
+  return { POSE, MIXED, sunlines, hands, clueCard, pictureFirst, keepInView, phone };
 })());

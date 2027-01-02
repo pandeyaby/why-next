@@ -19,6 +19,21 @@ const SCREENS = [['desktop', { viewport: { width: 1280, height: 900 } }], ['iPho
     p.on('pageerror', e => errors.push(e.message)); await p.goto(BASE + '?seed=3' + hash); await p.waitForSelector('#learn .lhead'); return { ctx, p, errors };
   };
   const topOf = (p, sel) => p.evaluate(s => Math.round(document.querySelector(s).getBoundingClientRect().top), sel);
+  /* Notes where the lesson title is on every frame. Looking once is not enough: a late scroll can move a title that was in place a moment ago. */
+  const watchTitle = p => p.evaluate(() => {
+    const seen = window.__title = { path: [], still: 0 };
+    const look = () => { const h = document.querySelector('#dcard h2'), y = h && Math.round(h.getBoundingClientRect().top); if (y === seen.path.at(-1)) seen.still++; else { seen.path.push(y); seen.still = 0 } requestAnimationFrame(look) }; look();
+  });
+  /* Waits until the lesson has loaded in full and the title has not moved for 60 frames and half a second, then checks that it is at the top.
+     On a phone the button to the lab must be in full view too, with nothing on top of it. */
+  const titleStays = async (p, vp) => {
+    await p.waitForFunction(() => window.WN_WARM && document.querySelector('#learn .ux-lab, #dcard .ux-lab') && !/Loading (the lesson|the lab|details)/.test(document.getElementById('dcard').innerText + document.getElementById('learn').innerText));
+    await p.evaluate(() => { window.__title.still = 0 }); await p.waitForTimeout(500); await p.waitForFunction(() => window.__title.still > 60);
+    const { y, path, jump } = await p.evaluate(() => { const r = document.querySelector('.ux-lab').getBoundingClientRect(), hit = y => document.elementFromPoint(r.x + r.width / 2, y)?.className || '';
+      return { y: document.querySelector('#dcard h2').getBoundingClientRect().top, path: __title.path, jump: { top: r.top, height: r.height, clear: [r.top + 3, r.bottom - 3].every(v => hit(v).includes('ux-lab')) } } });
+    assert.ok(y > -5 && y < 200, `the title ended at y=${Math.round(y)}; it went ${path.join(' -> ')}`);
+    if (vp !== 'desktop') assert.ok(jump.top > y && jump.clear && jump.height >= 44, 'Jump to the lab is not in full view: ' + JSON.stringify(jump));
+  };
 
   for (const [vp, opts] of SCREENS) {
     await test(`${vp}: a first visit starts at the welcome question, not in the middle of a lesson`, async () => {
@@ -33,8 +48,27 @@ const SCREENS = [['desktop', { viewport: { width: 1280, height: 900 } }], ['iPho
       await first.ctx.close(); await ctx.close();
     });
     await test(`${vp}: picking a topic from the list shows its lesson at the top`, async () => {
-      const { ctx, p } = await openPage(opts); if (vp !== 'desktop') await p.click('#sheetBtn');
-      await p.click('#list .item >> nth=6'); await p.waitForFunction(() => { const y = document.querySelector('#dcard h2').getBoundingClientRect().top; return y > -5 && y < 200 }); await ctx.close();
+      const { ctx, p } = await openPage(opts); if (vp !== 'desktop') await p.click('#sheetBtn'); await watchTitle(p);
+      await p.click('#list .item >> nth=6'); await titleStays(p, vp); await ctx.close();
+    });
+    await test(`${vp}: a link to a topic opens with its title at the top`, async () => {
+      const { ctx, p } = await openPage(opts, '#t=mt_x68PoRveI0'); await watchTitle(p); await titleStays(p, vp); await ctx.close();
+    });
+    await test(`${vp}: the title stays at the top when the lesson arrives late, and after the screen gets wider and narrow again`, async () => {
+      const { ctx, p } = await openPage(opts); await p.waitForFunction('window.WN_WARM'); await watchTitle(p);
+      /* the longest title, in a lesson with a lab, as if its file had not loaded yet; the page then redraws it the way a slow connection would */
+      const id = await p.evaluate(() => Object.keys(LEARN.L).filter(i => LEARN.L[i].lab && N.has(i)).sort((a, b) => N.get(b).n.length - N.get(a).n.length)[0]);
+      await p.evaluate(id => { const real = LEARN.L[id], load = WN.lbload; LEARN.L[id] = { ...real, _lz: 1 }; WN.lbload = () => new Promise(r => { window.__arrive = () => { LEARN.L[id] = real; WN.lbload = load; r() } }); select(id, true) }, id);
+      await p.waitForSelector('#lzwait'); assert.strictEqual(await p.$('.ux-lab'), null); await p.evaluate(() => __arrive()); await titleStays(p, vp);
+      if (vp !== 'desktop') { const { width, height } = opts.viewport; await p.setViewportSize({ width: 900, height: width }); await p.waitForFunction(() => document.querySelector('#learn .lhead > .ux-lab')); await p.setViewportSize({ width, height }); await p.waitForFunction(() => document.querySelector('#dcard h2 + .ux-lab')) }
+      assert.strictEqual(await p.$$eval('.ux-lab', b => b.length), 1); await p.click('.ux-lab'); assert.ok(await p.evaluate(() => document.getElementById('lbox').contains(document.activeElement)), 'the button goes to the lab'); await ctx.close();
+    });
+    await test(`${vp}: the button to the lab keeps its focus when the topic's details arrive late`, async () => {
+      const { ctx, p } = await openPage(opts); await p.waitForFunction('window.WN_WARM');
+      await p.evaluate(() => { const has = WN.has, load = WN.load; WN.has = () => false; WN.load = () => new Promise(r => { window.__arrive = () => { WN.has = has; WN.load = load; load(needFor(sel)).then(r) } });
+        select(DATA.nodes.find(n => n.id !== sel && FINDER.hasLab(n.id) && !LEARN.L[n.id]._lz).id, true) });
+      await p.waitForSelector('.ux-lab'); assert.match(await p.textContent('#dtree'), /Loading/); await p.focus('.ux-lab'); await p.evaluate(() => { window.__drawn = document.getElementById('dopens') || document.querySelector('#dcard .teach'); __arrive() });
+      await p.waitForFunction(() => !__drawn.isConnected); assert.ok(await p.evaluate(() => document.activeElement.classList.contains('ux-lab')), 'focus was lost when the details were drawn'); await ctx.close();
     });
   }
   await test('a long prerequisite chain stays inside its card, clear of what comes next', async () => {
