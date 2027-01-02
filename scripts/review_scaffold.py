@@ -9,7 +9,8 @@ Usage (from repo root):
   python3 scripts/review_scaffold.py LESSON.json                # print the scaffold
   python3 scripts/review_scaffold.py LESSON.json --browser      # rebuild the viewer, run walk.cjs, fill accessibility
   python3 scripts/review_scaffold.py LESSON.json --walk FILE    # same, from a saved walk.cjs result ("-" reads stdin)
-  python3 scripts/review_scaffold.py LESSON.json --write        # save it, keeping everything a reviewer wrote
+  python3 scripts/review_scaffold.py LESSON.json --write        # save it; entries already filled in are kept
+  python3 scripts/review_scaffold.py LESSON.json --write --refresh   # also re-measure entries this script filled in
 
 A measured pass scores 9 (the bar), never 10. A failed gate scores 0. Anything not measured stays null, and
 lesson_pipeline.py rejects a null score, so a scaffold cannot pass review until a reviewer fills in the rest.
@@ -32,7 +33,7 @@ import lesson_pipeline as lp  # noqa: E402
 from readability import TARGETS, fk_grade  # noqa: E402
 
 PASS_SCORE, FAIL_SCORE = 9, 0
-# Evidence prefixes also mark an entry as this script's own, so a re-run can refresh it.
+# Evidence prefixes also mark an entry as this script's own, so --refresh knows what it may replace.
 PASS_MARK, FAIL_MARK = "Measured: ", "Gate failed: "
 
 
@@ -108,14 +109,15 @@ def measure_accessibility(lesson, path, walk):
     src = lp.lab_file((lesson.get("lab") or {}).get("type", ""))
     if not src:
         return failed(["lab: no flagship lab source found"]), ""
-    views = {name: walk.get(name) for name in ("desktop", "phone")}
-    if walk.get("crash") or not all(isinstance(v, dict) and isinstance(v.get("axe"), list) for v in views.values()):
-        return blank(), f"the browser walk did not finish: {walk.get('crash') or 'axe results are missing'}"
+    views = {name: walk[name] for name in ("desktop", "phone")
+             if isinstance(walk.get(name), dict) and isinstance(walk[name].get("axe"), list)}
     problems = [f"axe found {', '.join(sorted(set(map(str, v['axe']))))} on {name}" for name, v in views.items() if v["axe"]]
     if "aria-label" not in src.read_text():
         problems.append(f"{src.name} has no live aria-label description of the canvas")
     if problems:
         return failed(problems), ""
+    if walk.get("crash") or len(views) < 2:
+        return blank(), f"the browser walk did not finish: {walk.get('crash') or 'axe results are missing'}"
     if walk.get("ok") is not True:
         return blank(), "axe is clean, but the browser gate failed for another reason (see its tasks, challenge and errors)"
     return passed(f"{src.name} on desktop and iPhone 13: axe (WCAG 2.1 AA) found no violations in either theme, Show me "
@@ -142,16 +144,20 @@ def measure(lesson, path, walk=None):
 
 # ---------------- combining with an existing review ----------------
 
-def is_replaceable(entry):
-    """True for a blank entry or one this script wrote and nobody has re-scored since."""
+def is_blank(entry):
+    return entry.get("score") is None and not str(entry.get("evidence") or "").strip()
+
+
+def is_scaffolded(entry):
+    """True if this script wrote the entry and nobody has re-scored it. Edited wording cannot be detected."""
     score, evidence = entry.get("score"), str(entry.get("evidence") or "")
-    return ((score is None and not evidence.strip())
-            or (score == PASS_SCORE and evidence.startswith(PASS_MARK))
+    return ((score == PASS_SCORE and evidence.startswith(PASS_MARK))
             or (score == FAIL_SCORE and evidence.startswith(FAIL_MARK)))
 
 
-def build_review(entries, existing=None):
-    """Merge measured entries into an existing review. Returns (review, notes); a reviewer's own entries always win."""
+def build_review(entries, existing=None, refresh=False):
+    """Merge measured entries into an existing review. Returns (review, notes). Filled-in entries are kept;
+    refresh=True replaces the ones this script wrote."""
     review, notes = dict(existing or {}), []
     old = review.get("scores", {})
     scores = {}
@@ -160,12 +166,14 @@ def build_review(entries, existing=None):
         if prev is not None and not isinstance(prev, dict):
             notes.append(f"{name}: dropped a malformed entry ({prev!r})")
             prev = None
-        if prev is None or (name in MEASURES and is_replaceable(prev)):
+        if prev is None or is_blank(prev) or (refresh and name in MEASURES and is_scaffolded(prev)):
             scores[name] = new
             continue
         scores[name] = prev
         if new["score"] == FAIL_SCORE:
-            notes.append(f"{name}: kept the reviewer's entry, but {new['evidence']}")
+            notes.append(f"{name}: kept the saved entry, but {new['evidence']}")
+        elif is_scaffolded(prev) and new["score"] is not None and new != prev:
+            notes.append(f"{name}: kept the saved entry, but it measures differently now; --refresh replaces it")
     scores.update({name: entry for name, entry in old.items() if name not in scores})
     review["scores"] = scores
     review.setdefault("sources", [])
@@ -251,6 +259,8 @@ def main(argv=None):
     source.add_argument("--walk", metavar="FILE", help="saved output of scripts/pipeline/walk.cjs for this lesson, or -")
     source.add_argument("--browser", action="store_true", help="rebuild the viewer and run walk.cjs now")
     ap.add_argument("--write", action="store_true", help="save to learn/pipeline/reviews/<topicId>.json")
+    ap.add_argument("--refresh", action="store_true",
+                    help="replace entries this script filled in earlier (loses any edits made to their wording)")
     args = ap.parse_args(argv)
     try:
         lesson = load_lesson(args.lesson)
@@ -260,7 +270,7 @@ def main(argv=None):
     except InputError as e:
         print(f"review_scaffold: {e}", file=sys.stderr)
         return 2
-    review, merge_notes = build_review(entries, existing)
+    review, merge_notes = build_review(entries, existing, args.refresh)
     text = json.dumps(review, indent=1, ensure_ascii=False) + "\n"
     if args.write:
         target.write_text(text, encoding="utf-8")

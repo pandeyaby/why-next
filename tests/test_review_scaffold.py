@@ -129,7 +129,8 @@ class ScaffoldTest(unittest.TestCase):
 
     def test_accessibility_needs_a_clean_finished_walk(self):
         cases = [(None, None), (walk(), 9), (walk(ok=False, axe=["color-contrast"]), 0), (walk(ok=False), None),
-                 ({"ok": False, "id": "mt_own", "crash": "Timeout"}, None), ({"ok": True, "id": "mt_own"}, None)]
+                 ({"ok": False, "id": "mt_own", "crash": "Timeout"}, None), ({"ok": True, "id": "mt_own"}, None),
+                 ({"ok": False, "id": "mt_own", "crash": "Timeout", "desktop": {"axe": ["label"]}}, 0)]
         for result, want in cases:
             self.assertEqual(self.scores(walk_result=result)["accessibility"]["score"], want, result)
         (self.root / "learn/flag_own.js").write_text("VIS.reg('flagown', () => 0)")
@@ -141,7 +142,21 @@ class ScaffoldTest(unittest.TestCase):
         self.assertIn("mt_other", err)
         self.assertFalse(self.review.exists())
 
-    def test_rerun_keeps_reviewer_work_and_refreshes_its_own(self):
+    def test_rerun_never_touches_filled_entries_unless_asked(self):
+        self.run_cli("--write", walk_result=walk())
+        review = json.loads(self.review.read_text())
+        review["scores"]["no_filler"]["evidence"] += " I also read every sentence aloud."
+        self.review.write_text(json.dumps(review))
+        longer = lesson()
+        longer["explain"]["kid"].append("Watch it go.")
+        self.save(longer)
+        _, _, err = self.run_cli("--write")
+        self.assertEqual(json.loads(self.review.read_text())["scores"], review["scores"])
+        self.assertIn("readability: kept the saved entry, but it measures differently now", err)
+        self.run_cli("--write", "--refresh")
+        self.assertNotEqual(json.loads(self.review.read_text())["scores"]["readability"], review["scores"]["readability"])
+
+    def test_refresh_keeps_reviewer_work(self):
         self.run_cli("--write", walk_result=walk())
         review = json.loads(self.review.read_text())
         mine = {"score": 9, "evidence": "Checked against a named physics syllabus."}
@@ -150,7 +165,7 @@ class ScaffoldTest(unittest.TestCase):
         review.update(sources=["A named source"], northStar="Pillar 1")
         self.review.write_text(json.dumps(review))
         self.save(lesson(familyTip="Let's explore the ramp."))
-        code, _, err = self.run_cli("--write")
+        code, _, err = self.run_cli("--write", "--refresh")
         after = json.loads(self.review.read_text())
         self.assertEqual(code, 1)
         self.assertEqual((after["scores"]["accuracy"], after["scores"]["lab_distinct"]), (mine, lowered))
@@ -166,7 +181,7 @@ class ScaffoldTest(unittest.TestCase):
         self.save(lesson(familyTip="Let's explore the ramp."))
         code, out, err = self.run_cli()
         self.assertEqual((code, json.loads(out)["scores"]["no_filler"]), (1, mine))
-        self.assertIn("no_filler: kept the reviewer's entry, but Gate failed", err)
+        self.assertIn("no_filler: kept the saved entry, but Gate failed", err)
 
     def test_unusable_saved_review_is_not_overwritten(self):
         for junk in ("{not json", "[]", '{"scores": []}', '{"scores": {}, "sources": "one"}'):

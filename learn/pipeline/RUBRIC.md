@@ -27,7 +27,7 @@ which pillar the lesson serves (mental models, epistemic independence, agency/ta
 Start with `python3 scripts/review_scaffold.py LESSON.json --browser --write`. It fills **lab_distinct**, **readability**,
 **no_filler** and **accessibility** from the gates and leaves everything else `null` for the reviewer, which the pipeline
 rejects until it is filled in. Its 9 covers only what its evidence says was measured: lower it if the lesson falls short of
-the wording below. It never changes an entry a reviewer wrote.
+the wording below. A re-run keeps every filled-in entry; `--refresh` re-measures the ones the script wrote.
 
 - **accuracy**: every number, definition and rule checked against a named source; no simplification that is wrong.
 - **misconceptions**: the predictions and challenge feedback target the real, documented mistakes for this topic.
