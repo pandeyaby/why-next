@@ -24,6 +24,8 @@ jobs:
         working-directory: out/merged
       - name: Schema check
         run: python3 ext/check_schema.py
+      - name: Viewer bundle freshness (fail fast before lesson walk)
+        run: python3 scripts/check_viewer_fresh.py
       - name: Lessons validator (schema, content checks, viewer bundle)
         run: python3 learn/validate_lessons.py
       - name: Graph and lesson invariants (plus retained counterexample fixtures)

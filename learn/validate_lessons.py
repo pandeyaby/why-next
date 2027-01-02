@@ -2,11 +2,23 @@
 
 Run from the repo root: python3 learn/validate_lessons.py
 """
-import glob, itertools, json, math, os, re, subprocess, sys, tempfile
+import glob, json, os, sys
 import jsonschema
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from lesson_checks import errors, err, check_lesson, fmt
+
+# Fail fast on a stale viewer bundle before the ~30s lesson walk (shift-left for
+# commits that edit learn/flag_*.js without re-running make_viewer.py).
+# scripts/check_viewer_fresh.py is the same check for gather_and_check / CI.
+_scripts = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts")
+if _scripts not in sys.path:
+    sys.path.insert(0, _scripts)
+from check_viewer_fresh import check as check_viewer_fresh  # noqa: E402
+for path, msg in check_viewer_fresh():
+    err(path, msg)
+if errors:
+    print("\n".join("FAIL " + e for e in errors)); sys.exit(1)
 
 schema = json.load(open("learn/lesson.schema.json"))
 topics = {t["id"]: t for t in json.load(open("out/merged/data/topics.json"))["topics"]}
@@ -28,17 +40,6 @@ for name, key in (("resources", "resources"), ("goals", "goals"), ("goals", "ban
     for r in d[key]:
         if name == "resources" and not r["url"].startswith("https://"): err(f"learn/{name}.json", f"non-https url {r['url']}")
         if key == "goals" and r["target"] and r["target"] not in topics: err(f"learn/{name}.json", f"unknown target {r['target']}")
-
-# the viewer (split build in out/viewer.html + out/wn/, and out/viewer-offline.html) must match a fresh build
-if not errors:
-    with tempfile.TemporaryDirectory() as tmp:
-        subprocess.run([sys.executable, "ext/make_viewer.py"], check=True, stdout=subprocess.DEVNULL, env={**os.environ, "WHYNEXT_VIEWER_DIR": tmp})
-        rel = lambda root: sorted(os.path.relpath(f, root) for f in glob.glob(f"{root}/viewer*.html") + glob.glob(f"{root}/wn/*.js"))
-        if rel(tmp) != rel("out"):
-            err("out/wn", "file list out of date; run python3 ext/make_viewer.py and commit")
-        for f in rel(tmp):
-            if not os.path.exists(f"out/{f}") or open(f"{tmp}/{f}", "rb").read() != open(f"out/{f}", "rb").read():
-                err(f"out/{f}", "out of date; run python3 ext/make_viewer.py and commit"); break
 
 if errors:
     print("\n".join("FAIL " + e for e in errors)); sys.exit(1)
