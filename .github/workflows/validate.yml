@@ -32,6 +32,8 @@ jobs:
         run: node site/build/test_infer.cjs
       - name: Guide eval cases + lesson finder (offline, no API)
         run: node scripts/eval/guide_eval.mjs --offline
+      - name: Review scaffold tests
+        run: python3 tests/test_review_scaffold.py
       - name: Deterministic build check
         env:
           WHYNEXT_SINGLE_FILE: ${{ runner.temp }}/why-next-site.html

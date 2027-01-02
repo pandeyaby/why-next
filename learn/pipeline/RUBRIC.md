@@ -23,6 +23,12 @@ which pillar the lesson serves (mental models, epistemic independence, agency/ta
 
 ## Review (`learn/pipeline/reviews/<topicId>.json`)
 `{"scores": {criterion: {"score": 0-10, "evidence": "..."}}, "sources": ["..."]}`. Score honestly; a 9 needs evidence.
+
+Start with `python3 scripts/review_scaffold.py LESSON.json --browser --write`. It fills **lab_distinct**, **readability**,
+**no_filler** and **accessibility** from the gates and leaves everything else `null` for the reviewer, which the pipeline
+rejects until it is filled in. Its 9 covers only what its evidence says was measured: lower it if the lesson falls short of
+the wording below. It never changes an entry a reviewer wrote.
+
 - **accuracy**: every number, definition and rule checked against a named source; no simplification that is wrong.
 - **misconceptions**: the predictions and challenge feedback target the real, documented mistakes for this topic.
 - **lab_distinct**: the lab is about this topic's own mechanism; it could not be reused for another topic by changing labels.
