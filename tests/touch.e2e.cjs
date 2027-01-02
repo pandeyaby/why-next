@@ -55,7 +55,7 @@ async function touchDrag(cdp, x, y, dx, dy) {
   });
   await test('swiping up over a picture scrolls the page', async () => {
     await p.evaluate(() => select('mt_iHEB0g_nCc')); await p.waitForSelector('#vbox .vis-svg');
-    // on phones select() scrolls the detail into view and, 80 ms later, UX.revealHead() may scroll again; if that lands after the picture is
+    // on phones select() scrolls the detail into view a moment later; if that lands after the picture is
     // positioned, the picture moves off screen and the swipe starts on the reel thumbnail above it (flaky 'page did not scroll').
     // Wait until the scroll position has held still for 500 ms before positioning. What is asserted below is unchanged.
     await p.evaluate(() => { window.__swipeScroll = null });

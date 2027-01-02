@@ -61,18 +61,21 @@ function onClick(e){const b=e.target.closest('button');if(!b||!b.closest('#uxTop
  if(b.dataset.ux==='skip'){put(ONB,'skip');render()}}
 
 // ---------- in a lesson: jump to the lab, and predict-then-reveal when there is no lab ----------
-let landing=0;   // while a link or card is landing on the lab, nothing else moves the page
-const INPUT=['wheel','touchstart','pointerdown','keydown'];let touched=0;   // when the learner last scrolled, tapped or typed
-INPUT.forEach(t=>addEventListener(t,()=>{touched=performance.now()},{capture:true,passive:true}));
-/* since: when the topic was picked. A late reveal must not move a learner who has already started to look around. */
-function revealHead(since){const h=document.documentElement.classList;if(landing||touched>since||h.contains('wn-home')||document.documentElement.classList.contains('wn-sheet'))return;
- const lab=document.querySelector('#learn .ux-lab')||document.querySelector('#learn .lhead'),side=document.getElementById('side');
- if(!lab)return;const r=lab.getBoundingClientRect(),cut=side&&getComputedStyle(side).position==='fixed'?side.getBoundingClientRect().top:innerHeight;
- if(r.bottom>cut-8)scrollBy(0,Math.ceil(r.bottom-(cut-8)));else if(r.top<8)scrollBy(0,Math.ceil(r.top-8))}
-function labJump(root){const lb=document.getElementById('lbox'),hd=root.querySelector('.lhead');if(!lb||!hd||hd.querySelector('.ux-lab'))return;
- const b=document.createElement('button');b.type='button';b.className='lbtn sm ux-lab';b.textContent='Jump to the lab';
- b.onclick=()=>{lb.scrollIntoView({block:'start'});const f=lb.querySelector('button,input,select,[tabindex]');(f||lb).focus({preventScroll:true})};hd.appendChild(b);
- requestAnimationFrame(()=>revealHead())}
+let landing=0;   // the landing on a lab that is under way; a newer one, or any input, ends it
+const INPUT=['wheel','touchstart','pointerdown','keydown'];
+const PHONE=matchMedia('(max-width:760px)');
+function jumpToLab(){const lab=document.getElementById('lbox');if(!lab)return;
+ lab.scrollIntoView({block:'start'});(lab.querySelector('button,input,select,[tabindex]')||lab).focus({preventScroll:true})}
+/* On a phone the button sits right under the lesson title, so a picked topic shows both without scrolling the page: the
+   description between the title and the Learn card is often taller than the screen. On wider screens it is in the Learn card.
+   Runs again each time the title card or the Learn card is redrawn. */
+function placeJump(){
+ const head=document.querySelector('#learn .lhead'),title=document.querySelector('#dcard h2');
+ if(!head||!document.getElementById('lbox'))return;
+ let b=document.querySelector('#detail .ux-lab');
+ if(!b){b=document.createElement('button');b.type='button';b.className='lbtn sm ux-lab';b.textContent='Jump to the lab';b.onclick=jumpToLab}
+ if(PHONE.matches&&title){if(b.previousElementSibling!==title)title.after(b)}
+ else if(b.parentElement!==head)head.appendChild(b)}
 /* Open at the lab itself. Reels, badges and the lab's own drawing change the height above it for a moment, so hold
    the spot until things settle; any scroll, tap or key from the learner ends the hold at once. */
 function landOnLab(id){const run=landing=performance.now(),end=Date.now()+4000;let still=0,put=false;
@@ -104,16 +107,16 @@ function onLearn(e){const d=e.detail||{};if(!d.id||!LEARN.L[d.id])return;
  const chosen=!document.documentElement.classList.contains('wn-home');
  if(d.kind==='right'||d.kind==='wrong'||(d.kind==='open'&&chosen))put(LAST,{id:d.id,t:Date.now()});
  if(d.kind!=='open')return;
- const root=document.getElementById('learn');if(!root)return;labJump(root);predict(root,d.id)}
+ const root=document.getElementById('learn');if(!root)return;placeJump();predict(root,d.id)}
 
 // ---------- keyboard: "/" focuses search, Escape clears it ----------
 function onKey(e){const q=document.getElementById('q');if(!q)return;const t=e.target,typing=t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));
  if(e.key==='/'&&!typing&&!e.metaKey&&!e.ctrlKey&&!e.altKey){e.preventDefault();q.focus();q.select()}
  else if(e.key==='Escape'&&t===q&&q.value){q.value='';q.dispatchEvent(new Event('input'))}}
-function start(){const h=document.getElementById('learnHome');document.addEventListener('wn:learn',onLearn);document.addEventListener('keydown',onKey);document.addEventListener('click',onClick);
+function start(){const h=document.getElementById('learnHome');document.addEventListener('wn:learn',onLearn);PHONE.addEventListener('change',placeJump);document.addEventListener('keydown',onKey);document.addEventListener('click',onClick);
  if(h)new MutationObserver(()=>{if(!busy)render()}).observe(h,{childList:true});render()
  document.addEventListener('wn:learn',e=>{const k=(e.detail||{}).kind;if(k==='right'||k==='mastered')setTimeout(render,0)})}
 /* the viewer's select() and N arrive in a later script, so wait for them */
 let tries=0;function boot(){if(typeof select!=='function'||typeof N==='undefined'){if(++tries<400)setTimeout(boot,25);return}start()}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
-return{last,onboarded,subjects,render,revealHead,landOnLab,band:()=>pick.band,_reset:()=>[LAST,ONB,PRED].forEach(k=>{try{localStorage.removeItem(k)}catch(x){}})}})();
+return{last,onboarded,subjects,render,placeJump,landOnLab,band:()=>pick.band,_reset:()=>[LAST,ONB,PRED].forEach(k=>{try{localStorage.removeItem(k)}catch(x){}})}})();
