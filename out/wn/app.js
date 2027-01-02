@@ -64,13 +64,15 @@ function opens(id){const all=FINDER.unlocks(id);if(!all.length)return'';const li
  return `<section id="dopens" aria-labelledby="dopH"><h3 id="dopH">Why this matters: it opens the door to</h3><ul>${all.slice(0,2).map(e=>`<li>${link(e)}${e.r?`<span class="why">${esc(e.r)}</span>`:''}</li>`).join('')}</ul>${rest.length?`<details><summary>${rest.length} more topic${rest.length>1?'s':''} it leads to</summary><p>${rest.map(link).join(' ')}</p></details>`:''}</section>`}
 function fill(id,quick){const n=N.get(id),anc=ancestors(id,false),ok=WN.has(needFor(id)),wait='<p class="muted">Loading details…</p>';
  const clu=(DATA.clusters||{})[n.s+'|'+n.d+'|'+n.a[0]];const prim=[...anc].filter(u=>!N.get(u).new&&N.get(u).a[0]<=10).length;
- document.getElementById('dcard').innerHTML=`<h2 style="margin:0 0 4px" class="dtitle">${subjIcon(n.s)}${esc(n.n)}</h2>
- <span class="tag">${esc(n.s)}</span><span class="tag">ages ${n.a[0]}–${n.a[1]}</span>${LEARN.badge(id)}
+ /* The title, and the button to the lab that a phone shows under it, are drawn once per topic. Only the part below is drawn
+    again when the details arrive, so a tap or keyboard focus on the button is not lost. */
+ const card=document.getElementById('dcard');if(!card.firstChild)card.innerHTML=`<h2 style="margin:0 0 4px" class="dtitle">${subjIcon(n.s)}${esc(n.n)}</h2><div id="dbody"></div>`;
+ document.getElementById('dbody').innerHTML=`<span class="tag">${esc(n.s)}</span><span class="tag">ages ${n.a[0]}–${n.a[1]}</span>${LEARN.badge(id)}
  ${n.desc==null?wait:`<p>${gloss(n.desc)}</p>`}
  ${opens(id)}
  <details class="teach"><summary>For teachers and parents: evidence, standards and map data</summary>${(n.ev||[]).length?'<b>Evidence</b><ul>'+n.ev.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>':''}
  <b>Standards:</b> ${(n.st||[]).length?n.st.map(esc).join(', '):'<span class="muted">none</span>'}<br><span class="muted">Area: ${esc(n.s)} / ${esc(n.d)} · type: ${n.ty.toLowerCase()} · source: ${n.new?'Why Next?':'Marble Skill Taxonomy v1 (upstream)'} · centrality ${n.c} (how connected it is in the map)</span><br>
- <span class="muted">${anc.size-1} earlier topics lead here (${prim} of them for ages 10 and under).</span></details>`;if(typeof UX!=='undefined')UX.placeJump();
+ <span class="muted">${anc.size-1} earlier topics lead here (${prim} of them for ages 10 and under).</span></details>`;if(quick&&typeof UX!=='undefined')UX.placeJump();
  document.getElementById('dclu').innerHTML=clu?`<div class="card"><b>Cluster: ${esc(n.s)} / ${esc(n.d)}, from age ${n.a[0]}</b><p style="margin:6px 0 0">${esc(clu)}</p></div>`:'';
  const below=()=>{if(sel!==id)return;document.getElementById('dgraph').innerHTML=graph(id);mapZoom();document.getElementById('dtree').innerHTML=ok?tree(id,new Set([id]),0)||'<p class="muted">No prerequisites in this view.</p>':wait};
  quick?setTimeout(below,0):below()}

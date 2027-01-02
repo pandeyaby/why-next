@@ -23450,7 +23450,7 @@ function jumpToLab(){const lab=document.getElementById('lbox');if(!lab)return;
  lab.scrollIntoView({block:'start'});(lab.querySelector('button,input,select,[tabindex]')||lab).focus({preventScroll:true})}
 /* On a phone the button sits right under the lesson title, so a picked topic shows both without scrolling the page: the
    description between the title and the Learn card is often taller than the screen. On wider screens it is in the Learn card.
-   Runs again each time the title card or the Learn card is redrawn. */
+   Runs again each time a topic is drawn, and when the screen crosses the phone width. */
 function placeJump(){
  const head=document.querySelector('#learn .lhead'),title=document.querySelector('#dcard h2');
  if(!head||!document.getElementById('lbox'))return;

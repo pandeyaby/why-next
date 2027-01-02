@@ -63,6 +63,13 @@ const SCREENS = [['desktop', { viewport: { width: 1280, height: 900 } }], ['iPho
       if (vp !== 'desktop') { const { width, height } = opts.viewport; await p.setViewportSize({ width: 900, height: width }); await p.waitForFunction(() => document.querySelector('#learn .lhead > .ux-lab')); await p.setViewportSize({ width, height }); await p.waitForFunction(() => document.querySelector('#dcard h2 + .ux-lab')) }
       assert.strictEqual(await p.$$eval('.ux-lab', b => b.length), 1); await p.click('.ux-lab'); assert.ok(await p.evaluate(() => document.getElementById('lbox').contains(document.activeElement)), 'the button goes to the lab'); await ctx.close();
     });
+    await test(`${vp}: the button to the lab keeps its focus when the topic's details arrive late`, async () => {
+      const { ctx, p } = await openPage(opts); await p.waitForFunction('window.WN_WARM');
+      await p.evaluate(() => { const has = WN.has, load = WN.load; WN.has = () => false; WN.load = () => new Promise(r => { window.__arrive = () => { WN.has = has; WN.load = load; load(needFor(sel)).then(r) } });
+        select(DATA.nodes.find(n => n.id !== sel && FINDER.hasLab(n.id) && !LEARN.L[n.id]._lz).id, true) });
+      await p.waitForSelector('.ux-lab'); assert.match(await p.textContent('#dtree'), /Loading/); await p.focus('.ux-lab'); await p.evaluate(() => { window.__drawn = document.getElementById('dopens') || document.querySelector('#dcard .teach'); __arrive() });
+      await p.waitForFunction(() => !__drawn.isConnected); assert.ok(await p.evaluate(() => document.activeElement.classList.contains('ux-lab')), 'focus was lost when the details were drawn'); await ctx.close();
+    });
   }
   await test('a long prerequisite chain stays inside its card, clear of what comes next', async () => {
     const { ctx, p } = await openPage(SCREENS[0][1]); await p.waitForFunction('window.WN_WARM');
