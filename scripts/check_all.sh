@@ -13,3 +13,4 @@ echo "== goal-path coverage"; python3 learn/goal_coverage.py
 echo "== graph/lesson invariants"; python3 scripts/check_invariants.py
 echo "== deterministic build"; sh scripts/check_deterministic.sh
 echo "== guide eval (offline)"; node scripts/eval/guide_eval.mjs --offline
+echo "== review scaffold tests"; python3 tests/test_review_scaffold.py
